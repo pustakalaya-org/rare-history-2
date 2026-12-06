@@ -1,0 +1,1005 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history-2/about.html">
+<link rel="prev" href="subjects/index.html">
+<link rel="next" href="install.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="assets/library-data.js?v=310883e047"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>About this library - Pustakālaya</title>
+<link rel="stylesheet" href="assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#the-shelves" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+About this library
+</span>
+</div>
+</div>
+</div><a href="index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--shelf" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Home
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="books.html" class="md-nav__link">
+<span class="md-ellipsis">
+All books
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="subjects/index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Categories
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+About this library
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="about.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+About this library
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-shelves" class="md-nav__link">
+<span class="md-ellipsis">
+The shelves
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#the-collections" class="md-nav__link">
+<span class="md-ellipsis">
+The collections
+</span>
+</a>
+<nav class="md-nav" aria-label="The collections">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a href="#bharatiya-jnana-parampara" class="md-nav__link">
+<span class="md-ellipsis">
+Bhāratīya Jñāna Paramparā
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#classic-texts" class="md-nav__link">
+<span class="md-ellipsis">
+Classic Texts
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#classics-in-translation" class="md-nav__link">
+<span class="md-ellipsis">
+Classics in Translation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-books" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Books
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-machine-read" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts (machine-read)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#studies-and-treatises" class="md-nav__link">
+<span class="md-ellipsis">
+Studies and Treatises
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#tales-and-folklore" class="md-nav__link">
+<span class="md-ellipsis">
+Tales and Folklore
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#bhakti-and-regional-traditions" class="md-nav__link">
+<span class="md-ellipsis">
+Bhakti and Regional Traditions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-darsana" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Darśana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-darsana-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Darśana II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-veda-upanisad" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Veda &amp; Upaniṣad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-veda-upanisad-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Veda &amp; Upaniṣad II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-buddhism-jainism-dharma" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Buddhism, Jainism &amp; Dharma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-ayurveda-sciences" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Āyurveda &amp; Sciences
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-ayurveda-sciences-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Āyurveda &amp; Sciences II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-ayurveda-sciences-iii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Āyurveda &amp; Sciences III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-ayurveda-sciences-iv" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Āyurveda &amp; Sciences IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-jyotisa-ganita-language" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Jyotiṣa, Gaṇita &amp; Language
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-jyotisa-ganita-language-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Jyotiṣa, Gaṇita &amp; Language II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-history-archaeology" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: History &amp; Archaeology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-history-archaeology-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: History &amp; Archaeology II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-silpa-vastu-art-music" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Śilpa, Vāstu, Art &amp; Music
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-silpa-vastu-art-music-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Śilpa, Vāstu, Art &amp; Music II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-folklore" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Folklore
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="#how-it-was-produced" class="md-nav__link">
+<span class="md-ellipsis">
+How it was produced
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#images" class="md-nav__link">
+<span class="md-ellipsis">
+Images
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#your-interests" class="md-nav__link">
+<span class="md-ellipsis">
+Your interests
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#reading-on-this-site" class="md-nav__link">
+<span class="md-ellipsis">
+Reading on this site
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#reading-as-an-app" class="md-nav__link">
+<span class="md-ellipsis">
+Reading as an app
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#adding-a-book" class="md-nav__link">
+<span class="md-ellipsis">
+Adding a book
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#image-credits" class="md-nav__link">
+<span class="md-ellipsis">
+Image credits
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="install.html" class="md-nav__link">
+<span class="md-ellipsis">
+Get the app
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publish.html" class="md-nav__link">
+<span class="md-ellipsis">
+Publish your book
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="format.html" class="md-nav__link">
+<span class="md-ellipsis">
+Book format
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-history-2/lib-lifeinancientin00schagoog-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Life in ancient India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-history-2/lib-masonsmarksfromo00rive-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Masons' marks from old buildings in the north-west provinces of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-history-2/lib-masonsmarksfromo01rive-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Masons' marks from old buildings in the north-west provinces of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-history-2/lib-moderninvestiga00webegoog-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Modern Investigations on Ancient India: A Lecture Delivered in Berlin March ... (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-history-2/lib-oxfordhistoryofi0000smit-o4j3-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Oxford history of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-history-2/lib-pli-kerala-rare-27645-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">History of India under Queen Victoria (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-history-2/lib-pli-kerala-rare-38396-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Ancient India and South Indian History and Culture (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-history-2/lib-rbanms-24418-schoolhistoryofi0000pawa-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A School History Of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-history-2/lib-sculpturepainti00gallgoog-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Sculpture, Painting and Drawings of Ancient India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-history-2/lib-statesmenofancie00smitrich-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The statesmen of ancient India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-history-2/lib-studentshistoryof00smitiala-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Oxford student's history of India (machine-read text)</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-shelves" class="md-nav__link">
+<span class="md-ellipsis">
+The shelves
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#the-collections" class="md-nav__link">
+<span class="md-ellipsis">
+The collections
+</span>
+</a>
+<nav class="md-nav" aria-label="The collections">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a href="#bharatiya-jnana-parampara" class="md-nav__link">
+<span class="md-ellipsis">
+Bhāratīya Jñāna Paramparā
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#classic-texts" class="md-nav__link">
+<span class="md-ellipsis">
+Classic Texts
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#classics-in-translation" class="md-nav__link">
+<span class="md-ellipsis">
+Classics in Translation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-books" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Books
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-machine-read" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts (machine-read)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#studies-and-treatises" class="md-nav__link">
+<span class="md-ellipsis">
+Studies and Treatises
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#tales-and-folklore" class="md-nav__link">
+<span class="md-ellipsis">
+Tales and Folklore
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#bhakti-and-regional-traditions" class="md-nav__link">
+<span class="md-ellipsis">
+Bhakti and Regional Traditions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-darsana" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Darśana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-darsana-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Darśana II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-veda-upanisad" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Veda &amp; Upaniṣad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-veda-upanisad-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Veda &amp; Upaniṣad II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-buddhism-jainism-dharma" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Buddhism, Jainism &amp; Dharma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-ayurveda-sciences" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Āyurveda &amp; Sciences
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-ayurveda-sciences-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Āyurveda &amp; Sciences II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-ayurveda-sciences-iii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Āyurveda &amp; Sciences III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-ayurveda-sciences-iv" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Āyurveda &amp; Sciences IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-jyotisa-ganita-language" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Jyotiṣa, Gaṇita &amp; Language
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-jyotisa-ganita-language-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Jyotiṣa, Gaṇita &amp; Language II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-history-archaeology" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: History &amp; Archaeology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-history-archaeology-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: History &amp; Archaeology II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-silpa-vastu-art-music" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Śilpa, Vāstu, Art &amp; Music
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-silpa-vastu-art-music-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Śilpa, Vāstu, Art &amp; Music II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-folklore" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Folklore
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="#how-it-was-produced" class="md-nav__link">
+<span class="md-ellipsis">
+How it was produced
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#images" class="md-nav__link">
+<span class="md-ellipsis">
+Images
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#your-interests" class="md-nav__link">
+<span class="md-ellipsis">
+Your interests
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#reading-on-this-site" class="md-nav__link">
+<span class="md-ellipsis">
+Reading on this site
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#reading-as-an-app" class="md-nav__link">
+<span class="md-ellipsis">
+Reading as an app
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#adding-a-book" class="md-nav__link">
+<span class="md-ellipsis">
+Adding a book
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#image-credits" class="md-nav__link">
+<span class="md-ellipsis">
+Image credits
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="about-this-library">About this library<a class="headerlink" href="#about-this-library" title="Permanent link">&para;</a></h1>
+<p>Pustakālaya is a reading room for the knowledge traditions of the Indian subcontinent, beginning with the
+twenty-four volumes of <em>Bhāratīya Jñāna Paramparā</em>. Tap a cover to start reading where you left off; every
+volume can be kept on your device for reading without a connection.</p>
+<h2 id="the-shelves">The shelves<a class="headerlink" href="#the-shelves" title="Permanent link">&para;</a></h2>
+<p>The library is kept on 17 sites, called shelves, at the same address. Their books are listed here with the others: a cover leads to the book on its own shelf, and your reading progress goes with you.</p>
+<ul>
+<li><a href="https://pustakalaya-org.github.io/">Pustakālaya</a>, A library of the Indian knowledge traditions: 428 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-darsana/">Rare Texts: Darśana</a>, the darśanas: Nyāya, Sāṅkhya, Yoga, Mīmāṃsā and Vedānta, in old editions, translations and studies: 346 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-darsana-2/">Rare Texts: Darśana II</a>, the darśanas: Nyāya, Sāṅkhya, Yoga, Mīmāṃsā and Vedānta, in old editions, translations and studies: 173 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-veda/">Rare Texts: Veda &amp; Upaniṣad</a>, the Vedas, Brāhmaṇas and Upaniṣads in old editions, translations and studies: 220 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-veda-2/">Rare Texts: Veda &amp; Upaniṣad II</a>, the Vedas, Brāhmaṇas and Upaniṣads in old editions, translations and studies: 53 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-dharma/">Rare Texts: Buddhism, Jainism &amp; Dharma</a>, Buddhist and Jaina texts and the Dharmaśāstras and law books: 285 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-ayurveda/">Rare Texts: Āyurveda &amp; Sciences</a>, Āyurveda, medicine and the sciences: 275 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-ayurveda-2/">Rare Texts: Āyurveda &amp; Sciences II</a>, Āyurveda, medicine and the sciences: 11 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-ayurveda-3/">Rare Texts: Āyurveda &amp; Sciences III</a>, Āyurveda, medicine and the sciences: 9 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-ayurveda-4/">Rare Texts: Āyurveda &amp; Sciences IV</a>, Āyurveda, medicine and the sciences: 219 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-ganita/">Rare Texts: Jyotiṣa, Gaṇita &amp; Language</a>, astronomy, mathematics, grammar and the languages of India: 218 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-ganita-2/">Rare Texts: Jyotiṣa, Gaṇita &amp; Language II</a>, astronomy, mathematics, grammar and the languages of India: 16 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-history/">Rare Texts: History &amp; Archaeology</a>, history, archaeology, inscriptions and the gazetteers: 217 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-art/">Rare Texts: Śilpa, Vāstu, Art &amp; Music</a>, architecture, sculpture, painting, music and drama: 102 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-art-2/">Rare Texts: Śilpa, Vāstu, Art &amp; Music II</a>, architecture, sculpture, painting, music and drama: 51 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-folklore/">Rare Texts: Folklore</a>, the folk tales, songs and customs of India: 137 books</li>
+</ul>
+<h2 id="the-collections">The collections<a class="headerlink" href="#the-collections" title="Permanent link">&para;</a></h2>
+<h3 id="bharatiya-jnana-parampara">Bhāratīya Jñāna Paramparā<a class="headerlink" href="#bharatiya-jnana-parampara" title="Permanent link">&para;</a></h3>
+<p><em>Indian Knowledge Systems: a series in twenty-four volumes. 24 books by Nikhil Kumar Rajput.</em></p>
+<p><em>Bhāratīya Jñāna Paramparā</em> is a series of twenty-four volumes on the knowledge traditions of the Indian subcontinent, by Nikhil Kumar Rajput of Ramanujan College, University of Delhi. The volumes run from the Vedic corpus, the Upaniṣads and the schools of philosophy, through Buddhist, Jain, yogic and tantric traditions, the epics, Purāṇas, poetics, music and theatre, to grammar, mathematics, astronomy, medicine, chemistry, agriculture, architecture, crafts, polity, trade, warfare, geography, psychology and education, and the knowledge of tribal and folk communities. The last volume sets the traditions side by side and asks what they share and where they really differ.</p>
+<p>The books follow common conventions. Sanskrit words are given in the International Alphabet of Sanskrit Transliteration (IAST). Dates are given in the form accepted in current scholarship, and traditional dates are labelled as such. Where scholars or traditions differ, the volumes state both views. Quotations from primary texts are kept only where their wording and source could be confirmed; they have not yet been collated against critical editions. Material on medicine, astrology and similar practices is presented as the history of ideas and not as advice. Each volume ends with a select bibliography, a glossary and, in most cases, a chronology.</p>
+<h3 id="classic-texts">Classic Texts<a class="headerlink" href="#classic-texts" title="Permanent link">&para;</a></h3>
+<p><em>Public-domain classics, read from Wikisource in this library's format. 28 books by Amarasiṃha, Arthur Anthony Macdonell, Bhagvat Sinh Jee, Thakore Sahib of Gondal, Jayadeva, Jñāneśvar, Kālidāsa, Malik Muhammad Jāyasī; edited by Ramchandra Shukla, Rabindranath Tagore, Radha Kumud Mookerji, Ralph T. H. Griffith (translator), Subandhu; translated by Louis Herbert Gray, Surendranath Dasgupta, Tiruvaḷḷuvar, Tuñcattu Rāmānujan Eḻuttacchan, Vyāsa (by tradition), Vyāsa (by tradition); translated by Annie Besant, Śūdraka; translated by Arthur W. Ryder, कालिदासः, पण्डितराजजगन्नाथः, पतञ्जलिः, पाणिनिः, मनुः (by tradition), रामचन्द्र शुक्ल, இளங்கோ அடிகள், கம்பர், புகழேந்திப் புலவர்.</em></p>
+<p>Classic texts in the public domain, from the Sanskrit, Tamil, Hindi, Bengali, Marathi, Malayalam and English pages of Wikisource: the Yogasūtra, the Aṣṭādhyāyī, the Manusmṛti, Kālidāsa, Jayadeva and the Amarakośa in Sanskrit, the Tirukkuṟaḷ, the Silappatikāram and Kamban's Rāmāyaṇam in Tamil, Jāyasī's Padmāvat, the Jñāneśvarī and Eḻuttacchan's Rāmāyaṇa, with English translations and studies of the Indian knowledge traditions. They are not stored in this library: the list of their chapters is kept here, and each chapter is fetched from Wikisource when it is opened and shown in this library's reader, with the attribution of the people who transcribed it.</p>
+<h3 id="classics-in-translation">Classics in Translation<a class="headerlink" href="#classics-in-translation" title="Permanent link">&para;</a></h3>
+<p><em>Indian classics in the English of their translators. 9 books by Kālidāsa, translated by Arthur W. Ryder, Richard F. Burton (translator), Translated by Charles Johnston, Translated by Edwin Arnold, Translated by Edwin Arnold, Sir Monier Monier-Williams, R. T. H. Griffith and others, Translated by F. Max Müller, Translated by Kisari Mohan Ganguli, Translated by Manmatha Nath Dutt, Translated by T. W. Rhys Davids, from the text of V. Fausbøll.</em></p>
+<p>Indian texts in the English translations of the nineteenth and early twentieth centuries, in the public domain: the Bhagavad Gītā in Edwin Arnold's verse, Ganguli's Mahābhārata, Dutt's Rāmāyaṇa, Kālidāsa, the Hitopadeśa, the Yoga Sūtras and Buddhist scriptures. Most are kept in this library; Burton's Vikram and the Vampire is a Standard Ebooks edition, read from its public repository when a chapter is opened.</p>
+<h3 id="rare-books">Rare Books<a class="headerlink" href="#rare-books" title="Permanent link">&para;</a></h3>
+<p><em>Scanned books of the Indian knowledge traditions, read page by page in this library's viewer. 282 books by A. A. Macdonell, A. Berriedale Keith, A. Berriedale Keith and Albert J. Carnoy; edited by Louis H. Gray and George Foot Moore, A. F. Rudolf Hoernle, A. H. Fox Strangways, A. M. T. Jackson and R. E. Enthoven, A. Mahadeva Sastri (editor), A. Mahadeva Sastri (translator), Abū Rayḥān al-Bīrūnī (died after 1048); translated by Edward C. Sachau, Alexander Cunningham, Alexander Kinloch Forbes, Ananda K. Coomaraswamy, Annie Besant, Arthur W. Ryder (translator), Aurobindo Ghose, B. Lewis Rice, Bal Gangadhar Tilak, Beni Madhab Barua, Benoy Kumar Sarkar, Bhadrabāhu; translated by John Stevenson, Bhartṛhari; translated by B. Hale Wortham, Bhartṛhari; translated by Paul Elmer More, Bhāskarācārya; translated by Edward Strachey, Bibhutibhusan Datta and Avadhesh Narayan Singh, Brajendranath Seal, C. H. Tawney (translator), C. V. Vaidya, Caroline A. F. Rhys Davids (translator), Caroline Mary Ridding (translator), Champat Rai Jain, Charles Augustus Kincaid, Charles Augustus Kincaid; illustrated by M. V. Dhurandhar, Charles Philip Brown, Charles Russell Day, Charles Swynnerton, Charles Wilkins (translator), Chintaman Vinayak Vaidya, Damodara Misra (editor), David Eugene Smith and Louis Charles Karpinski, Daṇḍin; translated by P. W. Jacob, Devadatta Ramakrishna Bhandarkar, Dārā Shikōh; rendered into English by Srisa Chandra Vasu, E. B. Cowell (editor), E. B. Cowell and F. W. Thomas (translators), E. B. Havell, E. Roer (translator), Edgar Thurston, Edward B. Cowell, F. Max Müller and Junjiro Takakusu (translators), Edward Jewitt Robinson, Edward John Waring, Edward Moor, Edward P. Rice, Edward Thomas, Eugène Burnouf (translator), F. Eden Pargiter, F. Eden Pargiter (editor), F. Eden Pargiter (translator), F. Max Müller (editor), F. Max Müller (translator), Ferdinand Kittel, Franz Kielhorn, G. A. Jacob (translator), G. Thibaut and Sudhākara Dvivedī (editors), Ganganatha Jha, Ganganatha Jha (translator), Georg Bühler, Georg Bühler (translator), Georg Bühler; edited by James Burgess, George Rusby Kaye, George Thibaut (translator), Govinda; edited by S. Subrahmanya Sastri, Gushtaspshah K. Nariman, H. H. Wilson (translator), H. H. Wilson (translator), Fitzedward Hall (editor), H. Krishna Sastri, H. T. Colebrooke (translator), H. T. Francis and E. J. Thomas (editors), Hem Chandra Raychaudhuri, Hendrik van Rheede tot Drakenstein, Herbert A. Popley, Hermann Gundert, Hermann Jacobi (translator), Hermann Oldenberg (translator), F. Max Müller (editor), Hwui-li and Yen-tsung; translated by Samuel Beal, I-tsing; translated by J. Takakusu, J. Gerson da Cunha (editor), J. Hinton Knowles, J. W. McCrindle (translator), Jagmanderlal Jaini; edited by F. W. Thomas, James Burgess and Bhagvānlāl Indrājī, James Fergusson, James Fergusson and James Burgess, James Haughton Woods (translator), James Hornell, Jayadeva; translated by Edwin Arnold, John Bentley, John Campbell Oman, John Davies, John Dowson, John Fleming, John Forbes Royle, John Hubert Marshall, Julius Eggeling (translator), Jādavji Trikamji Āchārya (editor), K. N. Sivaraja Pillai, K. P. Jayaswal, K. R. Kirtikar and B. D. Basu, Kashinath Trimbak Telang (translator), Kavalam Madhava Panikkar, Kunjalal Bhishagratna (translator), Kālidāsa; edited by M. R. Kale, Kālidāsa; edited by Richard Pischel, Kālidāsa; translated by C. H. Tawney, Kāmandaka; edited by T. Ganapati Sastri, Kāmandaka; translated by Manmatha Nath Dutt, Kṛṣṇadāsa Kavirāja; translated by Jadunath Sarkar, Lakshman Sarup, Lal Ded (fourteenth century); translated by Richard Carnac Temple, Lancelot Wilkinson (translator), Louis de La Vallée Poussin, M. Rangācārya (translator), M. Srinivasa Aiyangar, Malik Muḥammad Jāyasī; edited by G. A. Grierson and Sudhakara Dvivedi, Manmatha Nath Dutt (translator), Manu; edited by Julius Jolly, Martin Haug (translator), Maurice Bloomfield, Maurice Bloomfield (editor), Max Arthur Macauliffe, Monier Monier-Williams, Mrs. Sinclair Stevenson, Mutu Coomára Swámy (editor and translator), Mādhava Ācārya; translated by E. B. Cowell and A. E. Gough, Nandalal Dhole (translator), Nandikeśvara; translated by Ananda K. Coomaraswamy and Gopala Kristnayya Duggirala, Nicol Macnicol (translator), Nārada; translated by Julius Jolly, Nārāyaṇa; translated by Charles Wilkins, P. O. Bodding (editor), P. T. Srinivasa Iyengar, Patañjali; interpretation by William Quan Judge, Percy Brown, Phanindra Nath Bose, Praphulla Chandra Ray, Prasanna Kumar Acharya, Prasanna Kumar Acharya (translator), Pūrṇabhadra; edited by Johannes Hertel, R. D. Ranade, R. Narasimhachar, R. Shama Sastri, R. Shama Sastry (editor), R. Shamasastry (translator), R. W. Frazer, Radhakumud Mookerji, Rajendralala Mitra (editor), Ralph T. H. Griffith (translator), Ramkrishna Gopal Bhandarkar, Rammohun Roy (translator), Robert Henry Elliot, Robert Sewell, Robert Sewell and Sankara Balkrishna Dikshit, Robert Sewell; edited by S. Krishnaswami Aiyangar, Romesh Chunder Dutt, S. Krishnaswami Aiyangar, S. M. Natesa Sastri, Sakkottai Krishnaswami Aiyangar, Samuel Beal (translator), Sarvajñamitra; edited by Satis Chandra Vidyabhusana, Satis Chandra Vidyabhusana, Satis Chandra Vidyabhusana (translator), Sh. Chandra Banerji, Sir Monier Monier-Williams (editor), Sirdar Attar Singh of Bhadour (translator), Sourindro Mohun Tagore, Sourindro Mohun Tagore (compiler), Sudhākara Dvivedī (editor), Sumpa Khan-po Yeśe Pal Jor; edited by Sarat Chandra Das, Surendranath Dasgupta, Swami Vivekananda, T. A. Gopinatha Rao, T. Ganapati Sastri (editor), T. W. Rhys Davids, T. W. Rhys Davids (translator), Tamil Jain ascetics; translated by G. U. Pope, Thomas A. Wise, Translated by Benoy Kumar Sarkar, Udayana; translated by Edward B. Cowell, Udoy Chand Dutt, V. Fausbøll (editor and translator), V. R. Ramachandra Dikshitar, V. Trenckner (editor), Vaman Shivaram Apte, Vararuci; edited by E. B. Cowell, Vincent Arthur Smith, Viśākhadatta; edited by K. H. Dhruva, Viṣṇuśarman (by tradition); edited by Georg Bühler, Vālmīki; edited by A. W. von Schlegel, W. D. Whitney (translator), C. R. Lanman (editor), Walter Eugene Clark (translator), Wilhelm Geiger (translator), Mabel Haynes Bode (assistant), Willem Caland (editor), Willem Caland (translator), William Carey, William Dwight Whitney, Āryabhaṭa; edited by H. Kern, Śrīpati Paṇḍita; edited by C. Hayavadana Rao, Śrīśa Chandra Vasu (translator).</em></p>
+<p>Scanned books of the Indian knowledge traditions from the collections of the Archaeological Survey of India, the Digital Library of India and university libraries, held on the Internet Archive. Each is in the public domain in India, and the basis is given on its page. The scans are not stored in this library: each chapter is a range of pages, shown from the scans in this library's own viewer (or, for English books whose text reads well when read by machine, by the Internet Archive or by this library, as text with the scan of every page one button away), with the credit of those who digitised the book.</p>
+<h3 id="rare-texts-machine-read">Rare Texts (machine-read)<a class="headerlink" href="#rare-texts-machine-read" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 64 books by A. Berriedale Keith, A. H. Fox Strangways, A. Mahadeva Sastri (translator), Abū Rayḥān al-Bīrūnī (died after 1048); translated by Edward C. Sachau, Ananda K. Coomaraswamy, Bal Gangadhar Tilak, Beni Madhab Barua, Brajendranath Seal, Charles Philip Brown (translator), E. B. Havell, E. Roer (translator), Edward B. Cowell, F. Max Müller and Junjiro Takakusu (translators), Edward John Waring, F. Max Müller (translator), Flora Annie Steel; illustrated by J. Lockwood Kipling, Ganganatha Jha, Ganganatha Jha (translator), Georg Bühler (translator), George Thibaut (translator), Hermann Jacobi (translator), Jagmanderlal Jaini; edited by F. W. Thomas, James Fergusson, James Haughton Woods (translator), John Davies, John Forbes Royle, Julius Eggeling (translator), Kabīr; translated by Rabindranath Tagore and Evelyn Underhill, Kunjalal Bhishagratna (translator), Lakshman Sarup, Lal Ded (fourteenth century); translated by Richard Carnac Temple, Lancelot Wilkinson (translator), M. Rangācārya (translator), Martin Haug (translator), Max Arthur Macauliffe, Mādhava Ācārya; translated by E. B. Cowell and A. E. Gough, Nicol Macnicol (translator), Nārada; translated by Julius Jolly, Nārāyaṇa; translated by Charles Wilkins, Praphulla Chandra Ray, Prasanna Kumar Acharya (translator), R. D. Ranade, Ralph T. H. Griffith (translator), Romesh Chunder Dutt, S. Krishnaswami Aiyangar, Satis Chandra Vidyabhusana, Satis Chandra Vidyabhusana (translator), Sh. Chandra Banerji, Sister Nivedita, Sister Nivedita and Ananda K. Coomaraswamy, Sourindro Mohun Tagore (compiler), T. W. Rhys Davids (translator), W. D. Whitney (translator), C. R. Lanman (editor), Walter Eugene Clark (translator).</em></p>
+<p>The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="studies-and-treatises">Studies and Treatises<a class="headerlink" href="#studies-and-treatises" title="Permanent link">&para;</a></h3>
+<p><em>Modern studies of the Indian knowledge traditions. 1 book by Nikhil Kumar Rajput.</em></p>
+<p>Modern studies of the Indian knowledge traditions, written as reference books: what the traditions and their texts teach, how they developed and how they are understood today, described and not prescribed.</p>
+<h3 id="tales-and-folklore">Tales and Folklore<a class="headerlink" href="#tales-and-folklore" title="Permanent link">&para;</a></h3>
+<p><em>Fables, story cycles, myths and folk tales of India, from the Pañcatantra to the tales of village grandmothers. 10 books by Flora Annie Steel; illustrated by J. Lockwood Kipling, Joseph Jacobs (editor), Lal Behari Day, Mary Frere; narrated by Anna Liberata de Souza, Sister Nivedita, Sister Nivedita and Ananda K. Coomaraswamy, Somadeva; translated by C. H. Tawney, Toru Dutt, Translated by Arthur W. Ryder, লক্ষ্মীনাথ বেজবৰুৱা.</em></p>
+<p>The story literature of India: the Pañcatantra and Somadeva's Ocean of Story, the myths of the epics and Purāṇas as children heard them, and folk tales of Bengal and the Deccan as women told them, collected and translated in the nineteenth and early twentieth centuries. All are in the public domain. Some are read from Wikisource or Standard Ebooks, others from scans of the Internet Archive in this library's own reader; each chapter carries the credit of its source.</p>
+<h3 id="bhakti-and-regional-traditions">Bhakti and Regional Traditions<a class="headerlink" href="#bhakti-and-regional-traditions" title="Permanent link">&para;</a></h3>
+<p><em>Saints, poets and scriptures of India's regions and languages, in early translations. 10 books by Charles Philip Brown (translator), F. S. Growse (translator), G. U. Pope (translator), Kabīr; translated by Rabindranath Tagore and Evelyn Underhill, Max Arthur Macauliffe, Tiruvaḷḷuvar; translated by V. V. S. Aiyar, कबीर; सम्पादक श्यामसुन्दर दास, सूरदास; सम्पादक रामचन्द्र शुक्ल, மாணிக்கவாசகர்.</em></p>
+<p>The poets and teachers of India's regional languages and devotional movements in the translations that first carried them to English readers: Kabīr in Tagore's version, Tulsīdās's Rāmāyaṇa, Guru Nānak and the Sikh scriptures, the Tamil Tirukkuṟaḷ and the Śaiva hymns of Māṇikkavācakar, and the Telugu verses of Vemana. All are in the public domain in India. The originals of several Indian-language classics are on the shelf Classic Texts.</p>
+<h3 id="rare-texts-darsana">Rare Texts: Darśana<a class="headerlink" href="#rare-texts-darsana" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 346 books by A. Berriedale Keith, A. Govindscarya Svamin, A. King (translator), A. P. Mukerji, Abhay Kumar Majumdar, Abhedânanda Swâmi, Aiyar, N. Vythinatha, Alan Butterworth, Aleister Crowley, Ananda Acharya, Annambhatta, Annie Besant, Annie Wood Besant, Arthur Berriedale Keith, Asiatic Society of Bengal., Aurobindo, Aurobindo Ghose, B.R. Rajam Aiyar, Badarayana, Badarayana; George Thibaut (translator), Baij Nath, Ballantyne, James Robert, 1813-1864, Banerjee, B. N., Basu Major B. D., Basu, b.d. (editor), Bdaryaa, Sankarcarya, Rmnuja, George Frederick William Thibaut (translator), Bharatitirtha, Bhattacharyya, H.D. (editor), Bose, Pramatha Nath, Bose, Roma, Tr., Bragdon, Claude, Bryan Sewall Stoffer, Bābā Premānand Bhārati, C Venkatarava, C.M. Padmanabha Char, Charles Freer Andrews, Basil Alfred Yeaxlee, Charles Johnston, Charles Johnston (translator), Charles Rockwell Lanman, Chatterji, Jagadish Chandra, Chinmayananda Swami, Christopher Isherwood (editor), Christopher Isherwood, Gerald Heard, Aldous Huxley, Swami Vivekananda, Colȯnel Vans Kennedy, Curzon, Lord, Damodar Satwalekar, Daniel R. Stephen, Dasgupta, Surendranath, Date, V.h., Davies, John, d. 1890, E. B. Cowell (translator), Edward Carpenter, Emma Hawkridge, F Max Muller, K M, F. Max Muller, F. Max Muller (editor); George Thibaut (translator), Friedrich Max Müller, G Krishna Sastri, G.R. Malkani, R. Das, T.R.V. Murti, Ganganatha, Ganganatha Jha, Ganganatha Jha (editor), Gautama, Georg Buhler, George Adolphus Jacob, George Small, George Thibaut, George Thibaut (translator), Gotama Buddha, Graves Champney Haughton, Gunada Charan Sen (translator), H. D. Bhattacharyya (editor), H.H. Wilson, H.T. Colebrooke, Hamid Raza, Hardy, R. Spence (Robert Spence), 1803-1868, Hereward Carrington, Hervey DeWitt Griswold, J.F.C. Fuller, Jagadisa-Chandra Chattopadhyaya, Jagadisha Chandra Chatterji, Jaimini, James Ballantyne, James Haughton Woods, James Haughton Woods (translator), Vyasa, Vachaspati Misra, James R Ballantyne, Jha, Ganganatha, Jogendra Chunder Ghose (editor), John Davies, John Davies (translator), John Wilson, Joseph Mullens, Julian Johnson, K Chakravarti, K Sundararama Aiyar, K. A. Krishnaswami Iyer, K. Narayanacharya, K. Narayanaswami Aiyer, K.V. Mulbagala, Kanada; Sankara Misra; Chandrakanta Tarakalankara; Jayanarayana Tarkapanchanana; Nandalal Sinha (translator), Kapadia, S.A., Kapila, Kapila; Fitzedward Hall (translator), Kapila; J. R. Ballantyne (translator), Kapila; James R. Ballantyne (translator), Kapila; James Robert Ballantyne (translator); Fitzedward Hall (editor), Karbhari, Bhagu F. Ed., Kendall, Patricia, Kesava Misra; Poul Tuxen (translator), Kovoor T. Behanan, Krishna Mohan Banerjea, Kumārila Bhaṭṭa, L. N. Fowler, Lala Sreeram, Lanman, Charles Rockwell, 1850-1941, Lilian Whiting, Lily Adams Beck, Lionel David Barnett, Madhava Acharya, Madhavananda Swami, Mahanam Brata Brahmachari, Manassukharama Suryarama Tripathi, Manilal Nabhubhai Dvivedi (translator), Manilal Nabhubhi Dvivedi, Melville T. Kennedy, Monier Monier-Williams, Sir, Monier Williams, Monier-Williams Monier, Müller, Friedrich Max, 1832-1900; Royal Institution of Great Britain, Nagaraja Rao P., Nalluswamy Pillai J.M Meikandar, Not Available, P. T. Srinivasa Iyengar, Paramananda Swami, Paramananda, Swami, 1884-1940, Paramhansa Yogananda, Patanjali; Vyasa Sankhya-pravachana-bhashya; Vācaspatimiśra, fl. 976-1000. Yogatattvavaisāradī; Woods, James Haughton, 1864-1935 tr, Patañjali, Patañjali; William Quan Judge, Paul Deussen, Paul Deussen, C. Mabel Rickmers (translator), Paul Deussen, Charles Johnston (translator), Paul Deussen, James Haughton Woods (translator), Catharine Bird Runkle (translator), Peter Peterson, Prabhu Dutt Shastri, Pula Brunton; K.p. Churamani, Puran Chand Nahar; Krishnachandra Ghosh Vedantachintamoni, R. Gordon Milburn, R. Spence Hardy, R.W. Frazer, Rabindranath Tagore, Radhakrishnan, Radhakrishnan, S., Rajan Iyengar, Tirumangalum Chrishna, Ram Chandra Bose, Rama Prasad, Ramacharaka, Ramacharaka Yogi, Ramakrishna, Gupta, Mahendra Nath, Vedanta Society, Ramakrishna-vivekananda Center Of New York, Ramanuja, Rangacharya, Malur, Rāmachandra Vasu, Rev. W. Ward, Richard Garbe, Rifgt Hon. Proffessor Max Muller, Robert Spence Hardy, Roma Bose, Roma Bose (translator), Ronaldshay, Roy, U.N., S'rimat Kuvalayananda J. G. Gune, S. K. Belvalkar R. D. Ranade, S. Muzumdar, S. Radhakrishnan, S.H. Kellogg, Sadajiro Sugiura, Edgar Arthur Singer (editor), Sadananda Yogindra; James Robert Ballantyne (translator), Sadānanda Yogīndra, Sadānanda Yogīndra (translator), Samuel Johnson, Sankaracarya, Sankarakarya, George Thibaut (translator), Saroj Kumar Das, Sarvepalli Radhakrishnan, Sāyaṇa, Sh Chandra Banerji, Sister Devamata, Sister Nivedita, Sivananda Saraswati, Sri Krishna Prem, Sri Sadananda Yogindra Saraswati, Swami Nikhilananda (translator), Sundar Ram Iyer, Surendranath Das Gupta, Surendranath Dasgupta, Swami A. P. Mukerji, Swami Abhedananda, Swami Abhedānanda, Swami Bodhananda, Swami Narvedananda, Swami Paramananda, Swami Paramanande, Swami Pratyagatmananda Saraswati, Swami Rama Tirtha, Swami Ramakrishnananda, Swami Sivananda, Swami Sivananda Saraswati, Swami Vivekananda, Swami Vivekānanda, Swami,vivekanandh, Swâmai Abhedânanda, Swâmi Vivekânanda, T Rajagopalachariar, T. W. Rhys Davids, T. W. Rhys Davids and Hermann Oldenberg, T.R. Srinivasa Ayyangar, S. Subrahmanya Sastri, The Rev J J Lucas, U. Ghoshal, Udayanācárya, Unknown, Urquhart, W. S. (William Spence), 1877-1964, Vacaspatimisra, Ganganatha Jha (translator), Vasant G. Rele, Vasu, Sris Chandra (translator), Vasudev Anant Sukhtankar, Vasudeva J. Kirtikar, Vasudeva J. Kirtikar Rao Bahadur; Mukund R. Jayakar, Venkateswara, S.V., Victoria Institute (Great Britain); Monier-Williams, Monier, Sir, Vihari Lala Mitra, Vivekananda, Vivekananda, Swami, 1863-1902. n 80032751, Von hbe maung Tin, W. B. Yeats Shri Purohit Swami, W.B. Yeats, Shri Purohit Swami (translator), W.y. Evans-wentz, William Joseph Flagg, William Quan Judge, William Thomson, William Walker Atkinson, YOGI RAMACHARAKA, Yogi Ramacharaka, j.n. Mukerji, the Advaita Ashrama.</em></p>
+<p>Machine-read texts of rare books on the darśanas: Nyāya, Sāṅkhya, Yoga, Mīmāṃsā and Vedānta, in old editions, translations and studies. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-darsana-ii">Rare Texts: Darśana II<a class="headerlink" href="#rare-texts-darsana-ii" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 173 books by A. Berriedale Keith, A.P. Sinnett, ANNIE BESANT, Abhaya Pada Mallik, Abhedananda Swami, Abhedananda, Swami, 1866-1939, Abhedānanda, Aiyar B. R. Rajam, Almora (Divya-Jyoti), Aniruddha, Mahādevānandasarasvatī, Mahādeva Vedāntin, Annie Wood Besant, Arthur Henry Ewing, Arundale,George S., B. L. ATREYA,, BY SWAMI VIVEKANANDA, Badarayana, Badarayana; Sankaracarya; Ramanuja, 1017-1137; Thibaut, George Frederick William, 1848-1914, Basu, Srischandra, Bdaryaa; Sankarcarya; Rmnuja, 1017-1137; Thibaut, George Frederick William, 1848-1914, Bernard Theos, Bose Roma, Brahmachari Gitanand, Bādarāyaṇa, Śaṅkara Ācārya (translator), C.B. RUNKLE (translator), C.M. Duff, Charles Eliot, D. Gopaul Chetty, Das, Tatini Ed., Dasgupta, Surendranath., Date V. H, Day, Lal Behari, Ed., Dutt, Romesh Chunder, Ed. Swami Swarupananda (Divya-Jyoti), Edward Byles Cowell (part 1, from Sanskrit), Max Müller, and Takakusu Junjiro (Amitâyur), Everett, Charles Carroll, Farrar, F.W., Ford, Henry, Friedrich Max Muller, G. B. Foster, Ganga Natha Jha (translator), George Thibaut, Ghose, Aurobindo, 1872-1950, Hastings Crossley, J. H. Muirhead, James Haughton Woods, John Davies, John Dowson, John McKenzie, Justin E. Abbott, K. R. Srinivasa Iyengar, Kapila, J. R. Ballantyne (translator), Kapila; Vijnañabhiksu, fl. 1550, Kuvalayananda, Srimat, L. Adams Beck; David Merrill Bramble, Lala Baij Nath, Lectures by Swami Vivekananda, Leuba, James H., Lionel David Barnett, M.k Gandhi, Madhava Acharya, Manmatha Nath Shastri, Max Muller, Monier Williams, N. C. Paul, Nandalal Dhole (translator), Nandalal Sinha, Narayanaswami Aiyar, K, Not Available, Old, W. Gorn, P. M. Modi, Paramananda Swami, Paramananda, Swami, 1884-1940, Parmelle Maurice, Patañjali; Judge, William Quan, 1851-1896; Connelly, J. H. (James Henderson), 1840-1903 joint ed, Patañjali; Christian Literature Society for India; Murdoch, John, 1819-1904, Paul Dahlke, R. D. Ranade, S. K. Belvalkar, Radhakrishnan, S. (Sarvepalli), 1888-1975, Rai Bahadur Lala Baijnath, Rajagopalachariar, T., Ram Chandra Bose, Ramacharaka Yogi, Ramacharaka, Yogi, Ranade R. D., Richard Garbe, Rolland, Romain, 1866-1944, S. A. Kapadia, S. Radhakrishnan, Sadānanda Yogīndra; George Adolphus Jacob (translator), Sarvapalli Radhakrisnan, Satischandra Chatterjee, Sir Monier Monier Williams, Sister Devamata, Sri Ramanuja, M Rangacharya, MB Varadaraja Aiyangar, Surendranath Dasgupta, Swami Paramananda, Swami Swarupananda (editor), Swami Vivekananda, Swarupananda, Swarupananda (Divya-Jyoti), Swarupananda (editor), T. W. Rhys Davids, Theodor Goldstucker, Tripathi Manssukharma Suryarma, URQUHART, W.S., Unknown, Various Author, Vivekananda, Vivekananda, Swami, 1863-1902, Vivekananda, Swami, 1863-1902; Patañjali, Vivekananda, Swami, 1863-1902; Patañjali, Wassan, yogi, 1882- [from old catalog], White Eagle Lodge, Wilbur S. Deming, William Montgomery McGovern, Y. Subrahmanya Sarma, Ānanda Āchārya.</em></p>
+<p>Machine-read texts of rare books on the darśanas: Nyāya, Sāṅkhya, Yoga, Mīmāṃsā and Vedānta, in old editions, translations and studies. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-veda-upanisad">Rare Texts: Veda &amp; Upaniṣad<a class="headerlink" href="#rare-texts-veda-upanisad" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 220 books by A. Mahadeva Sastri, A. Mahadeva Sastri (translator), A. Mahadeva Sastri,, A. Mooslim, A.A. Macdonell, M.A., Ph.D., Hon. LL.D., Abel Bergaigne, Abinas Chandra Das, Albert Pike, Arthur Berriedale Keith, Arthur Berriedale Keith (translator), Aurobindo, Bal Gangadhar Tilak, Berriedale Keith, Arthur, Berriedale,Keith Arthur., Brian Brown, Brian Brown (editor), Brown, B. H. (Brian H.), Burman, Debajyoti, Ed., Butler, William, Butler, William, 1818-1899, Bábu Rájendralála Mitra, Chandra Basu, Charles Johnston, Christian Literature Society for India, Cook F. C., David C Muthu, Dayananda Sarasvati, Swami; Durgaprasada, of Lahore (translator), Deussen, Paul, Dutt, Romesh Chunder, 1848-1909, E W West, Edward B. Eastwick, Edward Moor, Edward Washburn Hopkins, Eggeling, Julius, 1842-1918, Eggeling, Julius, 1842-1918, ed. and tr, Ernest P. Horrwitz, F. Max Muller, F. Max Muller (editor), F. Max Muller (editor), Julius Eggeling (translator), F. Max Muller (translator), F. Max Mullet (editor and translator), Ferdinand Kittel, Frederic Charles Cook, Friedrich Max Müller, G. Srinivasa Murti (editor), Ganga Prasad Upadhyaya (translator), Georg Buhler, George Thibaut, George Thibaut (translator), Ghose, Jogendra Chunder, Ed., Griffith Ralph H., Griffith Ralph T. H, Griffith, Ralph T. H. (Ralph Thomas Hotchkin), 1826-1906, Griffith, Ralph T.H., Griffith, T. H. Ralph, Tr., Griswold, Hervey De Witt, Gustav Holst, H Kern, H Oldenberg, H. H. Wilson, H. Oldenberg, H. W. Wallis, H.H. Wilson, H.T. Colebrooke, H.h. Wilson, Har Bilas Sarda, Har Nârâyana, Herbert W. Magoun, Hermann Jacobi, Hermann Oldenberg (editor), (translator), F. Max Müller (editor), (translator), Hermann Oldenberg, Otto W Weyer, Albert Hogni Stefánsson Gunlogsen, Hopkins, Edward Washburn, 1857-1932, Horace Hayman Wilson (translator), Edward Byles Cowell (translator), William Frederick Webster (translator), J Talbays Wheeler, J. Eggeling, J. Muir, J. Stevenson, J. Stevenson (translator), J. T. Wheeler, J. Talboys Wheeler, Jaimini, James Talboys Wheeler, Jha, Ganganath Tr., John Stevenson (translator), Julius Eggeling, Julius Eggeling (translator), Julius Jolly, L.D. Barnett, Lala Ganeseshi Lal, Lokamanya Balgangadhar Tilak, M. M. Kunte, Macdonald, K. S., Macdonald, Kenneth Somerled, Macdonell, Arthur Anthony, 1854-1930, Mahadeva Sastri A, Major B D Basu, Majumdar, R.C., Manmatha Nath Dutt (editor), Manning, MRS., Margaret Macnicol (editor), Maurice Bloomfield, Maurice Phillips, Max Muller, Mitra, Rajendralala, Monier Monier-Williams, Monier Williams, Monier-Williams, Monier, Sir, 1819-1899, Muller, F. Max, Nagendranath Ghose, Nagendranath Ghosh, Nateshan G A And Company, Not Available, Npendra Kumar Dutt, Patanjali, Praphullachandra Basu, Prasad, Beni, Radhakrishnan, Raja Rammohun Roy, Rajeswar Gupta, Ralph T. Griffith, Arthur Berriedale Keith, Maurice Bloomfield, Ralph T. H. Griffith, Ralph T. H. Griffith (editor), Ralph T. H. Griffith (translator), Ralph T.H. Griffith, Ralph T.h.griffith, Ralph Thomas Hotchkin Griffith, Ralph Thomas Hotchkin Griffith (editor and translator), Ranade, R. D., Rapson, E.J., Rig-Veda, Robert Ernest Hume, Roer, E., Dr., Romesh Chunder Dutt, Roth, Rudolf von, 1821-1895; Mackichan, D. (Dugald), 1851-1932, Röer, Edward, 1805-1866, Rulia Ram Lashyap, Samuel Beal, Sankaracarya; Suresvaracarya; Madhava, son of Chavunda, d.1391?; Mahadeva Sastri, Alladi, d. 1926?; Madhava, d. 1386, Sastri, Sitaram, Sastri, Sivanath, Sitanath Tattvabhushan, Sitaram Sastri, Swami Nikhilananda, Swami Sankarananda, Swami Sharvananda, T. W. Rhys Davids, T. W. Rhys Davids and Hermann Oldenberg, T.H. Griffith; H.R. Bhagavat, T.h. Griffith, Taittirya Sanhita, U.N. Ghoshal, Unknown, V. Rangacharya, Vincenc Lesný, Vireswarananda,swami, W. D. Whitney, W. Norman Brown, W. S. Urquhart, W.f. Webster, Walter Petersen, Webster, W. F. Ed., Whitney, W. D., Whitney, W. D. (translator), Wilkins, W. J., Wilkins, W. J. (William Joseph), 1843-1902. no 98109835, William Butler, William D. Whitney, William Joseph Wilkins, Zenaide A. Ragozin, Zénaïde A. Ragozin, william butler, Śaṅkarācārya, Rājendralāla Mitra.</em></p>
+<p>Machine-read texts of rare books on the Vedas, Brāhmaṇas and Upaniṣads in old editions, translations and studies. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-veda-upanisad-ii">Rare Texts: Veda &amp; Upaniṣad II<a class="headerlink" href="#rare-texts-veda-upanisad-ii" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 53 books by A.A. Macdonell, Adolf Kaegi, Arnold, Edward V., Beni Prasad, Bloomfield, Maurice, Bruce, Charles, Charles Rockwell Lanman, Edward Röer (translator), Śaṅkarācārya, Emmeline Mary Plunket, Ernest Philip Horrwitz, F. Max Muller, George Small, Ghose, Jogendra Chunder, ed., H. W. Wallis, H.H. Wilson, Har Narayana, Hermann Oldenberg, Hervey DeWitt Griswold, Hopkins, E. Washburn, Horace Hayman Wilson, Jogendra Chunder Ghose (editor), Krishna Mohan Banerjea, Lala Sreeram, Lionel David Barnett, Max Muller, Muller, F. Max, N.A, Nicol Macnicol, Nicol Macnicol; Ernest Rhys; Rabindranath Tagore, Paul Deussen, Pierre Arnold-Bernard, Pramatha Nath Bose, Rajendralala Mitra, Rajendralala Mitra (translator), Ralph T.H. Griffith, Ralph Thomas Hotchkin Griffith, Robert Watson Frazer, Romesh Chunder Dutt, Rājendralāla Mitra, Śaṅkarācārya, Salisbury, Edward E., Tripathi, Manassukharama Suryarama, Unknown, Wilson, H.H..</em></p>
+<p>Machine-read texts of rare books on the Vedas, Brāhmaṇas and Upaniṣads in old editions, translations and studies. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-buddhism-jainism-dharma">Rare Texts: Buddhism, Jainism &amp; Dharma<a class="headerlink" href="#rare-texts-buddhism-jainism-dharma" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 285 books by A Barth (editor), A. H. Sayce, Acharya Shri Kunda, Albert Joseph Edmunds, Albert Swindlehurst, Alfred Percy Sinnett, Ananda Coomaraswamy, Anguttara-Nikaya, E. M. Hare (translator), Anguttara-Nikaya; Woodward, F. L. (Tr.); Pali Text Society, Annie Wood Besant, Anuruddha; Hsan Aung Shwe (translator); Caroline A. F. Rhys Davids (translator), Arthur H. Ewing, Atmananda, Auguste Barth, Auguste Barthe, James Wood, Avinasa-Chandra Mitra, B.m Barua, Babu Kamtaprasad Jain, Banyopadhayaya, Arayan Chandra, Besant, Annie Wood, 1847-1933, Bhattacharya, Harisatya, Bhut Devanna, Bigandet, Paul Ambrose, Bp., d. 1894, Bimala Charan Law, Bombay (Presidency). Supreme Court, Buddha; Silacara, Bhikkhu, Buddhaghosa, Buddhaghosa; Maung Tin (translator); Mrs. Rhys Davids (editor), Buddhaghosa; Tin, Maung (Tr.); Davids, Rhys Mrs. (Ed.), Buddhaghosha, Buhler, G., Burlingame, Eugene Watson, 1876-1932, Burnell, A. C. (Arthur Coke), 1840-1882; Hopkins, Edward Washburn, 1857-1932, C. R. Jain, C.A.F. Rhys Davids, C.R. Jain, Caroline A. F. Rhys Davids (translator), Chalmers, Robert, Tr., Champat Rai Jain, Charles Francis Horne, Clarence Herbert Hamilton, Cochrane, John; Great Britain. Privy Council. Judicial Committee; Tagore, Joteendro Mohun, Sir, maharaja bahadur, 1831-1908; Tagore, Ganendro Mohun, Coomara M. Swamy (translator), Coomaraswamy, Ananda, Davids, Caroline A.F Rhys, Davids, Rhys, Davids, T. W. Rhys (Tr.); Muller, F. Max (Ed.), Dayaram Gidumal, Devendra Kumar, Dhammapada; Muller, F. Max (Tr.), Douglas Montagu Thornton, E. E. Salisbury, E. H. Brewster, E. J. Thomas (translator), L. Cranmer-Byng (editor), E. J. Thomas, Henry Thomas Francis, E.B. Cowell, Edmunds, Albert J. (Albert Joseph), 1857-1941, Edward B. Cowell (translator), Robert Chalmers (translator), W. H. D. Rouse (translator), H. T. Francis (translator), Robert Alexander Neil (translator), Ellen C Babbitt, Ellen C. Babbitt, Erskine Sir Perry, Eugene Watson Burlingame, Eugene Watson Burlingame (translator), F L Woodward (translator), F. L. Woodward (translator), F. Max Muller, F. Max Muller (editor), T. W. Rhys Davids (translator), Hermann Oldenberg, Friedrich Max Müller (translator), Ganga = Natha Jha (translator), Ganga Natha Jha, Ganganatha Jha, Ganganatha Jha (translator), Georg Bühler, George Thomas Bettany, George Turnour, Girish Chandra Tarkalankar, Golapchandra Sarkar, Gooroodass Banerjee, Goss, L. Allan, H. H. Wilson, H. T. Colebrooke, H. T. Francis, H. T. Francis, M. A. and R. A. Neil, M. A., H. Wenzel, H.T. Francis, Hemachandra Acharya, Hemchandra Raychaudhuri, Henry Stewart Cunningham, Henry Thomas Francis, Edward Joseph Thomas, Herbert Cowell, Herbert Warren, Hermann Georg Jacobi, Hermann Georg Jacobi (translator), Hermann Jacobi (translator), Horace Hayman Wilson, Horace Hayman Wilson, Reinhold Rost, J.D. MAYNE, J.H. Nelson, Jagannātha Tarkapañchānana, James Charles Colebrooke Sutherland, Jatakas, Jefferson Ellsworth Scott, Jha, Ganga Natha, Jha, Ganganatha, Jha, Gangantha, Jogendra Chunder Ghose, Jogendra Chundra Ghose, Jogendranath Ghose, John Bruce Norton (editor), John D Mayne, John D. Mayne (editor), John Dawson Mayne, John Nicol Farquhar, John Wilson, Jolly, Julius, 1849-, ed. and tr; Nârada; Brihaspati, Julius Jolly, Julius Jolly (editor and translator), Justice Innes, K.K. Bandyopadhyaya, Kamta Prasad Jaina, Karma-kanda Gommatsara, Kashinath Trimbak Telang, Kenneth J. Saunders, Kenneth James Saunders, Kerala Legislative Assembly, Krause, Charlotte, Kundakunda chrya, Lal Mohun Doss, Lanman, Charles Rockwell, Laurence Austine Waddell, Lawrence Austine Waddell, Lepel Griffin, Mabel Haynes Bode, MacNaghten, Sir William Hay, 1793-1841; Wilson, H. H. (Horace Hayman), 1786-1860, MacNaughten, Francis Workman, Macnaghten, William Hay, Mahacancama, Wilhelm Geiger (translator), Maharishi Shew Bhart Lal, Murari Lal, Manu, Manu; Burnell, Arthur Coke, 1846-1882; Hopkins, Edward Washburn, 1857-1932, Margaret Stevenson, Mason, Francis, Max Arthur Macauliffe, Milinda, King (translator), F. Max Muller (editor), T. W. Rhys Davids (translator), Milinda, King; Muller, F. Max (Ed.); Davids, T. W. Rhys (Tr.), Mitra, S.M., Moggaliputta Tissa, Shwe Hsan Aung (translator), Caroline A. F. Rhys Davids (translator), N Gosvami, N. R. Raghavachariar, Natha Jha, Ganga, Nelson, J. H. (James Henry), d. 1898, Nirula, Smita, Not Available, Nyanatiloka, Parāśara, Paul Ambrose Bigandet, Paul Carus, Pramathanath Banerjea, Priyanath Sen, Prossonno Coomar Tagore, Puran Chand Nahar, Krishnachandra Ghosh, Rai Jain Champat, Raja Rammohun Roy (translator), Rajendra Nath Sen, Rajkumar Sarvadhikari, Raymond Sir West, Georg Bühler (translator), Raymond Sir West, Georg Bühler, Abdul satyd Majid, Rhys Davids, Robert Chalmers (translator), S. S. Tr. Setlur (translator), Samuel Beal (translator), Sastri Golapchandra Sarkar, Shahani, Dayaran Gidumal, Shri Kunda Kunda Acharya, Shridhar V. Ketkar, Shrimat Amrita Chandra Suri; Ajit Prasada, Sinclair Stevenson, Sir Thomas Strange, Sir William Jones, Sircar, S. C. (Shama Churun), Sircar, Shama Churun, Smritis. Yajnavalkya; Vidyarnava, Sirsa Chandra (Tr.), Standish Grove Grady, Stevenson, Sinclair, Mrs., 1875-1957, Strange, Thomas, T. W. Rhys Davids (editor), T. W. Rhys Davids (translator), T. W. Rhys Davids (translator), Caroline A. F. Rhys Davids, T. W. Rhys Davids (translator), Caroline A. F. Rhys Davids (translator), T. W. Rhys Davids, Hermann Oldenberg, T.A. Swaminatha Ayar, Theodor Goldstuecker, Thomas Andrew Lumisden Strange, Thomas Steele, Thomas Strange, Thomas William Rhys Davids, Thomas William Rhys Davids (translator), Caroline Augusta (Foley) Rhys Davids (editor), Thomas William Rhys Davids (translator), Caroline Augusta Rhys Davids (editor), Thomson, Reginald, Trailokyanath Mitra, Transaleted by J.R. Gharpure, Unknown, V. Fausboll, V. H. Blackman, V. Subrahmanyasastry (translator), W. D. C. Wagiswara , Kenneth James Saunders, W. Norman Brown, W. W. Hunter, W.H. Macnaghten, W.H.D. Rouse, Waddell, L. A. (Laurence Austine), 1854-1938, Walter Eugene Clark, Wilhelm Geiger, Mabel Haynes Bode (translator), William H. Macnaghten, William H. Morley, William Jones, William Jones, Collated Graves Chamney Haughton, Standish Grove Grady, William Sir Markby, Woodward, Frank Lee; Davids, Caroline A. F. Rhys (Caroline Augusta Foley Rhys), 1857-1942, Yajñavalkya; Vijnanesvara; Srisa Chandra Vasu (translator), Yatawara, T. B, Yatawara, T.b., h.d. Bhattacharyya (editor), professor e. b. cowell.</em></p>
+<p>Machine-read texts of rare books on Buddhist and Jaina texts and the Dharmaśāstras and law books. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-ayurveda-sciences">Rare Texts: Āyurveda &amp; Sciences<a class="headerlink" href="#rare-texts-ayurveda-sciences" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 275 books by A. A. Roberts, A. F. Smith and J. Merwin, Albert Carl Koch; National Library of Medicine (U.S.), Albert Edward Foote, Albert Howard, Gabrielle. L. C Howard, Allan Webb, Andrew Buchanan, Andrew Henderson Leith, Archer, Charles, Archibald Adams, Arthur Herbert Church, Azariah Booth Shipman; Indiana Medical College; National Library of Medicine (U.S.), B.G. Seton; J. Gould, Bannerman, W. B.; London School of Hygiene and Tropical Medicine, Barrack and Hospital Improvement Commission, Bengal (India). Committee upon the Fever Hospital and Minicipal Improvements.; London School of Hygiene and Tropical Medicine, Bengal (India). Committee upon the Fever Hospital and Municipal Improvements., Bengal (India). Committee upon the Fever Hospital and Municipal Improvements.; London School of Hygiene and Tropical Medicine, Bengal (India). Drainage Committee., Benjamin B. Walker, Bhagvat Sinh, Bhim Chandra Chatterji, Bidie, George; British Medical Association; Glasgow University Library, Bombay (Presidency). Military Department., Bombay (Presidency). Plague Department; London School of Hygiene and Tropical Medicine, C. A. Gordon, C. F. Andrews, C.J. Robertson-Milne, Cantlie, James, Sir, 1851-1926.; Royal College of Surgeons of England, Charaka Club, Charaka club, Charles Alexander Gordon, Charles James Hislop Warden, Laurence Waddell, Charles Morehead, Charles Morehead; Grant Medical College and Sir Jamshedjee Jeejeebhoy Group of Hospitals; Glasgow University Library, Charles Pardey Lukis, Robert J. Blackham, Charles Turner Thackrah, Choksy, Khan Bahadur N. H.; London School of Hygiene and Tropical Medicine, Curran, William, 1927-; Royal College of Surgeons of England, D. Gopalacharlu, Daniel Oliver, Daniel Robert Thompson, David Barry; Sir William Russell, 1st Baronet, of Charlton Park; Royal College of Physicians of Edinburgh, David Boyes Smith, David C. Muthu, David Douglas Cunningham (editor), B. Simpson (editor), Donald Butter, Donald Campbell, E. A. Birch (editor), E. Carrick Freeman, East India Company; Royal College of Surgeons of England, Eatwell, W. C. B., Edward Green Balfour, Edward Green Balfour; Royal College of Surgeons of England, Edward Green Balfour; William Cullen; Charles Irving Smith; Joseph Hume; Royal College of Surgeons of England, Edward John Waring, Elizur Deming, Ernest Abraham Hart, Eustace John Kitts, Fayrer, Sir Joseph, 1824-1907.; John Tweedy; Royal College of Surgeons of England, Fayrer, Sir Joseph, 1824-1907.; Royal College of Surgeons of England, Florence Nightingale, Francis Bisset Hawkins, Frederic J. Mouat, Frederick Forbes, Friedrich A. Flückiger, Daniel Hanbury, Friedrich August Flückiger, Daniel Hanbury, Furnell, Michael Cudmore, 1829-1888.; Royal College of Surgeons of England, G. Elliot Smith, G. Sherman, Garcia de Orta, Francisco Manuel de Melo Ficalho (translator), Garcia de Orta; Charles McKew Parr (translator); Ruth Parr (translator); Francisco Manoel Carlos de Mello de Ficalho (translator), George Buist, George Stuart Hawthorne, Girindranath Mukhopadhyaya, Glasgow University Library, Gopal R. Tambe, Gopaul Chunder Roy, Government of India, Government of India, Committee on the Organization of Medical Research, Government of India, Medical Services Committee, Great Britain. General Board of Health; Royal College of Physicians, London, Great Britain. War Office. Committee on the Pay, Status and Conditions of Service of Medical Officers of the Army [and Navy]; Royal College of Physicians, London, H. H. Sir Bhagavat Sinh Jee, H. H. Sir Bhagvat Sinh Jee, H. S. Lawrence, H.R. Woolbert, Haffkine W. M. (Waldemar Mordecai Wolffe), 1860-1930.; Royal College of Physicians of Edinburgh, Hardy, G. F.; London School of Hygiene and Tropical Medicine, Harimohan Banerjee, Hart, Ernest.; London School of Hygiene and Tropical Medicine, Hedge Thompson, Heneage Gibbes, Edward Klein, Henry Vandyke Carter, Henry Vandyke Carter; Royal College of Surgeons of England, Henry Vincent Bayley, Hermann Oldenberg; Joseph Jastrow; Carl Heinrich Cornill, Hewlett, T. G.; Harvey Cushing/John Hay Whitney Medical Library, Hosea W. Libbey, Hugh Williamson, Hussain, Muhammad, I Pfleiderer, I. Pfleiderer, J. Campbell Brown, J.F. Royle, J.Y. Smith, Jacob De La Motta, James Annesley, James Boyle, James Bryden, James Bryden; Royal College of Physicians, London, James Burnes, James Collins, James Conquest Cross, James Cuningham, James Graham, James Howard Thornton, James L Bryden, James McGrigor, James Wallace, John Austin, John Fleming, John Forbes Royle, John Hovey Robinson, John Macpherson; Epidemiological Society of London; Glasgow University Library, John Macpherson; Royal College of Surgeons of England, John McCosh, John Murray, John Murray; Royal College of Surgeons of England, John Waring, Edward, Joseph A. Kay, Joseph D. Hooker, Joseph Ewart, Joseph Fayrer; British Medical Association. Bengal Branch; Royal College of Physicians, London, Joshua Duke, José Gerson da Cunha, K. D. Ghose, Kantak, Shantaram V.; London School of Hygiene &amp; Tropical Medicine Library &amp; Archives Service; London School of Hygiene and Tropical Medicine, Keelan, B.C.; Royal College of Surgeons of England, Kerala Legislative Assembly, Khan Bahadur N. H. Choksy, Khory Rustomjee Naserwanjee, Khory, Rustomjee Naservanjee.; Royal College of Surgeons of England, King, George, Kirby, Edmund A. (Edmund Adolphus), Kittredge, George A.; Harvey Cushing/John Hay Whitney Medical Library, London School of Hygiene and Tropical Medicine, London Vaccine Institution; Royal College of Physicians, London; London School of Hygiene and Tropical Medicine, M. Aurel Stein, M. F. O'Dwyer, MacKinnon, K.; Royal College of Physicians of Edinburgh, Macdowall, Cameron Joseph Francis Stuart, 1832-; Royal College of Surgeons of England, Madras (India : Presidency). Medical Committee to Inquire into the Causes of the Epidemic Fever., Christy, M., Whitelaw Ainslie, Smith, A., Madras Medical College; Royal College of Physicians of Edinburgh, Madras. Medical Board Office.; Royal College of Physicians, London, Mair, Robert Slater.; Royal College of Surgeons of England, Marjorjbanks, N. E., Martin, William, Bengal Medical Service; Glasgow University Library, McCosh, John, Medical College of Bengal; Royal College of Physicians, London, Michael Cudmore Furnell, Middleton, J.H, Muhammad Bakir bin Muhammad al-Husaini ad-Damad, N. K. Choksy, Nagendra Nath Sen Gupta, Nagendra Nath Sengupta, Narayan Chandra Bandyopadhyaya, Nasarvanji Hormasji Choksy, Nathan, R., New South Wales. Board of Health.; Bombay (India : State); London School of Hygiene and Tropical Medicine, Niya Gopal Mukerji, Norman Chevers, Nottidge Charles Macnamara; Royal College of Surgeons of England, Náráyan Dájí, P. Durrell Pank, P. Heffernan, Peter Smith, Pierre François Keraudren (translator), Pope, Thomas H. (Thomas Henry); University College, London. Library Services, Pringle, Robert, 1830-1899.; Royal College of Surgeons of England, Privy Council of the United Kingdom; Blane, Sir Gilbert, 1749-1834.; London School of Hygiene and Tropical Medicine, R. F. Alfred Hoernlé, R. Goodwin, Richard Burdekin, Raleigh, Walter; London School of Hygiene and Tropical Medicine, Reginald Bryson, Robert Baikie, Robert Elliot, Robert Hamilton, Robert Henry Elliot, Royal Asiatic Society of Bengal, Asiatick Society, Royal College of Physicians of Edinburgh, Royal College of Physicians, London, Royal College of Surgeons of England, Russick Lal Gupta, Rustomjee Naservanjee Khory, S. E. Maunsell, Samuel Bulfinch Emmons, Samuel Dickson, Samuel Dickson; Royal College of Surgeons of England, Samuel Rickard Christophers; C. A. Bently, Sanderson, William, C.E.; Royal College of Surgeons of England, Secretary (George Pearse), Shortt, John; Royal College of Surgeons of England, Society for the Resucitation of Indian Literature, Squire H. Selman, Stephen Coull Mackenzie, Stewart Clark, Surgeon-Major.; Royal College of Surgeons of England, Sydney Price James, Theophilus Parvin; Indiana State Medical Society; National Library of Medicine (U.S.), Thomas Brown, Thomas Pettigrew; Royal College of Surgeons of England, Thomas Wise, Unknown, Verney Lovett, W. B. O'Shaughnessy, W. G. Hunter, W. W. Clemesha, W.H. Neilson, Webb, Allan; Royal College of Physicians of Edinburgh, Weir, P.A.; Crofts, J., Whitelaw Ainslie, Whitelaw Ainslie; A. Smith, William Alexander Laurie, William Burns Beatson, William Campbell Maclean, John Shortt (translator), William Digby, William Dymock, C. J. H. Worden, David Hooper, William Macmichael; Royal College of Surgeons of England, William Robert Cornish, William Simpson, William Twining.</em></p>
+<p>Machine-read texts of rare books on Āyurveda, medicine and the sciences. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-ayurveda-sciences-ii">Rare Texts: Āyurveda &amp; Sciences II<a class="headerlink" href="#rare-texts-ayurveda-sciences-ii" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 11 books by Benoît de Maillet, Jean-Antoine Guer, William Pechin, David Porter (translator), Charles Pardey Lukis, Robert J. Blackham, Daniel Smith, Henry Rowe Schoolcraft, James Johnson, James Kennedy, Norman Chevers, R. T. Lyons, Richard Foreman; James W. Mahoney, S. H. Selman; Richard Carter, William Geddes.</em></p>
+<p>Machine-read texts of rare books on Āyurveda, medicine and the sciences. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-ayurveda-sciences-iii">Rare Texts: Āyurveda &amp; Sciences III<a class="headerlink" href="#rare-texts-ayurveda-sciences-iii" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 9 books by Bengal (India). Smallpox Committee; East India Company; Royal College of Surgeons of England, Edward John Waring, Edward T. Fox, Francis Bisset Hawkins, Frederick Corbyn, H. Vandyke Carter, John Andrew Turner, University of Leeds Libraries, William Tilbury Fox, T. Farquhar, Henry Vandyke Carter.</em></p>
+<p>Machine-read texts of rare books on Āyurveda, medicine and the sciences. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-ayurveda-sciences-iv">Rare Texts: Āyurveda &amp; Sciences IV<a class="headerlink" href="#rare-texts-ayurveda-sciences-iv" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 219 books by Avebury, Avebury, Lord, Bhagvat Sinh Jee, Bhishagratna, Kaviraj Kunja Lal, Burns, Francis J., blind poet.; Francis A. Countway Library of Medicine, Charles Morehead; Royal College of Surgeons of England, Chevers, Norman, Chola, Dastur, Jehangir Fardunji, Desprez, Marius Eugène.; Royal College of Surgeons of England, Donald Campbell, Dr Hakim Ahmed Husain, Drury, Heber, E. Orme (editor), Edward Hare, Edward Horace Man, Edward John Waring, Falshaw, P. Scott.; Alfred Lingard; Royal College of Surgeons of England, Frederick Corbyn, Government of India, Government of India, Calcutta University Commission, Government of India, Indian Cotton Committee, Gribble, J.D.B; Hehir, Patrick, Indian Tea Association, Indian Tea Association. Scientific Department, Indian Tea Association. Tocklai Experimental Station, J.D.B. Gribble, Patrick Hehir, James Morison, John Murray; London School of Hygiene and Tropical Medicine, John Murray; Royal College of Physicians, London, John Murray; Royal College of Surgeons of England, Kerala Legislative Assembly, Kunja Lal Bhishagratna, Kunjlal Bhishagratna (editor), Lukis, Charles Pardey, Sir.; London School of Hygiene and Tropical Medicine, M. J. BERKELEY, Robert Bell; Royal College of Surgeons of England, Robert Elliot; University College, London. Library Services, Royal Asiatic Society of Bengal, Royal College of Physicians, London, Sir Joseph Fayrer, Sir William Moore, Snyder Laurence H., Stark, James, 1814-1883; Royal College of Surgeons of England, Susruta; Bhishagratna, Kunja Lal, Kaviraj, 1865-, Susruta; Bhishagratna, Kunja Lal, Kaviraj, b. 1865, Susruta; Kunja Lal Bhishagratna (editor), T. K. R., Tebb, William, 1830-1917.; London School of Hygiene and Tropical Medicine, The Bombay Bacteriological Laboratory, Tocklai Experimental Station, United Kingdom. General Board of Health.; Gilbert Blane; Royal College of Surgeons of England, Unknown, W. E. BRENCHLEY, W. Glen Liston, Waldemar Haffkine; Royal College of Surgeons of England, William Lewis MacGregor, William Scot, William Smoult Playfair; Royal College of Surgeons of England.</em></p>
+<p>Machine-read texts of rare books on Āyurveda, medicine and the sciences. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-jyotisa-ganita-language">Rare Texts: Jyotiṣa, Gaṇita &amp; Language<a class="headerlink" href="#rare-texts-jyotisa-ganita-language" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 218 books by Alexander Cunningham, Arulnandi Sivacharya, J. M. Nallaswami Pillai, Asiatic Society (Kolkata, India), Asiatic Society of Bengal, Avadhesh Narayan Singh, B.D Basu (editor), B.D. Basu, B.v.raman, Bal Gaungaelhar Tilak, Bapudevasastrilancelotwilkinson, Basu B. D., Bhagwan Das Pathak, Bhavabhuti, editor Shripad Krishna Belvalkar, Bibhutibhusan Datta; Avadhesh Narayan Singh, Bibhutibhusan_datta, Brahmagupta, Aryabhata, Burgess, Ebenezer, C W Allen, Bombay, Calcutta. India. Imperial Record Department, Campbell, Frank, Chaturvijay, Cowell E B, D. Gopaul Chetty, D.Gopal Chetty,, Datta Bibhutibhusan, Deva, Bapu, Douglas Dewar, Ebenezer Burgess, Elbert Benjamine, Emmeline Mary Plunket, Ethel Bruce Sainsbury, Ethel Bruce Sainsbury; W. T. Ottewill, Ethel Bruce Sainsbury; William Foster, Firminger, Walter Kelly, Fitz-Edward Hall, G. R. Kaye, G.R. Kaye, Gopaul D Chetty, Government of Travancore, H. A. Rose, H. Scott Smith, H.T. Francis (translator), Haran Chandra Banerji (translator), Horace Bell, Horrwitz, E., Hugh Murray, Imperial Record Department, India. Archaeological Department, J. M. Nallasami Pillai; J. M. Nallaswami Pillai, V. V. Raman, J.M. Nallaswami Pillai, J.M. Nallaswami Pillai, B.A.,B.L.,, J.m. Nallasvami Pillai, Jagdise Chandra Chatterji, John Beames, John Bentley, John Fisk, John Warren, Journal of the Asiatic Society of Bengal, Juvenis, K. G. Sankar, K. Subramania Pillai, Kaye, G.R., Kaye, John William, L R Dillon, L.D. Swamikannu Pillai, Lee, W. A., Louis H. Gray (translator), Manen, Johan van; Asiatic Society (Calcutta, India), Maung Tin, McCrindle, J.W. (translator), Mihira, Varma, Nandalal Sinha, Nisikanta Sanyal, Not Available, P M Elders, Printed at the Times’ Press, Bombay by T W Wray, Raja Rammohum Roy, Ratilal N. Mehta, Robert Caldwell, Sachau, Edward C., Saha, Tribhuvan Laharichand, Saksena, Ram Babu, Samuel Richard Bosanquet, Alexander Hamilton, Samuel Smith and Co., Shashi Prabha Tiwari, Sorabjee Dorabjee, Spooner, D. Brainerd (David Brainerd), Sri Kantha, Translation by: A. Mahadeva Sastri, B.A.,, Srisa Chandra Vasu, Stella coeli, Sudhindra Natha Vasu, Unknown, W. Brennand, Wiliam Dwight Whitney, William D. Whitney, William Dwight Whitney, William Foster, William Skeen.</em></p>
+<p>Machine-read texts of rare books on astronomy, mathematics, grammar and the languages of India. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-jyotisa-ganita-language-ii">Rare Texts: Jyotiṣa, Gaṇita &amp; Language II<a class="headerlink" href="#rare-texts-jyotisa-ganita-language-ii" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 16 books by Asiatic Society of Bengal, Burgess, Jas., Chanda, Ramaprasad, Gray, Louis H., Grierson, G. A., Grierson, G.A., O'Connor, Percival C. Scott, R. J. POCOCK, Smith, George, Thomas Maurice, Unknown, Venkatasubbiah, A., W. T. LYNN, Webb, Edward.</em></p>
+<p>Machine-read texts of rare books on astronomy, mathematics, grammar and the languages of India. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-history-archaeology">Rare Texts: History &amp; Archaeology<a class="headerlink" href="#rare-texts-history-archaeology" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 217 books by A Cunningham, A. K. C., A. V. Williams Jackson, A. V. Williams Jackson, Romesh Chunder Dutt, Vincent Arthur Smith, Stanley Lane-Poole, H. M. Elliot, A. Yusuf Ali, Abbott, Justin E., Abraham Valentine Williams Jackson (editor), Romesh Chunder Dutt, Vincent Arthur Smith, Stanley Lane-Poole, Henry Miers Elliot, Sir, Will Hunter, Acharya, G. V., Acharya, G.V., Ananda Kentish Coomaraswamy, Anderson, John, Archaeological Survey of India, Archaeological Survey of India, Eastern Circle; Dikshit, K. N., Archaeological Survey of India, Eastern Circle; Duroiselle, C., Archaeological Survey of India, Eastern Circle; Spooner, D. B., Archaeological Survey of India, Northern Circle, Archaeological Survey of India, Punjab Circle, Archaeological Survey of India, Punjab and United Provinces Circle, Arthur Wellesley Wellington, Duke of, August Friedrich Rudolf Hoernle, Herbert Alick Stark, Berriedale Keith, Beveridge, Henry, 1799-1863, Beveridge, Henry, 1799-1863. [from old catalog], Beveridge, Henry, 1837-1929, Broughton, Thomas Duer., Burgess, J., C Murray, James Burgess, C U Aitchison, C.H. Payne, C.L. Fabri, Carlleyle A.C.L, Chandra, Ramaprasad, Charles Augustus Kincaid; Dattātraya Baḷavanta Pārasanīsa, Charles Napier North, Claude Fraser De La Fosse, D. G Apte, Dikshit, K N, Dikshit, K.N, Dowson, J., Duff, James Grant, 1789-1858, Duff, James Grant, 1789-1858; Edwardes, S. M. (Stephen Meredyth), 1873-1927, ed, Dutt, Romesh Chunder, 1848-1909, E. Washburn Hopkins, E.J. Rapson, Elliot, H. M. (Henry Miers), Sir, 1808-1853; Dowson, John, 1820-1881, Elphinstone, Mountstuart, 1779-1859, Faulkner, Alexander Smith, Francis Bradley Bradley-Birt, Frederick Sadleir Brereton, G. B. Malleson, G.U. Pope, Gabrielle Festing, George Alfred Henty, George Bruce Malleson, George Forrest, George Forrest, Bombay Secretariat, George Uglow Pope, Gholam-Hoseyn Khan, Tabataba'i, Gholam-Hoseyn Khan, Tabataba'i, b. 1727 or 8, Govind Sakharam Sardesai, Guilford Lindsey Molesworth, Faredun K. Dadachanji, H . G Keeene cie, H.H Dodwell, Har Bilas Sarda, Henry Cousens, Henry George Keene, Henry Heras, Henry Miers Sir Elliot; John Dowson, Honorary Philological Secretary, Hopkins, E. Washburn, Hugh George Rawlinson, J. C. Allen, J. D. Beglar, A.C.L. Carlleyle, J. Estlin Carpenter, J.F. Blakiston, J.N. Samaddar, Jackson, Abraham Valentine Williams, 1862-1937. ed; Dutt, Romesh Chunder, 1848-1909; Smith, Vincent Arthur, 1848-1920; Lane-Poole, Stanley, 1854-1931; Elliot, Henry Miers, Sir, 1808-1853; Hunter, Will, Jadunath Sarkar, Jahangir, Emperor of Hindustan, 1569-1627, James Burgess, James Grant Duff, James Talboys Wheeler, James Tod, James Tod, William Crooke, James Vaughan, John Clark Marshman, John Dowson (editor), John Foster George Ross-of-Bladensburg, John Malcolm, John Murray, John Watson M'Crindle (translator), Kavalam Madhava Panikkar, Krshnaji Ananta Sabhasada, Surendra Nath Sen (translator), L Prasad, Laet, Joannes de, 1593-1649; Banerjee, S. N; Hoyland, John Somervell, 1887-, Lahore. Central Museum; Whitehead, Richard Bertram, Lane-Poole, Stanley, 1854-1931, Laurence Frederic Rushbrook Williams, Laurence Hope, Law, Bimla Churn, Marshman, John Clark, 1794-1877, Marx, Karl, 1818-1883, Maurice J.D Cockle, McCrindle, John Watson, 1825-1913; Arrian. Anabasis; Curtius Rufus, Quintus; Diodorus, Siculus. Bibliotheca historica; Plutarch. Alexander; Justinus, Marcus Junianus, Meadows Taylor, Michael MacMillan, Mountstuart Elphinstone, Muhammad Qasim Hindushah Astarabadi Firishtah, N. H. Choksy, Neil B.E Baillee (translator), Nicol Macnicol (translator), Otto Rothfield, P. D. Bonarjee, P. T. Srinivasa Iyengar, Pramathanath Bandyopadhyay, Radhakumud Mookerji, Radharaman Gangopadhyay, Rajputana (Agency ), Rajputana (Agency), Ramesh Chandra Majumdar, Richard Wellesley Marquess Wellesley, Romesh Chunder Dutt, Roper Lethbridge, Royal College of Surgeons of England, Rájendralála Mitra, S A Ali, S. R Sharma, S.Krishnaswami Aiyangar, Sam Higginbottom, Sarkar, Benoy Kumar, Satya Chandra Mukerji, Saunders, Kenneth J. (Kenneth James), 1883-1937, Sānchi (India). Museum of Archaeology, Shapurji Kavasji Hodivala, Shastri, Hirananda, Shastri, Pandit Hirananda, Shuttleworth, H. Lee, Singh, Sanjit, Sir Henry Miers Elliot, John Dowson, Sir J.D. Rees, Sir Ramkrishna Gopal Bhandarkar, Sister Nivedita, Sotheby &amp; Co. (London, England), Stanley Lane-Poole, Surendra Nath Sen, T. Bloch, Temple, Richard Carnac, Sir, 1850-1931, Thomas Maurice, Trotter, Lionel J. (Lionel James), U N Ghoshal, Unknown, Vincent A. Smith, Vincent Arthur Smith, W. H. Davenport Adams, Walter Scott Seton-Karr, William F. Martin, Wolseley Haig, Yazdani, Ghulam, Zafar Hasan.</em></p>
+<p>Machine-read texts of rare books on history, archaeology, inscriptions and the gazetteers. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-history-archaeology-ii">Rare Texts: History &amp; Archaeology II<a class="headerlink" href="#rare-texts-history-archaeology-ii" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 11 books by Albrecht Weber, Charlotte Speir Manning, Kevorkian Galleries, Krishnaswami Aiyangar, Lionel Trotter, P. A. Wadia, Rivett-Carnac, J. H. (John Henry), 1839-1923, Smith, Vincent Arthur, 1848-1920, Vincent Arthur Smith.</em></p>
+<p>Machine-read texts of rare books on history, archaeology, inscriptions and the gazetteers. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-silpa-vastu-art-music">Rare Texts: Śilpa, Vāstu, Art &amp; Music<a class="headerlink" href="#rare-texts-silpa-vastu-art-music" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 102 books by A. Berriedale Keith, Alex Rea, Alice Getty, Ananda K. Coomaraswamy, Ananda Kentish Coomaraswamy, Archaeological Survey of India, Northern Circle, Archer, Arthur Berriedale Keith, Atiya Begum Fyzee Rahamin, Bainbridge, Oliver, Berriedale Keith A., Bhāsa, Bholanauth Chunder, Bourne &amp; Shepherd, Burlington Fine Arts Club, Charles Lushington, Charles Russell Day, Coomaraswamy, Ananda Kentish, 1877-1947, Dacca Museum, E. P. Horrwitz, E.B. Havell, Ernest Binfield Havell, Ernst Arthur Voretzsch, F. H. Gravely, T. N. Ramachandran, Forbes Watson, Francis Bernier, G. Sanderson, George William De Rhe-Philipe, George, Sir, 1851-1930 Watt, Gurwood, Colonel, H. Clive Barnard, Havell, E. B. (Ernest Binfield), 1861-1934, Henry Cotton, Henry Cousens, Henry Hardy Cole, Horace Hayman Wilson, Humphry Repton, J. Burgess, J. F Blacker, J. Geoghegan, J. N. Gupta, JF Blacker, James Fergusson, John Comfort Fillmore, John Griffiths, John Marshall, John Pickford, John Woodroffe, Kende Galleries at Gimbel Brothers, Ludwig Bachhofer, Majumdar, N. G., N.J. Krom, Percy Brown, Prasanna Kumar Acharya, Rajendralala Mitra, Ramaprasad Chanda, Renton-Denning, J., Richard Phené Spiers, S. J. Teller &amp; Co, S.M. Tagore, Sayid Ali Bilgrami, Stella Kramrisch, T. A. Gopinatha Rao, Tagore, Sourindro Mohun, 1840-1914, Unknown, Vincent A. Smith, W. Hoffmeister, W.E. Gladstone Solomon, Wilmot Corfield, Wilson, Horace Hayman.</em></p>
+<p>Machine-read texts of rare books on architecture, sculpture, painting, music and drama. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-silpa-vastu-art-music-ii">Rare Texts: Śilpa, Vāstu, Art &amp; Music II<a class="headerlink" href="#rare-texts-silpa-vastu-art-music-ii" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 51 books by Archaeological Survey of India, Northern Circle, Belnos, S.C., Brown, Percy, 1872-1955, Charles Wakefield Cadman, Coomaraswamy, Ananda, Coomaraswamy, Ananda K., Coomaraswamy, Ananda Kentish, 1877-1947, Daniell, William, Densmore, Frances, Dey, Mukul, 1895-1989, Duncan, E.A., E.B. havell, Edwin A. Barber, Getty, Alice, Hamilton Bell, Havell, E.B., Herringham, Lady, Horrwitz E P, Horrwitz, E. P. (Ernest Philip), b. 1866, Kapaleswar, Kirtikar Padmavati, Kramrisch, Stella, Lanman, Charles R., Mackenzie, J. C., Madras Government Museum, Not Available, Public work department Govt of Bengal, Rodgers, Chas J., Royal India, Pakistan, and Ceylon Society, Sella Kramrisch (editor), Shruti, Shuttleworth, H. Lee, Stella Kramrisch, Stuart, Evelyn Marie, Tagore, Sourindro Mohun, Tagore,sourindro Mohun, Unknown, W. H. Sykes, Waddell, L.A., Warren, S.J., Wilson, H. H. (Horace Hayman), 1786-1860, Wilson, H. H. (Horace Hayman), 1786-1860. tr.</em></p>
+<p>Machine-read texts of rare books on architecture, sculpture, painting, music and drama. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-folklore">Rare Texts: Folklore<a class="headerlink" href="#rare-texts-folklore" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 137 books by A. V. Williams Jackson, A.E. Dracott, Abdul Hamid Minhas, Alfred Reginald Radcliffe-Brown, Ali Meer Hassan, Aline Van Dort, Annie Wood Besant, Anton Schiefner, William Ralston Shedden Ralston (translator), Arthur W. Ryder, Augusta Klein, B. A. Gupte, B.A. Gupte, Balkrishna Atmaram Gupte, Benoy Kumar Sarkar, Hemendra Kishor Rakshit, Bhahadur D.sen Rai, Bihar research society, Brown, W. Norman, Burgess, Jas., Burgess, Jas. (Ed.), Burnouf, Eugene; Stephens, Winifred; Cranmer-Byng, L., C A Kincaid, C.A. Kincaid, Charles Augustus Kincaid, Charles Swynnerton, Christian Lassen, Crooke, W., Das, Day, Lal Behari, 1826-1894, Deming, Therese (Osterheld), 1874-; Deming, Edwin Willard, 1860-1942, ill, Dineschandra Sen, Dineshchandra Sen, Donald A. Mackenzie, Donald Alexander Mackenzie; Warwick Goble, Dr. Bulmer, E. M Gordon, Edgar Thurston, Elaine Goodale Eastman, F. Anton Von Schiefner, F.W. Bain, Fa Xian, James Legge (translator), Fletcher, Alice C., Flora Annie Webster Steel, Florence Mrs Griswold, Francis Bradley Bradley-Birt, Abanindranath Tagore, G. R. Subramiah Pantulu, Ganeshji Jethabhai; N. M. Dhruva, Georgiana Kingscote, S. M. Natesa Sastri, Georgiana Wolff Kingscote, S. M. Natesa Sastri, Gurusaday Dutt, H. Parker (translator), Hanford Lennox Gordon, Hardy, R. Spence, Haridas; Moroba, Ragoba (Tr.), Haskell institute, Haughton, Henry Parker, Herman Jensen, J. M. Macfie, J. Owen Dorsey, Jatakas; Rouse, W. H. D. (William Henry Denham), 1863-1950, John Aikin, John Henry Rivett-Carnac, Joseph Jacobs, K. J. Saunders (translator), Kincaid, C. A. (Charles Augustus), 1870-1954, comp, Lal Behari Day, M W Carr, M. Frere, Maharanee Sunity Devee, Margaret Johnston, Marguerite Aspinwall, Mary Eliza Isabella Frere, Mary Frere, Mary Stokes Wayne; Maive S. H Stokes, Michael Macmilan, Milly Cattell, Morley, Henry, 1822-1894; Wilkins, Charles, Sir, 1750-1836, Muhammad, Ghulam, N. B. Dennys, N.A., Not Available, Oman, John Campbell, Philalethes; Knox, Robert, Ram Satya Mukharji, Ram Satya Mukharji (editor), Richard Wilson, S. B. Banerjea; Francis Henry Skrine, S. Mukerji, S. O. Heinemann, Shovona Devi, Sister Nivedita, Somadeva Bhatta, Norman Mosley Penzer (translator), Charles Henry Tawney (translator), Srisa Chandra Vasu, Stokes, Maive S. H, T. C. Buckland, T. C. Hodson, T. K. Gopal Panikkar, T.k. Gopal Panikkar, Thomas Callan Hodson, Thornhill, Mark, Toru Dutt, Unknown, W. Crooke, W. Norman Brown, W. Trego Webb, Wahburn Hopkins, Wilkins, Charles, Sir, William Crooke, William Crooke, W. H. D. Rouse, William Jones, William McCulloch, William Morton, William Waterfield, William Waterfield (translator), Sir George Grierson (editor).</em></p>
+<p>Machine-read texts of rare books on the folk tales, songs and customs of India. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h2 id="how-it-was-produced">How it was produced<a class="headerlink" href="#how-it-was-produced" title="Permanent link">&para;</a></h2>
+<p>The web edition of the books that have a print edition is generated from its LaTeX sources. Nothing is retyped: when the sources change, the site is generated again from them. In the conversion:</p>
+<ul>
+<li>each chapter becomes a page, and each book has a landing page with the preface and the list of chapters;</li>
+<li>chapter, section, figure, table and appendix numbers are those of the print edition, and cross-references such as "Chapter 3" or "Table 4.2" link to their targets;</li>
+<li>the boxes of the print edition (verses, key concepts, scholarly notes, safety notes and the others) appear as boxes with their titles; safety notes are always kept;</li>
+<li>citations are rendered in author-date form and link to the bibliography page of the book, which lists every entry of the print bibliography;</li>
+<li>diagrams drawn in TikZ are compiled with each book's own settings and shown as vector graphics (SVG);</li>
+<li>mathematics is typeset with MathJax;</li>
+<li>print-only material is left out: page numbers and running heads, ornaments, the printed contents lists and, in volume 13 of <em>Bhāratīya Jñāna Paramparā</em>, the printed index. Page numbers of the print edition are therefore not shown; please cite by chapter and section.</li>
+</ul>
+<p>The field guides, the course books and the English book were written as web pages or Markdown. They are converted to the same form: each chapter is one page, its sections are numbered, boxes keep their titles, code is shown with a language, mathematics is typeset with MathJax, diagrams are shown as vector graphics, and the exercises of the English book have their answers folded away until they are opened. They have no print edition, so their numbers are those of the web edition.</p>
+<h2 id="images">Images<a class="headerlink" href="#images" title="Permanent link">&para;</a></h2>
+<p>The print editions contain photographs and other raster images. A photograph is reproduced in the web edition only if its licence has been confirmed for this use. Every other photograph is replaced by a grey note, "Photograph not reproduced in the web edition (licence not confirmed)", and its caption is kept so that the text still reads in full. The diagrams drawn in the books' own sources are included in full.</p>
+<h2 id="your-interests">Your interests<a class="headerlink" href="#your-interests" title="Permanent link">&para;</a></h2>
+<p>On your first visit the front page asks what you would like to read: one or more streams (Science, Engineering &amp; Technology, Computers &amp; IT, Languages and the others), and, if you like, the subjects within them and a level. The front page, the Categories menu and All books then show those books first, with <strong>Show all</strong> a tap away; <strong>Continue reading</strong> always shows every book you have opened. The choice is kept in this browser only.</p>
+<p class="pk-int-about" markdown="0"><button type="button" class="pk-btn pk-btn-quiet" data-pk-interests>Change interests</button> <span class="pk-int-now"></span></p>
+<h2 id="reading-on-this-site">Reading on this site<a class="headerlink" href="#reading-on-this-site" title="Permanent link">&para;</a></h2>
+<p>The books are published for reading on this site only. A tap on a cover on the front page opens the book in a full-screen reader, at the place where you stopped or, for a book you have not read, at its preface or first chapter. The small <strong>i</strong> button on a cover opens the page of the book itself: its description, <strong>Start reading</strong> or <strong>Continue</strong>, <strong>Keep for offline reading</strong> and the full contents, with the chapters you have read marked.</p>
+<p>In the reader, turn pages by tapping or clicking the edges of the screen, swiping, or with the arrow keys, Page Up/Page Down and the space bar; at the end of a chapter the next turn continues with the next chapter. A tap in the middle shows the controls, which hide again while you read. The bottom of the screen shows the page in the chapter, the time left in it (from your own reading speed; a tap shows the time left in the book, or the pages) and how far you are through the book; the slider in the controls, with a mark for each chapter, moves anywhere in the book. On a wide landscape screen two pages are shown side by side.</p>
+<ul>
+<li><strong>Aa</strong> sets the typeface (a serif, a book serif or a sans-serif face), the size of the type, the light and warmth of the page, the line spacing, the margins, justified or ragged text, how pages turn, and the page colour: white, sepia, dark, black, or <strong>Auto</strong>, which follows your device (with <strong>Night</strong>, the page turns dark from 8 pm to 6 am).</li>
+<li><strong>More</strong> (the three dots) holds search, <strong>Read aloud</strong> (the browser reads the page in the language of the book and turns the pages), <strong>Present</strong>, your bookmarks and notes, and full screen. Select a word to <strong>Look up</strong> its meaning in Wiktionary.</li>
+<li>The contents panel lists the chapters and sections, with a <strong>Go to</strong> box; its other tabs list your <strong>bookmarks</strong> and your <strong>highlights and notes</strong>. Select a passage to highlight it or add a note; the bookmark button marks the page.</li>
+<li>The search button searches the text of the book.</li>
+<li>A tap on a figure shows it full screen, where it can be zoomed; wide tables and code open full screen too. Footnotes, references to figures, tables and sections, and citations open in a small window, from which you can go to them.</li>
+<li>Keys: arrows and space turn pages, <strong>C</strong> contents, <strong>A</strong> settings, <strong>B</strong> bookmark, <strong>/</strong> search, <strong>+</strong> and <strong>-</strong> text size, <strong>?</strong> all the keys, <strong>Esc</strong> closes.</li>
+</ul>
+<p>Your settings, bookmarks, highlights and notes and your place in each book are kept only in this browser, on this device.</p>
+<h2 id="reading-as-an-app">Reading as an app<a class="headerlink" href="#reading-as-an-app" title="Permanent link">&para;</a></h2>
+<p>Pustakālaya can be installed as a reading app. On an iPad or iPhone, open the site in Safari, tap the Share button and choose <strong>Add to Home Screen</strong>; the books then open full screen from their own icon, without the browser's address bar. On a laptop, Chrome and Edge show an install button at the right of the address bar (or <strong>Install</strong> in the browser menu). On Android, Chrome offers <strong>Install app</strong> or <strong>Add to Home screen</strong> in its menu. The page <a href="install.html">Get the app</a> has the steps for each device.</p>
+<p>Pages you have opened are remembered for reading without a connection. To keep a whole book, use <strong>Keep for offline reading</strong> on the page of the book (the <strong>i</strong> button on its cover): every chapter, the front and back matter and the figures and photographs of the book are then stored in your browser, with a progress bar while this happens, and the book is marked <strong>Available offline</strong>. <strong>Remove from this device</strong> frees the space again. When a new edition of the site is published, a small notice offers to reload, and books you have kept are brought up to date the next time you are online. The front page shows the book you are reading under <strong>Continue reading</strong>, and on each cover you have started, how far you have read; a book kept on the device is marked on its cover. All of this is stored only in your browser.</p>
+<h2 id="adding-a-book">Adding a book<a class="headerlink" href="#adding-a-book" title="Permanent link">&para;</a></h2>
+<p>Books are added to the library one repository at a time. If you have written a book, in Markdown, LaTeX or HTML, the page <a href="publish.html">Publish your book</a> shows how to start from the template, check the book and send it, and the <a href="format.html">Book Format</a> describes the format in full.</p>
+<h2 id="image-credits">Image credits<a class="headerlink" href="#image-credits" title="Permanent link">&para;</a></h2>
+<p>No photographs are reproduced in this edition at present, because no photograph has yet had its licence confirmed. Credits will be listed here when photographs are added.</p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="subjects/index.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Categories">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Categories
+</div>
+</div>
+</a>
+<a href="install.html" class="md-footer__link md-footer__link--next" aria-label="Next: Get the app">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Get the app
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="about.html">About this library</a> &middot;
+<a href="publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="assets/mathjax.js?v=773adb7420"></script>
+<script src="assets/viz.js?v=97faa5745a"></script>
+<script src="assets/remote.js?v=cf7f07b4ba"></script>
+<script src="assets/scans.js?v=2ced2b00fc"></script>
+<script src="assets/reader.js?v=96514a4aef"></script>
+<script src="assets/app.js?v=29ce824190"></script>
+<script src="assets/slides.js?v=dca590e2bf"></script>
+<script src="assets/speak.js?v=c93b47b712"></script>
+<script src="assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
