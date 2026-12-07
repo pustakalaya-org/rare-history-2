@@ -1,0 +1,790 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history-2/rare-history-2/lib-secretsocieties03heckgoog-text/the-templars.html">
+<link rel="prev" href="book-v-knights-templars.html">
+<link rel="next" href="book-vi-free-judges.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=9dfdf72246"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>24. THE TEMPLARS. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#241-the-templars" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+24. THE TEMPLARS.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The secret societies of all ages and countries (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-secret-societies-of-all-ages-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SECRET SOCIETIES OF ALL AGES AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="analytical-table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANALYTICAL TABLE OF CONTENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i-ancient-mysteries.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BOOK I. ANCIENT MYSTERIES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-magi.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE MAGI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mithraics.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE MITHRAICS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-brahmins-and-gymnosophists.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. III. BRAHMINS AND GYMNOSOPHISTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-egyptian-mysteries.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. IV. EGYPTIAN MYSTERIES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="metamorphoses-of-the-legend-of-isis.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. METAMORPHOSES OF THE LEGEND OF ISIS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-chinese-and-japanese-mysteries.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VI. CHINESE AND JAPANESE MYSTERIES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-mexican-and-peruvian-mysteries.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. VII. MEXICAN AND PERUVIAN MYSTERIES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-the-druids.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. VIII. THE DRUIDS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix-scandinavian-mysteries.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. IX. SCANDINAVIAN MYSTERIES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-emanationists.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. BOOK II. EMANATIONISTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-cabala.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE CABALA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-the-gnostics.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. II. THE GNOSTICS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii-religion-of-love.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. BOOK III. RELIGION OF LOVE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sons-of-the-widow.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SONS OF THE WIDOW.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-the-gay-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. II. THE GAY SCIENCE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-consolation.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE CONSOLATION.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-chivalry.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. IV. CHIVALRY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv-ishmaelites.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. BOOK IV. ISHMAELITES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lodge-of-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE LODGE OF WISDOM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-the-assassins.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. II. THE ASSASSINS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-the-druses.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. III. THE DRUSES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v-knights-templars.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. BOOK V. KNIGHTS TEMPLARS.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+24. THE TEMPLARS.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-templars.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+24. THE TEMPLARS.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#241-the-templars" class="md-nav__link">
+<span class="md-ellipsis">
+24.1 THE TEMPLARS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="book-vi-free-judges.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. BOOK VI. FREE JUDGES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-the-holy-vehm.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. I. THE HOLY VEHM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-the-beati-paoli.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. II. THE BEATI PAOLI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vii-alchymists.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. BOOK VII. ALCHYMISTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-the-alchymists.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. I. THE ALCHYMISTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-rosicrucians.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. II. ROSICRUCIANS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-viii-freemasons.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. BOOK VIII. FREEMASONS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-the-legend-of-the-temple.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. I. THE LEGEND OF THE TEMPLE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-origin-traditions.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. II. ORIGIN. TRADITIONS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-rites-and-customs.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. III. RITES AND CUSTOMS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lodge.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. THE LODGE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-genuine-and-spurious-masonry.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. V. GENUINE AND SPURIOUS MASONRY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-ceremonies-of-initiation.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. VI. CEREMONIES OF INITIATION.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-the-holy-royal-arch.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. VII. THE HOLY ROYAL ARCH.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-grand-elect-knight-of-kadosh.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. VIII. GRAND ELECT KNIGHT OF KADOSH.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix-prince-of-rose-croix.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. IX. PRINCE OF ROSE-CROIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rites-of-misraim-and-memphis.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE RITES OF MISRAIM AND MEMPHIS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xi-modern-knights-templars.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. XI. MODERN KNIGHTS TEMPLARS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xii-freemasonry-in-england-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. XII. FREEMASONRY IN ENGLAND AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiii-freemasonry-in-france.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. XIII. FREEMASONRY IN FRANCE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiv-the-chapter-of-clermont-and-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. XIV. THE CHAPTER OF CLERMONT AND THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xv-the-relaxed-observance.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. XV. THE RELAXED OBSERVANCE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xvi-the-congress-of-wilhelmsbad.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. XVI. THE CONGRESS OF WILHELMSBAD.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xvii-masonry-and-napoleonism.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. XVII. MASONRY AND NAPOLEONISM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xviii-freemasonry-the-restoration-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. XVIII. FREEMASONRY, THE RESTORATION AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xix-freemasonry-in-italy.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. XIX. FREEMASONRY IN ITALY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cagliostro-and-egyptian-masonry.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. CAGLIOSTRO AND EGYPTIAN MASONRY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxi-adoptive-masonry.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. XXI. ADOPTIVE MASONRY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxii-androgynous-masonry.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. XXII. ANDROGYNOUS MASONRY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxiii-persecutions-of-freemasonry.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. XXIII. PERSECUTIONS OF FREEMASONRY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxiv-schismatic-rites-and-sects.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. XXIV. SCHISMATIC RITES AND SECTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxv-diffusion-of-the-order.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. XXV. DIFFUSION OF THE ORDER.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxvi-futility-of-modern-freemasonry.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. XXVI. FUTILITY OF MODERN FREEMASONRY.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#241-the-templars" class="md-nav__link">
+<span class="md-ellipsis">
+24.1 THE TEMPLARS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-24-the-templars">Chapter 24: THE TEMPLARS.<a class="headerlink" href="#chapter-24-the-templars" title="Permanent link">&para;</a></h1>
+<h2 id="241-the-templars">24.1 THE TEMPLARS.<a class="headerlink" href="#241-the-templars" title="Permanent link">&para;</a></h2>
+<p>147.</p>
+<p>FOUNDATION of Order.— 1!he Order of the Knights of the Temple arose out</p>
+<p>J of the Crosades. In 1118 nine valiant</p>
+<p>^ and pious knights formed themselves into an association which united the characters of the monk and the knight. They selected for their patroness " La douce mere de Dieu," and bound themselves to live according to the roles of St. Augustine, swearing to consecrate their swords, arms, strength, and lives, to the defence of the mysteries of the Christian faith; to pay absolute obedience to the Girand Master ; to encounter the dajogers of the seas and of war, whenever commanded, and for the love of Christ ; and even when opposed sii^ly to three infidel foes not to retreat. They also took upon themselves the vows of chastity and poverty, promised not to go over to any other Order, nor to surrender any wall or foot of land. King Baldwin II. assigned thorn a portion of his palace^ and, as it stood near the Church of the Temple, the abbot gave them a street leading from it to the palace, and hence they styled themselves ^^ Soldiery of the Temple *' (militia tempU).</p>
+<p>148. Progress of the Order, — The first nine years which elapsed after the institution of the Order, the Templars lived in great poverty ; Hugh des Payens and Godfrey of St. Omer, the founders, had but one war-horse between them, a fact commemorated on the seal of the Order, which represents two knights seated on one charger. Soon after. Pope Honorius confirmed the Order, and appointed a white mantle — ^to which Eugenius III. aflSxed a red cross on the breast — to be the distinguishing dress of the Templars. The Order also assumed a banner formed of cloth, striped white and black, called Beauseant (in old French a piebald horse) , which word became the battle-cry of the knights. The banner bore a cross and the inscription, ^^ Non nobis, Dondne, sed nondni tuo da gloriamj^ Thenceforth many knights joined the Order, and numerous powerful princes bestowed considerable possessions upon it. Alfonso, king of Arragon and Navarre, even appointed the Templars his heirs, though the country refused to ratify the bequest. Thus they became the richest proprietors in Europe, until they possessed about nine thousand commanderies, situated in vario¥U3 countries of Europe and in Palestine, with an annual rental of one hundred and twelve million francs. 149 . Accov/nt of Oormncmderiee . — ^Their commanderies were situate in their eastern and western provinces, the former embracing Jerusalem, Tripoli, Antioch, Cyprus ; the latter, Portugal, Castile and Leon, Arragon, France, including Flanders and the Netherlands, England, Ireland, Germany, Italy, and Sicily. Whilst Jerusalem was in the hands of the Christians, the chief seat of the Templars was in that city ; afterwards it was transferred to Paris, where they erected the large building until lately known as the Temple. It was in this building that Philip the Fair took refuge on the occasion of a riot which took place in 1306, where the Templars protected him until the fury of the people had calmed down. The Knights, it is said, incautiously displayed to the royal cupidity their immense treasures. On a subsequent, but far more momentous rising, the pile which served an ungrateful King for an asylum, became the prison of an unfortunate successor ; recently this memento of royal perfidy, and of an ayenging fate that struck the innocent, has been levelled to the ground.</p>
+<p>150. Imputations against the Order, — Towards the end of the twelfth century the Order counted about thirty thousand members, mostly French, and the Grand Master was generally chosen from among the French. Through the great number of their affiliated members they could raise a latge army in any part of the Eastern world ; and their fleet monopolized the commerce of the Levant. Hence they departed fro(m their original humility and piety, Palestine was lost, and they made no eflfort to recover it ; but frequently drew the sword — ^which was only to be used in the service of God, as they understood the phrase — ^in the feuds and warfares of the countries they inhabited. They became proud and arrogant. When dying, Eichard Coeur de Lion said, " I leave avarice to the Cistercian monks, luxuriousness to the begging friars, pride to the Templars;^' and yet perhaps they only felt their own power. The English Templars had dared to say to Henry III., '^ You shall be king as long as you are just '/^ portentous words which supplied matter for meditation to that Philip of France who, Kke many other princes, wished to be unjust with impunity. In Castile, the Templars, Hospitallers, and Knights of St. John, combined against the King himself. Perhaps they aimed at universal dominion, or at the establishment of a Western sovereignty, like the Teutonic Ejiights of Prussia, the Hospitallers in Malta, or the Jesuits in Paraguay ? But there is scarcely any ground for these imputations, especially the first, considering that the members of the Order were scattered aU over the earth, and might at the utmost have attempted to seize the government of some individual state, as that of Arragon for instance; but not to carry out a scheme. for which even the forces of Charlemagne had been inadequate. Abcusations better founded were, that they had disturbed the kingdom of Palestine by their rivaby with the Hospitallers ; had concluded leagues with the infidels ; had made war upon Cyprus and Antiochia ; had dethroned the King of Jerusalem, Henry II. ; had devastated Greece and Thrace ; had refused to contribute to the ransom of Saint Louis; had declared for Arragon against Anjou — ^an unpardonable crime in the eyes of France — with many other accusations. But their greatest crime was that of being exceedingly wealthy ; their downfall was therefore determined upon.</p>
+<p>151. Plots against the Order, — PhiKp the Pair had spent his last sou. The victory of Mons, worse than a defeat, had ruined him. He was bound to restore Guyenne, and was on the point of losing Flanders. Normandy had risen against a tax which he had been obliged to withdraw. The people of the capital were so opposed to the government, that it had bee^ found necessary to prohibit meetings of more than five persons. How was money to be obtained under these circumstances ? The Jews could give no more, because all they had had been extorted from them by fines, imprisonment, and torture. It was necessary to have recourse to some grand confiscation, without disgusting the classes on whom the royal power relied, and leading them to believe, not that booty was aimed at, but the punishment of evil doers, to the greater glory of religion and the triumph of the law. At the instigation of Philip the Pair libels were published against the Order of the Knights Templars, in which the most absurd charges were made against the members, accusing them of heresy, impiety, and worse crimes* Great weight was attached to the statements made against the Templars by two renegades of the Order, the Florentine EofB Dei, and the prior of Montfaucon, which latter, having been condemned by the Grand Master to imprisonment for life for his many crimes, made his escape, and became the accuser of his former brethren.</p>
+<p>152. Attentions paid to Ghrand Master, — Bertrand de Got, who by the influence of the French King had become Pope under the title of Clement V., was now urged by the former to fulfil the last of the five conditions on which the King had enabled him to ascend the chair of St. Peter. The first four conditions had been named, but Philip had reserved the naming of the fifth till the fit moment should arrive ; and from his subsequent conduct there can be no doubt that the destruction of the Order of the Temple was the condition that was in the King's mind when he thus alluded to it. The first step was to get the Grand Master, James de Molay, into his power. At the request of the Pope that he would come to France to concert measures for the recovery of the Holy Land, he left Cyprus and came to Paris in 1307^ accompanied by sixty knights, and bringing with him 150,000 floribas of gold, and so much silver that it formed the lading of twelve horses, which he deposited in the Temple in that city. To lull him into false security, the King, whose plan was not yet quite ripe for execution, treated the Grand Master with the greatest consideration, made him the godfather of one of his sons, and chose him with some of the most distinguished persons to carry the pall at the funeral of his sister-in-law. The following day he was arrested with all his suite, and letters having in the meantime been sent to the King^s officers in the provinces on the 13th of October, 1307, to seize upon all the Templars, their houses and property throughout the kingdom, many thousand members of the Order, knights and serving brothers, were thus made prisoners.</p>
+<p>153. Cha/rges against the Templars. — The Templars were accused of denying Christ, the Virgin, and the Saints, and of spitting and trampling on the cross ; of worshipping in a dark cave an idol in the figure of a man covered with an old human skin, and having two bright and lustrous carbuncles for eyes ; of anointing it with the fat of young children roasted, of looking upon it as their sovereign God ; of worshipping the devil in the form of a cat; of burning the bodies of dead Templars and giving the ashes to the younger brethren to eat and drink mingled with their food. They were charged with various unnatural crimes, fiightful debaucheries, and superstitious abominations, such as only madmen could have been guilty of. To make them confess these crimes they were put to the torture, not only in France, but also in England, for Edward II. leagued with Philip to destroy the Order. Many knights in the agonies of the torture confessed to the crimes they were charged with, hundreds expired under it without making any confession, many staa^ed or killed themselves in other ways in prison. The trial was protracted for years ; the persecution extended to other countries ; in Germany and Spain and Cyprus the Order was acquitted of all guilt ; in Italy, England, and France, however, their doom was sealed, though for a moment there seemed a chance of their escaping, for the Pope seeing that Philip and Edward had seized all the money and estates of the Templars, and seemed inclined to deprive him of his share of the spoil, began to side with the Order. But on some concessions being made to him by the two Kings, he again supported them; though in the end we find him complaining of the small share of the booty that came into his hands.</p>
+<p>154. Bv/rmng of Knights. — The tedious progress of the sham trial was occasionally enlivened by the public execution of knights who refused to acknowledge crimes of which they were not guilty. Fifty-nine gallant knights were led forth in one day to the fields at the back of the nimnery of St. Antoine, where stakes had been driven into the ground, and fagots and charcoal collected. The knights were oflTered pardon if they would confess ; but they all refused and were burned by slow fires. At SenUs nine were burned, and many more in other places^ On all these occasions, as well as in the awful scenes of the torture-chamber, the Dominican friars were the mocking witnesses.</p>
+<p>155. James de Malay. — The Grand Master remained in prison five years and a half; and there is no doubt that he was repeatedly put to the torture* The confession he was said to have made was probably a forgery. Finally, on the 18th March, 1313, he and Guy, the Grand Preceptor of thq Order, were burnt by a slow fire on a small island in the Seine, between the royal gardens and the church of the Hermit Brethren, where afterwards the statue of Henry IV. was erected, both to the last moment asserting the innocence of the Order.</p>
+<p>156. Mysteries of the Knights Templars, — Without laying too much stress on confessions extorted by violence, or denunciations proceeding from revenge, cupidity, and servility, it is manifest that the Templars, in their ordinances, creed, and rites, had something which was peculiar and secret, and totally different from the statutes, opinions, and ceremonies of other religio-military associations. Their long sojourn in the East, in that dangerous Palestine which overflowed with schismatic Greeks and heretics, who, driven from Constantinople, took refiige with the Arabs ; their rivalry with the Hospitallers; their contact with the Saracen element ; finally, the loss of the Holy Land, which injured them in the opinion of the world, and rendered their lives idleall these and many other circumstances would act on this institution in an unforeseen manner, differing from the tendencies of the original constitution, and mix up therewith ideas and practices little in accordance with, nay, in total antagonism to, the orthodox thought that had originated, animated, and strengthened this military brotherhood.</p>
+<p>157. The Temple and the Church. — ^The very name may in a certain manner point to a rebellious ambition. Temple is a more august, a vaster and more comprehensive denomination than that of Church. The Temple is above the Church; this latter has a date of its foundation, a local habitation; the former has always existed. Churches fell ; the Temple remains as a symbol of the parentage of religions, and the perpetuity of their spirit. The Templars might thus consider themselves as the priests of that religion, not transitory, but permanent; and the aspirants could believe that the Order constituting them the defenders of the Temple, intended to initiate them into a second and better Christianity, into a purer reKgion. Whilst the Temple meant for the Christian the Holy Sepulchre, it recalled to the Mussnlman the Temple of Solomon; and the legend which referred to this latter served as a bond to the rituals of the Freemasons and other secret societies. '</p>
+<p>158. The Temple the Symbol of the Holy Spirit. — In another sense, the Church may be called the house of Christ ; but the Temple is the house of the Holy Spirit. It is that religion of the Spirit which the Templars inherited from the Manichseans, from the Albigenses, from the sectarian chivalry that had preceded them. Defenders of the Sepulchre of Christ, they remained faithful to their trust, but considered that He had come on earth only to preach in the name of the Eternal Spirit, to whom their principal, worship was addressed ; and, like the Gnostics, and Manichseans, they celebrated Pentecost rather than Easter, because in the former the Divine Spirit itself had descended and spread itself over the face of the earth. This, in a certain sense, was an amplification, and in another a denial, of the Catholic dogma. The Holy Spirit is the universal conscience.</p>
+<p>159. DocMnesofTempla/rs. — The initiatory practices, the monuments, even the trial, show this prevalence of the religion of the Spirit in the secret doctrines of the Temple. The Templars drew a great portion of their sectarian and heterodox tendencies from the last epic 'cycle of the middle ages — ^from that period in which chivalry, ptirified and organized, became a pilgrimage in search of the San Greal, the mystic cup that received the blood of the Saviour; from that epoch in which the East, in invasions, armed and unarmed, with the science of the Arabs, with poetry and heresies, had turned upon the West.</p>
+<p>160. ImtiaUon. — Much has been said about the mode of initiation — that it took place at night in the chapel, in the presence of the chapter, all strangers being strictly excluded j that licentious rites attended it, and that the candidate was compelled to deny, curse, and spit upon the cross — that cross for which they had shed so much of their own blood, sacrificed so many of their own lives. We have seen that this was one of the chief accusations brought against the Order. Was there any truth in it ? It seems most probable there was; but the practice may be ex- . plained as in the following paragraph.</p>
+<p>161. Cursing and Spitting on the dross Explained. — Such a practice need not surprise us in an age in which churches were turned into theatres, in which sacred things were profaned by grotesque representations, in which the ancient mysteries were reproduced to do honour, in their way, to Christ and the saints. The reader may also bear in mind the extraordinary scenes afterwards represented in the Miracle Plays. I^ow the aspirant to the Templar degree was at first introduced as a sinner, a bad Christian, a renegado. He denied, in fact, after the manner of St. Peter ; and the renunciation was frequently expressed by the odious act of spitting on the cross. The fraternity undertook to restore this renegado, to raise him all the higher the greater his fall had been. Thus at the ^Festival of the Idiots, the candidate presented himself as it were in a state of imbecility and of degradation, to be regenerated by the Church. These comedies, rightly understood at first, were in course of time falsely interpreted, scandalizing the faithful, who had lost the key of the enigma. The Templars had adopted similar ceremonies. They were scions of the Cathari (123) and Manichaeans. Now the Cathari despised ^he cross (124), and considered it meritorious to tread it under foot. But with the Templars this ceremony was symbolical, as was abundantly proved during their trial ; and had indeed reference to Peter's thrice-repeated denial of Christ.</p>
+<p>162. The Templars the Opponents of the Pope, — But there may have been another and special reason for introducing this ceremony, and ever keeping the treachery of Peter before the mind of the members of the Order. We have seen that the Templars, during and in consequence of their sojourn in the East, attached themselves to the doctrines of the Gnostics and Manichaeans, — as is sufficiently attested, were other proofs wanting, by the Gnostic and cabalistio symbols discovered in and on the tombs of Knights Templars, — ^which appeared to them less, perverted than those of the priests of Eome. They also knew the bad success the proclamation of Christ^s death on the cross had had at Athens, in consequence of -^schylus' tragedy, ^'Prometheus Vinctus/^ wherein Oceanus denied his friend, when God made him the. sacrifice for the sins of mankind, just as Peter, who lived by the ocean, did with regard to Christ. The Templars, therefore, came to the conclusion that all these gods, descended from the same origin, were only religious and poetic figures of the sun ; and, seeing the bad use made of the doctrines connected therewith by the clergy, they renounced St. Peter, and became Johannites, or followers of St. John. There was thus a secret schism, and according to some writers, it was this, together with the opposition to Eoman Catholicism which it implied, as well as their great wealth, which was among the causes of their condemnation by the court of Eome.</p>
+<p>163, Baphomet. — The above explanation may also aflford a clue to the meaning and name of the idol the Templars were accused of worshipping. This idol represented a man with a long white beard, and the name given to it was Baphomet, a name which has exercised the ingenuity of many critics, but the only conclusions arrived at by any of them as to its origin and meaning, and deserving consideration, are those of Nioolai, who assumes that it was derived from j3«(pii /xtjTto?, the '^ baptism of wisdom,^^ and that the image, which sometimes had three heads, represented God, the universal Father; and that of De Quincey, to which latter I myself incline, that the figure, sometimes represented with two heads only, meant the two chiefs against whom the Templars directed their hostility, ^z. the Pope and Mahomet, and in the name Baphomet they intertwisted the names of both, by cutting off the first two letters of Mahomet, and substituting Bap or Pap, the first syllable of Papa. Thus by this figure the Templars expressed their independence of the Church and the Church creed ; and an initiated member was called a ^^ friend of God, who could speak with God, if he chose ; ^^ that is, without the intermediation of the Pope and the Church. Hence it becomes sufficiently plain why the secret Yra.s looked upon as inviolable, and was so well kept that we can only conjecture its import.</p>
+<p>164. Effects of the Bownfal of the Knights of the Temple. — With the Templars perished a world; chivalry, the crusades, ended with them. Even the Papacy received a tremendous shock. Symbolism was deeply affected by it. A greedy and arid trading spirit rose up. Mysticism, that had sent such a glow through past generations, found the souls of men cold, incredulous. The reaction was violent, and the Templars were the first to fall under the rade blows of the West, that longed to rebel against the I^ast, by which it*had hitherto been in so many ways permeated, ruled, and oppressed.</p>
+<p>3165. Cofmeodon with Freemasowry, — The Freemasons assert a connexion with the Templars ; and there is a society calling themselves Templars whose chief seat is at Paris, and whose branches extend into England and other countries. They say that James de Monlay before his death appointed a successor, and that since then there has been an unbroken line of Grand Masters down to the present time, a list of which] is given by the Order of the Temple at Paris. But true Freemasonry, of which Freemasons, as a rule, know nothing, existed before the Templars, as I shaU show when speaking of the Masonic Orders. A simple allusion to the alleged connexion therefore is all that is needed here.</p>
+<p><em>Scan pages 205–220 of the <a href="https://archive.org/details/secretsocieties03heckgoog">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="book-v-knights-templars.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 23. BOOK V. KNIGHTS TEMPLARS.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+23. BOOK V. KNIGHTS TEMPLARS.
+</div>
+</div>
+</a>
+<a href="book-vi-free-judges.html" class="md-footer__link md-footer__link--next" aria-label="Next: 25. BOOK VI. FREE JUDGES.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+25. BOOK VI. FREE JUDGES.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
