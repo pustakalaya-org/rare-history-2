@@ -1,0 +1,4407 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history-2/rare-history-2/lib-b29351261-text/index-2.html">
+<link rel="prev" href="epilogue.html">
+<link rel="next" href="additions-and-corrections.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=cb98d967ee"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INDEX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#index_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INDEX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The early history of India from 600 B.C. to the Muhammadan conquest (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-early-history-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE EARLY HISTORY OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extract-from-preface-to-first-edit.html" class="md-nav__link">
+<span class="md-ellipsis">
+EXTRACT FROM PREFACE TO FIRST EDIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-third-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THIRD EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-of-plate-of-indian-coins.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS OF PLATE OF INDIAN COINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I. INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-dynasties-before-alexander.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II. THE DYNASTIES BEFORE ALEXANDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-alexander-s-indian-campaign-the-advance.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III. ALEXANDER'S INDIAN CAMPAIGN: THE ADVANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-alexander-s-indian-campaign-the-retreat.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV. ALEXANDER'S INDIAN CAMPAIGN: THE RETREAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-chandragupta-maurya-and-bindusara-from-324-b-c-to.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V. CHANDRAGUPTA MAURYA AND BINDUSARA, FROM 324 B.C. TO 272 B.C.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-maurya-asoka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI. MAURYA ASOKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-asoka-maurya-continued-and-his-successors.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII. ASOKA MAURYA (CONTINUED); AND HIS SUCCESSORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-the-sunga-kanva-and-andhra-dynasties-b-c-to-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII. THE SUNGA, KANVA, AND ANDHRA DYNASTIES, B.C. TO A.D. 320
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-the-indo-greek-and-indo-parthian-dynasties-from.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX. THE INDO-GREEK AND INDO-PARTHIAN DYNASTIES, FROM ABOUT 150 B.C. TO ABOUT A.D. 100
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-the-kushan-or-indo-scythian-dynasty.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X. THE KUSHAN OR INDO-SCYTHIAN DYNASTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-the-gupta-empire-and-the-western-satraps.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI. THE GUPTA EMPIRE, AND THE WESTERN SATRAPS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-the-gupta-empire-continued-and-the-white-huns.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII. THE GUPTA EMPIRE (CONTINUED); AND THE WHITE HUNS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-the-reign-of-harsha-from-a-d-606-to-617.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII. THE REIGN OF HARSHA FROM A.D. 606 TO 617
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-the-mediaeval-kingdoms-of-the-north.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV. THE MEDIAEVAL KINGDOMS OF THE NORTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-the-kingdoms-of-the-deccan.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV. THE KINGDOMS OF THE DECCAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-the-kingdoms-of-the-south.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI. THE KINGDOMS OF THE SOUTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epilogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+EPILOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INDEX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="additions-and-corrections.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="index">INDEX<a class="headerlink" href="#index" title="Permanent link">&para;</a></h1>
+<h2 id="index_1">INDEX<a class="headerlink" href="#index_1" title="Permanent link">&para;</a></h2>
+<p>Abastanoi, tribe, 99.</p>
+<p>Ajlvika sect, 165, 166, 169, 197. Abbanes, legendary merchant, 232.</p>
+<p>Ajmer, inscribed Sanskrit plays at,</p>
+<p>Indo-Parthian Abdagases, king,</p>
+<p>15, 387</p>
+<p>\: kings of, 386.</p>
+<p>Gupta</p>
+<p>Ajodhya, period, _ 230.</p>
+<p>293, Abhlra tribe, 274, 286.</p>
+<p>Chalukya</p>
+<p>334 origin alleged Abhisara, country in lower from, 424.</p>
+<p>hills, compared with Samudra- 59, 60, 63, 88, 354 n.</p>
+<p>Akbar, and</p>
+<p>Harsha, Abreas, defended Alexander, 96.</p>
+<p>with</p>
+<p>289 gupta, Abu, Mount, 412.</p>
+<p>annexed</p>
+<p>Kashmir,</p>
+<p>375</p>
+<p>347 Abu-Rihan = AlberunI, and Malwa, 396.</p>
+<p>v., 15 n. Academy of Madura, 453.</p>
+<p>Akesines = Chinab river, Achaemenian dynasty, 62 n.</p>
+<p>return of Alexander to, 88</p>
+<p>\: con- Aclialgarh, Pawars at, 395, 412.</p>
+<p>with Hydaspes fluence Acharasdra, 433 n.</p>
+<p>changes in course of, 91 Achchhankovil Pass, 446.</p>
+<p>confluence with the Indus of, 98 Achiravatl, river, 159 n.</p>
+<p>date of passage of, 114. Acts of St. Thomas cited, 231.</p>
+<p>Alaric the Goth, 443. Adhirajendra Cho]a, 468.</p>
+<p>Sultan of Delhi, 285,</p>
+<p>Ala-ud-dln, Adisura, king of Bengal, 397.</p>
+<ol>
+<li>Aditya, Choja king, 454, 463, 475.</li>
+</ol>
+<p>AlberunI on India, 15, 21. Adityasena, of later Gupta dynasty,</p>
+<p>(1) the Great, chrono-</p>
+<p>Alexander, logy prior to, histories of his _ 313. Adi Varaha, title of Bhoja, 380.</p>
+<p>Indian campaign,</p>
+<p>\: reports of Admiralty board of Chandragupta</p>
+<p>\: dynasties before, his officers, 4, 12 Maurya, 126.</p>
+<p>\: found the Indus boundary of with contemporary Adraistai clan, 74.</p>
+<p>India,</p>
+<p>\: met Chan-</p>
+<p>Nanda dynasty, 40 Agalassoi, tribe, 93.</p>
+<p>Maurya, Agathokleia, queen, 242.</p>
+<p>dragupta</p>
+<p>117 Agathokles, Indo-Greek king, 224, death troubles after crossed Hindu Kush, 49: advanced 242.</p>
+<p>\: wounded in</p>
+<p>Kanishka’s</p>
+<p>Nikaia</p>
+<p>(1), 50 inscrip- Agesilaos,</p>
+<p>Kunar valley, 51 defeated Astion, 240 n., 262 n. Agnikula clans, 412.</p>
+<p>\: received submission pasians, 52</p>
+<p>\: stormed of Nysa,</p>
+<p>Massaga, Agnimitra, Sunga king, 198-201.</p>
+<p>and again wounded, mas- Agni Parana, used by Bana, 22.</p>
+<p>sacred mercenaries, 55</p>
+<p>\: occupied Agra Province, 365.</p>
+<p>Ora and Bazira, 57</p>
+<p>\: took Aornos, Agrammes, Nanda king, 40, 41 n.</p>
+<p>\: marched to Indus and Taxila, Agrianian light infantry, 51.</p>
+<p>\: gave investiture to Amb-</p>
+<p>59, 60 Ahasuerus, king of Persia, 103 n.</p>
+<p>\: advanced to</p>
+<p>Hydaspes, Ahavamalla, Chalukya king, 431.</p>
+<p>\: prepared for passage of river, Ahichliatra, city, 377.</p>
+<p>\: made night march,</p>
+<p>65, 82 Ahinposh stupa, 241 n.</p>
+<p>landing, 65 effected tactics Ahmadabad, city, 315.</p>
+<p>captured</p>
+<p>Poros Ahom tribe, 370.</p>
+<p>founded Boukephala and Nikaia Ajanta, caves and frescoes at, 306, crossed Akesines and 426.</p>
+<p>73: battle medal</p>
+<p>Ilydraotes, Ajatasatru = Kunika, history</p>
+<p>\: took Sangala, 74</p>
+<p>\: arrived at of, 32-9, 45, 46, 48.</p>
+<p>Hyphasis, built altars, king Ajayadeva,</p>
+<p>Gujarat, honoured by Chandragupta Maur-</p>
+<p>(2) Cliauhan, 386 n. 203 n.</p>
+<p>\: camped at Jililam, 82,</p>
+<p>Amitraghata (Amitrochates), ya, 77 n.</p>
+<p>title of Bindusara, 146.</p>
+<p>\: fought battle early in July,</p>
+<p>Amoghavarsha I, II, III, promoted</p>
+<p>Poros</p>
+<p>Rashtrastarted on voyage, 90 kuta kings, 429.</p>
+<p>\: occupied capital of Sophytes, 90</p>
+<p>\: reached</p>
+<p>Amritsar, city, 81.</p>
+<p>Am^uvarman, king of Nepal, 366.</p>
+<p>conquered confluence, first</p>
+<p>Amu Darya, Oxus river, 220. the Siboi and Agalassoi, 93</p>
+<p>Amyntas, Indo-Greek king, 242. tacked the</p>
+<p>\: dan-</p>
+<p>94, 95</p>
+<p>Malloi,</p>
+<p>Anamis, river, 109. gerously wounded, 96</p>
+<p>\: continued</p>
+<p>Ananda, queen, 311. voyage to fourth confluence, 98</p>
+<p>Anandapura, country of, 323.</p>
+<p>\: advanced appointed satraps, 99</p>
+<p>Ananda Yikrama era, 42 n., 387 n.</p>
+<p>\: attacked Oxykainto Sind, 100 nos and Sambos, 101</p>
+<p>\: advanced</p>
+<p>Anandpal, king of the Panjab, 382,</p>
+<p>\: reached the to Patala, 102</p>
+<p>392.</p>
+<p>sea,</p>
+<p>Anangapala, Tomara Raja of Delhi, 103</p>
+<p>\: prepared for return to Persia,</p>
+<p>\: dispatched Nearchos, 104</p>
+<p>105</p>
+<p>386.</p>
+<p>Anantavarman</p>
+<p>Leonnatos</p>
+<p>Choda,</p>
+<p>Eastern sent against</p>
+<p>\: met Nearchos, 108</p>
+<p>Ganga king, 468, 475. Oreitai, 106</p>
+<p>Andaman suffered much in Gedrosia, 109</p>
+<p>Islands, Chola annexaentered Susa in April, 324 tion of, 466.</p>
+<p>Andhra dynastic history, 20, 126 ft.,</p>
+<p>\: succeeded in his enter- 109, 114</p>
+<p>194, 206-18</p>
+<p>\: kingdom, effects of his death, prises, 111</p>
+<p>184,</p>
+<p>162,</p>
+<p>\: chronology ofhis Indian 112, 115</p>
+<p>423, additions.</p>
+<p>ignored by Incampaign,</p>
+<p>Andragoras,</p>
+<p>113 alleged viceroy dian writers, 113, 410</p>
+<p>Parthia, 222 n.</p>
+<p>\: appointed Eudemos,</p>
+<p>Andrapolis, legendary city, 232 charge</p>
+<p>\: wars of his sucprovinces, 115</p>
+<p>233.</p>
+<p>Androkottos — Chandragupta Maucessors, 118</p>
+<p>\: transitory effects of</p>
+<p>116, 238</p>
+<p>\: Indian rya, q. v., 43 his raid, ft., 119</p>
+<p>112, civilization in time of, 135</p>
+<p>Androsthenes of Cyzicus, 223.</p>
+<p>\: relied</p>
+<p>Anga kingdom, 31. on cavalry,</p>
+<p>\: legend of,</p>
+<p>146</p>
+<p>171</p>
+<p>Anhilwara, city, 314, 381, 389.</p>
+<p>king</p>
+<p>Epirus,</p>
+<p>196</p>
+<p>184,</p>
+<p>Roman</p>
+<p>Animal life, sanctity of, 175-7, 181, emperor,</p>
+<p>Severus, 278.</p>
+<p>183, 202.</p>
+<p>Ansumat, legendary hero, 201. Alexander’s Haven, near Karachi,</p>
+<p>Antialkidas, Indo-Greek king, 224, 106. Alexandria, (1) under the Caucasus,</p>
+<p>242.</p>
+<p>of Eumenes,</p>
+<p>Antigonos,</p>
+<p>Egypt,</p>
+<p>Caracalla’s rival massacre at, 445 n., 452.</p>
+<p>115</p>
+<p>(2) Gonatas, king of Mace- Alexandrian models of Indian donia, 184, 197.</p>
+<p>art,</p>
+<p>I and</p>
+<p>\: commerce, 291.</p>
+<p>Antimachos</p>
+<p>II, Indo-Greek 239 Allahabad, Asoka pillar at, 170 n.</p>
+<p>kings, 215, 242, 244. Allitrochates = Amitraghata,</p>
+<p>Antiochos, (1) the Great, 222,</p>
+<p>239,</p>
+<p>244: 146 n.</p>
+<p>244:</p>
+<p>Hierax,</p>
+<p>241,</p>
+<p>196, 220 Alopen, introduced</p>
+<p>Nestorian ft., 244</p>
+<p>(3) Soter, 147, Christianity into China, 359.</p>
+<p>(4) Theos, 20, 184, 196, 220, 244.</p>
+<p>Antipater, unable Alor, ancient capital of Sind, to retain India,</p>
+<p>100,</p>
+<ol>
+<li>355.</li>
+</ol>
+<p>Antoninus Pius, Roman emperor, Alphabet, Tibetan, 361</p>
+<p>\: Vatteluttu,</p>
+<ol>
+<li>458.</li>
+</ol>
+<p>Anushlrvan Alphabets, origin of Indian, 28 n.</p>
+<p>(Khusru), king Altamsh = lltutmish,</p>
+<p>Persia, 321.</p>
+<p>Aornos, identity and siege of, 56-9. Altars of Alexander, 76-8. Amaravatl, town, 463, 471, 476.</p>
+<p>Aparajita, Ganga-Pallava king, 454, Amazonian body-guard, 123.</p>
+<ol>
+<li>Ambela Pass, 60 n.</li>
+</ol>
+<p>Aphrodisiac drugs, 145 n. Ambhi = king Omphis, 60-2, 110.</p>
+<p>Apollodoros of Artemita, 213, 223 ft.</p>
+<p>Apollodotos, Indo-Greek king, 213, Ambustala, stupa , 186 n. Amida, siege of, 274, 278.</p>
+<p>215, 224, 242. Apollonios of Tyana, Indian travels</p>
+<p>125 m., 128 n.y 129 n., 131 n., 182 m., of, 13, 62 n., 77 n,</p>
+<p>134 n., 135 n.y 137-44</p>
+<p>98 n., 107</p>
+<p>177 230 n. y 307 n.</p>
+<p>178 n.y 179 n.y 307 n. Apollophanes,</p>
+<p>Aruvular, tribe, 462.</p>
+<p>(1) satrap of G-edro- _ sia, 106: (2)Indo-Greek king, 242.</p>
+<p>Aryabhata, astronomer, 305, 806. Ara inscription, 255 n.</p>
+<p>Aryanization, process of, 8. Arab</p>
+<p>104</p>
+<p>Aryavarta, meaning of, 283.</p>
+<p>invadeis,</p>
+<p>314,</p>
+<p>863,</p>
+<p>Asandhimitra, legendary queen 381.<sup id="fnref:p533-1"><a class="footnote-ref" href="#fn:p533-1">1</a></sup><sup id="fnref:p533-2"><a class="footnote-ref" href="#fn:p533-2">2</a></sup><sup id="fnref:p533-3"><a class="footnote-ref" href="#fn:p533-3">3</a></sup></p>
+<p>with</p>
+<p>Southern</p>
+<p>Badagara, port, 438. 407 relations</p>
+<p>Badami = Vatapi, India of, 446, 456, 459, 460.</p>
+<p>q. v., 424.</p>
+<p>Badaun, city, 394. Asokavaddna legends, 40, 192.</p>
+<p>Badln, in Sind, 104 n. Aspasian, tribe, 52.</p>
+<p>Badis, Gedrosian port, 108. Assakenoi, nation, 54. Assam = Kamarupa,</p>
+<p>Badonsachen, king</p>
+<p>Burma, v., 369. Assemblies,</p>
+<p>124 five great Tamil,</p>
+<p>441,</p>
+<p>Bahawalpur, state, 92. village, 459, 464.</p>
+<p>Bahllka, tribe, 274 see Yahllka. Asses, for riding, 134.</p>
+<p>probably = Patala,</p>
+<p>Bahmanabad, Assyria, 259 n. Astes = Hasti,</p>
+<p>103.</p>
+<p>Bahram II, king, 273.</p>
+<p>enchanted Astola</p>
+<p>(Astalu), isle,</p>
+<p>Baidya caste, 403. 108.</p>
+<p>Asoka’s Astrologers, control of, 133.</p>
+<p>Bairat, inscriptions Astronomy, of Gupta age, 305.</p>
+<p>167 ft., 168, 172.</p>
+<p>Buddhist A^vaghosha,</p>
+<p>Bajaur, valley, 52, 54.</p>
+<p>saint,</p>
+<p>260,</p>
+<p>Bakarai, port, 450 261 n.</p>
+<p>ft., 457. Atfvamedha = horse-sacrifice, q. v.</p>
+<p>Bakhira, pillar, 159 n.</p>
+<p>Bakhtyar, Muhammad, son of, Atharvaveda, 23. Athena, 77 n.</p>
+<p>371.</p>
+<p>Buddhist</p>
+<p>Bakrala Pass, 63 n.</p>
+<p>missionary, Ati6a,</p>
+<p>400,</p>
+<p>Baladitya, kings, 402.</p>
+<p>312,</p>
+<p>330,</p>
+<p>327, Attic year, 86.</p>
+<p>332-4. Attila, Hun king, 315.</p>
+<p>Baleokouros, 218 m.</p>
+<p>Balharas— Rashtrakuta kings, 430. Attivarma, Pallava king, 476 ft.</p>
+<p>Bali in Marwar, 390 n. Attock (Atak), town, 60.</p>
+<p>Balkli, secondary Hun capital, 317. Augustus, letter of Indian king to,</p>
+<p>Kushan king</p>
+<p>Bengal, 136 imitations</p>
+<p>Ballal</p>
+<p>Sen,</p>
+<p>403,</p>
+<p>254 temple coins</p>
+<p>418, 419.</p>
+<p>236,</p>
+<p>407, 415,</p>
+<p>\: Indian embassy</p>
+<p>Bamian, town, 49 n. Muziris of, 444</p>
+<p>Barnyin, Hun head-quarters, 317.</p>
+<p>Bana, author, 18, ft., 204 ft.,</p>
+<p>311</p>
+<p>21, 198 Aurei, orientalized,</p>
+<p>254, current in S. India, 444.</p>
+<p>335, 343, 380. Aurelian, Roman emperor, 278.</p>
+<p>Bandliupalita = Sangata</p>
+<p>Maurya, Aurelius, Marcus, Roman emperor,</p>
+<p>197.</p>
+<p>Bankipore, on site of Pataliputra, 273, 278. Autograph of Harsha, 342.</p>
+<p>121, 158, 294. Autonomous tribes, 74</p>
+<p>Bannu, town, 392.</p>
+<p>ft., 94, 286. Avalokite^vara, Buddhist incarna-</p>
+<p>Banskliera,</p>
+<p>336 inscription,</p>
+<p>343 tion, 361.</p>
+<p>ft., 359. Avanti = Malwa, q.v., 29, 395, 398.</p>
+<p>Banyan hospital, 183.</p>
+<p>Bar = waterless uplands, 95. Avantivarman, king of Kashmir,</p>
+<p>Barabar caves, 165, 169, 196, 197.</p>
+<p>ft., 373. Ayethema = Takkolam,</p>
+<p>Baramula Pass, 260 ft., 268.</p>
+<p>q. v., 466 Ayu Mitra, coins of, 257 n.</p>
+<p>Barbarikon, port on Indus, 231. Azes I and II, Indo-Partliian kings,</p>
+<p>Bardanes, Parthian king, 230 n.</p>
+<p>Bargaon = Nalanda, 229, 230, 240 n.</p>
+<p>q. v., 312.</p>
+<p>Barhut (Bhar hut), relief sculpture Azilises, Indo-Parthian king, 230.</p>
+<p>\: Sunga at, 34 inscription Babur, used Khaibar Pass, 50</p>
+<p>198 commerce Babylon,</p>
+<p>Bari, later Parihar capital, 377, 383.</p>
+<p>early with, death of Alexander</p>
+<p>Bark, writing material, 110, 114.</p>
+<p>136.</p>
+<p>Barygaza = Broach (Bliarocli), 213. Babylonian marriage culture,</p>
+<p>Basar = Vaisali, custom, 154 seals Bacon, alludes to Oxydrakai, 98 w.</p>
+<p>from, 281 n.</p>
+<p>Alexander’s conquest</p>
+<p>Basava, founded Lingayat sect, 433. Bactria, premier</p>
+<p>Bathindah, 382.</p>
+<p>220 satrapy, revolt and history of, 221-5.</p>
+<p>Battle of Hydaspes, 68-71.</p>
+<p>Pandya</p>
+<p>Bhutias, conquered by Lalitaditya, Battle-axe, cognizance, 451.</p>
+<p>372.</p>
+<p>Bias river = Hyphasis, Bazira, a town in the hills, 56, 57.</p>
+<p>q. v., 75, 92. Becare, port, 450 n.</p>
+<p>Bibliography</p>
+<p>Asoka’s inscrip- Beghram, coins from, 257 n.</p>
+<p>tions, 172.</p>
+<p>river = Hydaspes, Behistun inscription, 38 n.</p>
+<p>Bidaspes Belur temple, 434.</p>
+<p>78 n. Benares = Kaii, 30:</p>
+<p>(1) province = Maga-</p>
+<p>Bihar, South cotton fabrics</p>
+<p>\: Upagupta</p>
+<p>129</p>
+<p>189 dha,</p>
+<p>402</p>
+<p>397,</p>
+<p>400, captured by Muhammadans, 389.</p>
+<p>(2) town, 294, 398.</p>
+<p>Bihat river = Hydaspes, q.v., 78.</p>
+<p>Chandra -gupta’s Bengal, alleged campaign in, 290 n.</p>
+<p>Bijjala, Kalachurya king, 432, 433,</p>
+<p>\: included in Harsha’s dominions, 339</p>
+<p>\: dynas-</p>
+<ol>
+<li>ties of, 397-407.</li>
+</ol>
+<p>Bikanlr, State, 92. Berar — Vidarbha, 200.</p>
+<p>Bikram, Raja, 303.</p>
+<p>Bikrampur, town, 403. Beryls, 443. Bhabru edict, 158, 167, 168, 173.</p>
+<p>Bilhana, author, 18, 432. Bhadrabahu, 146, 440.</p>
+<p>Bilsar, inscriptions from, 327. Bhagalpur District, 29</p>
+<p>\: Jain build-</p>
+<p>Bimbisara, king, 31, 33, 35,</p>
+<p>\: copperplate, 398 n. ings in, 35 n.</p>
+<p>45, 48.</p>
+<p>&amp;unga Bhagavata,</p>
+<p>203 king,</p>
+<p>Bindusara, king, 146-9, 196. Pu rana, date of, 22.</p>
+<p>Birch-bark writing material, Bhagela = Phegelas, 40.<sup id="fnref:p535-1"><a class="footnote-ref" href="#fn:p535-1">4</a></sup></p>
+<p>and abroad, 184, 188</p>
+<p>\: church in Brick buildings, 136. Brihad-devatd, referred to, 92 n.</p>
+<p>fame of Ka-</p>
+<p>Ceylon,</p>
+<p>189</p>
+<p>186,</p>
+<p>Maurya Brihadratha, king, nishka,</p>
+<p>255 monasteries,</p>
+<p>195,</p>
+<p>263,</p>
+<p>473 197, 198.</p>
+<p>council of</p>
+<p>297,</p>
+<p>344,</p>
+<p>463, Brihatkatha-kosa, 443 n.</p>
+<p>Kanishka, 267</p>
+<p>\: rule of life, 297 Broach = Bharocli, inscriptions, 301: coins of Kanishv., 213.</p>
+<p>vessels from Bronze</p>
+<p>Nllgiiis,</p>
+<p>King</p>
+<p>266, 302</p>
+<p>Slladitya 444.</p>
+<p>monks devout,</p>
+<p>324</p>
+<p>Sind,<sup id="fnref:p536-1"><a class="footnote-ref" href="#fn:p536-1">5</a></sup><sup id="fnref:p536-2"><a class="footnote-ref" href="#fn:p536-2">6</a></sup></p>
+<p>\: annexed by Rajaraja, 465</p>
+<p>\: Rajas of Malwa, 396 464</p>
+<p>386 clan, Pallava relations with, 472, 473.</p>
+<p>412, 414.</p>
+<p>clan = Solanki, Chakrayudlia, king of Kanauj, 378,</p>
+<p>Chaulukya 398.</p>
+<ol>
+<li>Chakshu river = Oxus, 264 n.</li>
+</ol>
+<p>Chavannes,</p>
+<p>Western</p>
+<p>Prof., Chalukya</p>
+<p>424-32</p>
+<p>Turks, 363 n.</p>
+<p>dynasties,</p>
+<p>340, wars with Cholas, 465, 467</p>
+<p>\: wars</p>
+<p>Chayil, ruined church at, 245.</p>
+<p>kingdom = Central with Pallavas, 425, 427.</p>
+<p>Chedi,</p>
+<p>Pro- Chambal river, 286.<sup id="fnref:p537-1"><a class="footnote-ref" href="#fn:p537-1">7</a></sup> Chu-li-ya = Chola kingdom,</p>
+<p>Court</p>
+<p>Cliandragupta</p>
+<p>Maurya, 462.</p>
+<p>145.</p>
+<p>122, Cinnamomum, sp., 445 n.</p>
+<p>Courtesans as informers, 130, 139.</p>
+<p>Cowrie shells as currency, 297. Cipher writing, 140.</p>
+<p>Cranganore= Muziris, 444, 457. Civil administration of Ilarslia, 341. Claudius, Roman emperor, 277.</p>
+<p>Crassus, standards of, 236.</p>
+<p>Cromwell, quoted, 179. Cleophis, see Kleophis. Coast, changes in, 104 n., 108 n.</p>
+<p>Cuddapah, district, 447, 463. Cochin, state, 438, 447, 457.</p>
+<p>Cural^ Kural, v., 445 n. Coimbatore,</p>
+<p>443</p>
+<p>Currency,</p>
+<p>Coinage, beryls</p>
+<p>Coins, see</p>
+<p>Cowrie.</p>
+<ol>
+<li>district,</li>
+</ol>
+<p>443,</p>
+<p>447,</p>
+<p>457, Coinage, debasement and</p>
+<p>Curtius on India, 13.</p>
+<p>restora-</p>
+<p>Cutch, Ran (Runn) tion of Gupta, 311.</p>
+<p>of, 104 Coins, many classes of, 17 pendent on Mo-la-p</p>
+<p>( o, 324.</p>
+<p>\: punch-marked, 62</p>
+<p>Mitra, 204</p>
+<p>Cuttack (Katak), District, 169 n. Andhra,</p>
+<p>212</p>
+<p>Cyrene, Asoka’s mission to, 184.</p>
+<p>205,</p>
+<p>210, Menander,</p>
+<p>213, 215</p>
+<p>Indo-</p>
+<p>Cyrus, legend of, 105.</p>
+<p>of Hermaios and Partliian, 228</p>
+<p>Dahala^W. Cliedi, 390.</p>
+<p>\: Greek influence Kadphises 1,236</p>
+<p>\: of Plato, 243: of ‘Name-</p>
+<p>Daisios, Macedonian month, 259 n. on, 240 less King ’, 252</p>
+<p>Naha-</p>
+<p>\: of Kadphises II</p>
+<p>Dakshamitra, daughter and Kanishka, 257</p>
+<p>\: of Huvishka, pana, 218 (table).</p>
+<p>Damirike = Tamilakam, 439.</p>
+<p>of Vasudeva, 272 271 of later</p>
+<p>Damyek = Dhamiak, 389 n.</p>
+<p>\: of Chandraguptal, Kuslians, 274 of Samudragupta, 288</p>
+<p>Dantidurga, Rashtrakuta king, 427, 280 Cliandragupta II, Vikramaditya,</p>
+<p>437.</p>
+<p>of Skandagupta,</p>
+<p>Dantiga, Raja of Kanchl, 437. 293, 327</p>
+<p>311,</p>
+<p>Darapur, below Jihlam, 83 n. 327</p>
+<p>\: of the of Prakaisaditya, 311 Maukhari</p>
+<p>Darbhanga, district, 401.</p>
+<p>dynasty,</p>
+<p>312 Kumaragupta</p>
+<p>12, 38 n.</p>
+<p>I, 327 of Nepal,</p>
+<p>Darius, inscriptions</p>
+<p>Indian conquests 368 of Mihira Bhoja,</p>
+<p>380</p>
+<p>Sakas of, 37 of Gangeyadeva and the Chanin time of, 249 n.</p>
+<p>\: Roman</p>
+<p>Dar^aka king, 39, 45, 48. dels, 392</p>
+<p>India, 443, 444</p>
+<p>Pandya,</p>
+<p>Chera,</p>
+<p>Darvabhisara, country, 59 n.</p>
+<p>451 459</p>
+<p>Dasaratha, grandson of Asoka, 174,</p>
+<p>\: Cho]a, 465 n. Colair, lake, 284.</p>
+<p>192, 193, 197. Commodus, Roman emperor, 278.</p>
+<p>Da^avarman</p>
+<p>(Devavarman), Mau- Comorin, Cape, 446, 456.</p>
+<p>rya king, 197.</p>
+<p>Daulatabad = Devagiri, 434. Conjeeveram =-• Kanclii, Constantine compared with Asoka,</p>
+<p>Davaka, kingdom, 285.</p>
+<p>Dead, exposuie of, 154. 189. Consuls, officials resembling, 127 n.,</p>
+<p>Death, penalty of, 123, 127, 128, 130, 238 n.</p>
+<p>143, 176, 177, 181, 344.</p>
+<p>Deaths and births, registration Coorg, province, 446, 460. Copper,</p>
+<p>449 inscriptions</p>
+<p>128, 143.</p>
+<p>Debal, in Sind, 103. vessels, 122.</p>
+<p>Deccan, meaning Corinthian capitals, 267.</p>
+<p>9, 423 Coromandel</p>
+<p>Maurya conquest of, 148</p>
+<p>447</p>
+<p>\: censors coast, cor-</p>
+<p>446, ruption of Cholamandalam</p>
+<p>, 460 n.</p>
+<p>Pulake^in, king of, 340. Corundum, 443.</p>
+<p>De'imachos, Greek ambassador, 147, Cosmas Indicopleustes, author, 317.</p>
+<p>196.</p>
+<p>of, 290 n., 386: Cotton, substitute for linen, 97 n.</p>
+<p>Delhi, iron pillar</p>
+<p>Benares,</p>
+<p>129 history of, 384 n., 386-9, 416. fabrics writing-material,</p>
+<p>136</p>
+<p>Delta of Indus, 102, 103.</p>
+<p>trade, king</p>
+<p>Demetrios,</p>
+<p>Indians, 461. Cottonara = Kuddam, pepper</p>
+<p>223, 224, 239, 241, 242.</p>
+<p>Denarius, silver, 254 n. coast, 457.</p>
+<p>Sunga Council, Buddhist, of Asoka, 161</p>
+<p>Devabhuti</p>
+<p>(Devabhumi), of Kanishka, 267, 278.</p>
+<p>king, 203, 204.</p>
+<p>‘ meeting of the waters/ of Buddha, Devadatta, cousin</p>
+<p>Dosli-i-ab, Devagiri, Yadava kings of, 392. /</p>
+<p>‘ Dotted record</p>
+<p>? of Canton, 47 n. DevakI, 309.</p>
+<p>Drama,</p>
+<p>240</p>
+<p>Tamil,</p>
+<p>Sanskrit, Devanampiya, meaning of, 177 n.</p>
+<ol>
+<li>Devanampiya Tissa, king,</li>
+</ol>
+<p>Drangiana = Slstan, 102, 116.</p>
+<ol>
+<li>Devapala (1) Kshattriya,</li>
+</ol>
+<p>Dravida country, 25, 413 n., 445.</p>
+<p>162 king of Bengal, 399, 401.</p>
+<p>Dravidian nations,</p>
+<p>185 Devapatana, in Nepal, 162.</p>
+<p>meaning of term, 413. Devarashtra = Mahratta</p>
+<p>Drona, legendary chief, 377.</p>
+<p>country,</p>
+<p>Drummers, of Harslia, 341. 284. Devil (demon) worship, 440.</p>
+<p>Drupada, legendary chief, 377. Dhamiak,</p>
+<p>Jhelum</p>
+<p>Duff, Chronology of India, 406 n.</p>
+<p>District, 389 n.</p>
+<p>Durdurkar inscription, 220 n. Dliamma (dharma), meaning</p>
+<p>Durga, goddess, 439.</p>
+<p>of, 175, Dhana Nanda, king, 41.</p>
+<p>Durlabhaka, king of Kashmir, 372. Dhanamjaya, author, 395.</p>
+<p>Durlabhavardhana, king of Kash- Dhahga, Chandel king, 391.</p>
+<p>mir, 372. Dhanika, author, 395.</p>
+<p>Duty, law of, see Piety. Dhara, capital of Bhoja, 395.</p>
+<p>Dyrta, town, 59. Dharana, coin, 141. Dharmaditya, king, 332 n.</p>
+<p>East and West, 2, 239. Dharmapala, king</p>
+<p>Edessa, memorial of Bengal, church</p>
+<p>Thomas at, 233 n.</p>
+<p>(2) Buddhist tea- 358, 378, 398</p>
+<p>Edicts of Asoka, 15, 132, 140, 158cher, 400. Dharmaraksha,</p>
+<p>Buddhist author,</p>
+<p>61, 166-70, 172-4.</p>
+<p>Education in time of Harsha, 342. 329.</p>
+<p>Egypt, embassy to India from, 12, Dharms'ald, rest-houses, 344. Dharmasastras , 144.</p>
+<p>147</p>
+<p>\: irrigation in, 133</p>
+<p>\: Asoka’s</p>
+<p>\: European com- Dhauli,</p>
+<p>Asoka’s mission inscriptions merce through, 291</p>
+<p>\: trade with 168 n. Dhlman, artist, 402.</p>
+<p>S. India, 461 see Alexandria. Dhoyi (Dhoylka), poet, 406.</p>
+<p>Egyptian civilization, 2</p>
+<p>\: crews, 89.</p>
+<p>Elagabalus, Roman emperor, 278. Dhruva,</p>
+<p>Rashtrakuta king,</p>
+<p>428,</p>
+<p>Elapura = Elura, v., 428 n.</p>
+<ol>
+<li>437, in war Dhruvabhata, king</li>
+</ol>
+<p>Elephant,</p>
+<p>YalabhT, failure used by Seleukidan kings,</p>
+<p>112 324. Dhruva</p>
+<p>Devi, queen of Vikrama-</p>
+<p>115, 119, 146: combats, 122: for</p>
+<p>\: cognizance of Panriding, 134 ditya, 299.</p>
+<p>dya dynasty, 451. Dialogues of the Buddha , cited, 408. Didda, queen of Kashmir, 375.</p>
+<p>Elliot, Sir H. M., History of India by, Digambara, Jain<sup id="fnref:p539-1"><a class="footnote-ref" href="#fn:p539-1">8</a></sup></p>
+<p>Gaharwar clan and Epirus, Asoka’s mission to, 18 4.</p>
+<p>dynasty,</p>
+<p>377, Episkopoi = news-writers. 130.</p>
+<p>384-6, 389, 413, 414.</p>
+<p>Ananda</p>
+<p>Vikrama,</p>
+<p>Gajabahu, king Era,</p>
+<p>387 early</p>
+<p>Ceylon, Arsakidan, 221 n.</p>
+<p>of Chedi, 394</p>
+<p>452, 458, 462.</p>
+<p>Galba, Roman emperor, 277. Gupta. 20: of Harsha, 338: Hun,</p>
+<p>Ganapati Naga, Raja, 283. 316 n.</p>
+<p>\: Kaliyuga, 27 n.</p>
+<p>\: Kollam,</p>
+<p>Ganda, Chaudel Raja, 383, 392.</p>
+<p>Malabar,</p>
+<p>459 of Lakshmana-sena, 416</p>
+<p>Gandak, river, 159 n.</p>
+<p>\: Laukika, 251 n.</p>
+<p>Gandaria = Gandhara, Lichchhavi,</p>
+<p>Malabar,</p>
+<p>279:</p>
+<p>q. v ., 38.<sup id="fnref:p540-1"><a class="footnote-ref" href="#fn:p540-1">9</a></sup> Ghazni = Zabulistan,</p>
+<p>Gujranwala District, 336.</p>
+<p>368 city,</p>
+<p>Gunabhadra, Jain leader, 429. 882-4, 392. Gidhaur, Chandel Raja of, 394.</p>
+<p>Gunamati, Buddhist teacher,</p>
+<p>314, lake and Girnar, inscriptions</p>
+<p>329.</p>
+<p>Gupta, (1) father of Upagupta, 189, 132, 133 to., 168 n., 211 »., 309.</p>
+<p>of Gupta Gitagovinda poem, 406.</p>
+<p>280 ancestor Gladiatorial contests, 122.</p>
+<p>dynasty, 280 n.</p>
+<p>Gupta empire, Puranic notices Glausai (Glaukanikoi), nation, history and chronology Gnostic heresy and Buddhism, 188,</p>
+<p>279-334</p>
+<p>\: era determined, 20, 280,</p>
+<p>327 266.</p>
+<p>327 inscriptions, list</p>
+<p>(later) dynasty of Magadha, 312, Gobi, desert of, 248. Godagari, mart, 421</p>
+<p>827</p>
+<p>\: period, Sanskrit revival in, Godavari, river, 156, 162, 395, 423,</p>
+<p>302.</p>
+<p>Gurdaspur, District, 75 to., 81. 425, 431.</p>
+<p>Gurgan the Ephtha- Goethe on the duty of an historian,</p>
+<p>(Gorgo), not lite capital, 317 n. 3, 5. Gollas, Hun king, 317.</p>
+<p>country = Northern</p>
+<p>Gurjara jarat and Rajputana, 425. Gomitra, Raja of Mathura, 227 n. Gond tribe, 391, 413-5.</p>
+<p>Gurjara clans, 321, 336, 411, 430.</p>
+<p>kingdom Gondophares, Indo-Parthian king.</p>
+<p>Gurjara</p>
+<p>- Pratihara,</p>
+<p>Kanauj, 321, 378-84. 209, 231-5. Gopaditya, king of Kashmir, 297 n.</p>
+<p>Gurkhas, conquest of Nepal by, 367. Gopala, founded Pala dynasty, 397.</p>
+<p>Gushtasib, of Persia, 103 n.</p>
+<p>dependent</p>
+<p>Kanauj, Gopalpur, stupa at, 257 n.</p>
+<p>Gwalior, Gospels, Buddhist and by Vajradaman,</p>
+<p>879 captured</p>
+<p>Christian,</p>
+<p>Muhamma- 188 n.</p>
+<p>381 captured Gothakabhaya, king of Ceylon, 246.</p>
+<p>dans, 389. Goths oppressed by Huns, 315.</p>
+<p>Habban, legendary merchant, 232.. Gouraios, river, 54.</p>
+<p>Roman</p>
+<p>Hadrian, Gover, Folk-Songs emperor, of Southern India,</p>
+<p>259, 445 n.</p>
+<p>278.</p>
+<p>Hagamasha and Govinda</p>
+<p>Hagana,</p>
+<p>III, IV, Rashtrakuta satraps of Mathura, 218, 227 n. kings, 379, 428, 429, 475. Govindachandra, Raja of Kanauj,</p>
+<p>Haihaya Rajas, 394</p>
+<p>\: clan, 414.</p>
+<p>Hair-shaving, penalty of, 130. 385.</p>
+<p>Hair-wasliing, ceremony of, 124. Govindapala, of Pala dynasty, 401.</p>
+<p>Hakra = Wahindah, Graeco-Roman influence on India, extinct river,</p>
+<p>92', 98, 355, 879, 430. 241, 266.</p>
+<p>Hala, Andhra king, 208. Grahavarman, king, 337.</p>
+<p>Hala mountains, 109. Greece, history of, 5.</p>
+<p>Halebid = Dorasamudra, 433. Greek influence</p>
+<p>India,</p>
+<p>145,</p>
+<p>Han dynasty of China, 251 w., 253, 237-41.</p>
+<p>Aornos and Grote battle Hydaspes, 84, 86.</p>
+<p>Harakali-nataka , drama, 387. Grumbates, Kushan king, 274.</p>
+<p>Harapala, last Yadava king, 435.</p>
+<p>Harbours, on rivers, 129 n. Guards, female, 123.</p>
+<p>Hari-raja, Chauhan, 388 n. Gu4rinot, Bibliographie Jaina, 10 n.</p>
+<p>Harishena, author Guliilot clan, 420.</p>
+<p>inscription, Gujar = Gurjara, q. v., 322, 411.</p>
+<p>282, 331.</p>
+<p>Harivarman, Buddhist author, 329. Gujarat, (1) a district in the Pan-</p>
+<p>Harmozeia = Ormuz, 108.</p>
+<p>(2) Western,</p>
+<p>60, 336 jab, his-</p>
+<p>\: Kumarapala, king tories of, 15 n.</p>
+<p>Harpalos, satrap of Babylon, 88.</p>
+<p>\: attacked by Prabhakaraor Harsha-vardhana,</p>
+<p>Harsha, of, 181</p>
+<p>\: Bhima, king vardhana, 336 younger</p>
+<p>Thanesar, son comprised and</p>
+<p>392</p>
+<p>Lata</p>
+<p>Prabhakara-vardliana,</p>
+<p>336</p>
+<p>\: Chalukya dynasty Gurjara, 425 of, 337</p>
+<p>\: coronation accession of, 339, 314, 359: emof, 427</p>
+<p>\: Rashtrakuta principality</p>
+<p>338: wars pire and administration of, 341 of, 428.</p>
+<p>Buddhism literary works ascribed</p>
+<p>Hinduism, sect</p>
+<p>347</p>
+<p>303: era imitated</p>
+<p>188:</p>
+<p>orthodox,</p>
+<p>338,</p>
+<p>301, Asoka, 177, 344</p>
+<p>Nepal, 368 in Bengal, 370</p>
+<p>\: eclectic religion of, 266, 345</p>
+<p>Kanauj,</p>
+<p>\: religious assemblies</p>
+<p>376</p>
+<p>South, held by, 348</p>
+<p>\: death of, 352, 359</p>
+<p>440.</p>
+<p>Hindu chronology</p>
+<p>Kush, mountains,</p>
+<p>359 reign</p>
+<p>Marwar,</p>
+<p>\: frontier of Maurya empire, king</p>
+<p>348</p>
+<p>119 (3) king of Kashmir,</p>
+<p>375</p>
+<p>161, 163, 222.</p>
+<p>Hindustan = Gangetic plain, Chandel king, 391.</p>
+<p>283<sup id="fnref:p542-1"><a class="footnote-ref" href="#fn:p542-1">10</a></sup><sup id="fnref:p542-2"><a class="footnote-ref" href="#fn:p542-2">11</a></sup></p>
+<p>at the Maurya Hunt,</p>
+<p>\: Marco Polo in, inquiry into, 14 court,</p>
+<p>123,</p>
+<p>\: Muhammadan historians 177. Hushka = Huvislika, v., 270 n.</p>
+<p>\: inscriptions in Southern, 16, Hushkapura, town, 271.</p>
+<p>449</p>
+<p>\: chronology of,</p>
+<p>\: coins of, 17 Huvishka, history of, 270-2, 278.</p>
+<p>18-20 beginning political Hwa, Chinese emperor, 254 n.</p>
+<p>of, 27</p>
+<p>\: ancient states of history Hwan-ti, emperor of China, 254 w.</p>
+<p>Northern, capital Hwei-Sang, Chinese pilgrim, 25.</p>
+<p>Indus boundary of, 38 in Per-</p>
+<p>Hiuen Hwui-li, biographer sian inscriptions, 38ft.: Chandra- Tsang, 14, 835.</p>
+<p>gupta master of, 42</p>
+<p>\: Alexander’s river = Jihlam, 59, Hydaspes, road plans for conquest of, 49 from Kabul</p>
+<p>Alexander difficulties of crossing, 64</p>
+<p>\: battle of, 68: Boukephala, on, 71 first European to enter, 56</p>
+<p>\: also futility of political combinations called</p>
+<p>Vitasta</p>
+<p>Bihat, slavery</p>
+<p>100 conpossible crossing-places nexion</p>
+<p>Bidaspes,</p>
+<p>Vidasta,</p>
+<p>Gedrosia with, also called</p>
+<p>105, Yyath, and Wihat, 78 n.</p>
+<p>Alexander’s</p>
+<p>151 duration</p>
+<p>\: capital of Sophytes on, 90</p>
+<p>\: not Hel-</p>
+<p>\: Alexander’s stay in, 111,</p>
+<p>114, 238 route to and from, lenized by Alexander,</p>
+<p>79, 82 date</p>
+<p>145,</p>
+<p>112,</p>
+<p>85-7</p>
+<p>238</p>
+<p>Alexander’s</p>
+<p>Megasthenes’s account of battle</p>
+<p>\: western boundary</p>
+<p>120, 238: land revenue return to, 88 high degree conterritory</p>
+<p>Poros, irrigation</p>
+<p>131 fluence with Akesines of, 91, 92,</p>
+<p>135 early civilization changes included nearly</p>
+<p>Asoka’s course all</p>
+<p>Asoka made Bud-</p>
+<p>\: date of arrival at, 113.</p>
+<p>empire,</p>
+<p>163 dhism dominant in, 188: Euro- Hyderabad,</p>
+<p>Sind,</p>
+<p>103 pean invasions of, 289 (2) in Deccan, 423.</p>
+<p>religious river — Ravi,</p>
+<p>\: vague meanwestern Hydraotes, persecution in, 203 of name boundary</p>
+<p>Kathaioi, ing ancient times, changes in course mission</p>
+<p>231 alleged</p>
+<p>Thomas confluence with Akesines</p>
+<p>245-7</p>
+<p>231-5, of, 94,</p>
+<p>\: com-</p>
+<p>Greek architecture in, 240</p>
+<p>Malloi occupied valley</p>
+<p>Roman merce between empire</p>
+<p>Alexander carried date of passage of, 114.</p>
+<p>and,</p>
+<p>259, 444 intercourse</p>
+<p>254, river, = Hypliasis, of China with,</p>
+<p>263, 360-5 Hypanis,</p>
+<p>\: supposed of, 273</p>
+<p>Persian invasion Hyphasis, river, Alexander stopped political divisions in fourth cen-<sup id="fnref:p543-1"><a class="footnote-ref" href="#fn:p543-1">12</a></sup></p>
+<p>427-9 Indraprastha near</p>
+<p>Deccan,</p>
+<p>(Indarpat), extreme</p>
+<p>South, Delhi, 886.</p>
+<p>454,</p>
+<p>440,</p>
+<p>453, Indraraja, viceroy of Lata, 429.</p>
+<p>463, 472, 473. Indrayudha</p>
+<p>Jaipal, king of the Panjab, 882.</p>
+<p>king</p>
+<p>(Indraraja),</p>
+<p>Jalalabad = Nikaia Kanauj, 378, 398. Indus river, exploration by Skylax</p>
+<p>Lamglian, 382.</p>
+<p>boundary between of, 37</p>
+<p>Per-</p>
+<p>Jalalpur, ferry of, 78-85. sian empire and India, 38, 150</p>
+<p>Jalandhar, city and district, 167 ft.,</p>
+<p>268 bridged, passage ft., 351, 398. Alexander legendary son of Asoka,</p>
+<p>114</p>
+<p>Jalauka,</p>
+<p>113, Aornos washed by, 56</p>
+<p>\: Philippos</p>
+<p>191.</p>
+<p>of countries west of, 90</p>
+<p>Jambliala, the Great satrap</p>
+<p>King,</p>
+<p>Spirit</p>
+<p>\: merged changes in course of, 92</p>
+<p>264.</p>
+<p>Jamu = Po-fa-to, 854. in the Mihran of Sind, 98, 110:</p>
+<p>\: Bhagar delta</p>
+<p>199, 213</p>
+<p>Jarasandlia, king, 31 n.</p>
+<p>102,</p>
+<p>Kohrai mouth branch and</p>
+<p>Jat (Jat) caste, 411.</p>
+<p>confluence with Akesines 104</p>
+<p>Jatakas, or ‘birth-stories,’ 11, 62 «.</p>
+<p>Sundara</p>
+<p>109 west</p>
+<p>Jatavarman</p>
+<p>Pandya.</p>
+<p>provinces</p>
+<p>219 voyage</p>
+<p>456.</p>
+<p>150, 110,</p>
+<p>154, Nearclios from, 105, 111</p>
+<p>Jdti defined, 134 ft., 408 n., 415</p>
+<p>\: extinction of Greek power to</p>
+<p>Jatinga-Rame^vara, inscriptions of east</p>
+<p>Asoka at, 167 n. 116, 238</p>
+<p>Seleukos crossed,</p>
+<p>119,</p>
+<p>Sindhu</p>
+<p>Jaugada, inscriptions of Asoka 150 not power Mala vikdgnirn it</p>
+<p>201</p>
+<p>169 of Mithradates extended</p>
+<p>Javelins, Indian, 66, 125.</p>
+<p>Jayachchandra = Jaichand yond,</p>
+<p>Parthian chiefs on</p>
+<p>227</p>
+<p>Raja, lower, 230, 252</p>
+<p>\: monasteries be-</p>
+<ol>
+<li>tween J umna and, 296</li>
+</ol>
+<p>\: massacre</p>
+<p>Jayadeva, poet, 406. by Huns on bank of, 319</p>
+<p>Jayaplda, king of Kashmir, 372.</p>
+<p>\: crossed by Iliuen Tsang, 851.</p>
+<p>, meaning of, 398 «.</p>
+<p>Jayaskandhavara classes and value Inscriptions,</p>
+<p>Jaxartes, river, 226, 249, 362.</p>
+<p>Jejakabhukti, kingdom, 390.</p>
+<p>282:</p>
+<p>of Asoka, 15-17,</p>
+<p>158,</p>
+<p>161, war 166-70, 172-4 with</p>
+<p>\: southern, 449.</p>
+<p>Jews,</p>
+<p>Hadrian’s Ionic pillars, 240.</p>
+<p>278.</p>
+<p>Jhang, town, 93, 94 Ipsos, battle of, 119.</p>
+<p>District, 96.</p>
+<p>Jihlam used</p>
+<p>480<sup id="fnref:p544-1"><a class="footnote-ref" href="#fn:p544-1">13</a></sup> Kacha (Kacha), Gupta king, 281 n.,</p>
+<p>Kanagora, probably</p>
+<p>Kanauj, not 331 n.</p>
+<ol>
+<li>Kachchh = Cutch,</li>
+</ol>
+<p>Kanakamuni, a Buddha, 32 n.</p>
+<p>See Kachchhwaha dynasty of Gwalior,</p>
+<p>Konakamana.</p>
+<p>Kanarese language, 446, 460. 381. Kadamba dynasty, 423.</p>
+<p>Kanauj,</p>
+<p>Harsha’s assembly Kadaram</p>
+<p>Burma,</p>
+<p>Yasovarman, king</p>
+<p>(Kidaram),</p>
+<p>348</p>
+<p>372,</p>
+<p>378 history of city, 375 466.</p>
+<p>king- Kadavan — Pallava, 471 n.</p>
+<p>dom</p>
+<p>Bhoja</p>
+<p>378-89</p>
+<p>322, Kadphises I, history of, 236, 250-2,</p>
+<p>(Mihira), king of, 379: captured by Mahmud of Ghazni, 383 277 history of, 252-8, 277 devotee of Siva, 302.</p>
+<p>duced</p>
+<p>Shihab-ud-din,</p>
+<p>389</p>
+<p>Brahmans and Kafir tribes, 53 n.</p>
+<p>Kayasths from, Kafiristan, country, 263.</p>
+<ol>
+<li>Kahaon, inscriptions at, 310, 327.</li>
+</ol>
+<p>Hiuen</p>
+<p>Kahchi,</p>
+<p>Tsang city, Kailaia, temple at Elura, 428, 430.</p>
+<p>408</p>
+<p>Pallava capital,</p>
+<p>187,</p>
+<p>284, Kaivarta (Kewat)</p>
+<p>426-32, 462, 468, 471-6.</p>
+<p>caste,</p>
+<p>402,</p>
+<p>400, 403 n.</p>
+<p>Kandahar, city, 149, 151, 269 n. Kakanthi</p>
+<p>(Kakandl) =• Kaviripad-</p>
+<p>Kangra, district, 76.</p>
+<p>Kanha = Krishna I, q. v. danam, 445 n. Kakavarna, king, 48.</p>
+<p>Kanishka, history</p>
+<p>253, Kakka</p>
+<p>II, Rashtrakuta</p>
+<p>255-70</p>
+<p>\: Buddhist coins of, 266 king,</p>
+<p>429, kings of Kabul descended from, 437. Kalabagh, town, 38.</p>
+<p>373, 410</p>
+<p>II, 272 n.</p>
+<p>Kanishkapura, town</p>
+<p>\: 260 n. Kalacliuri dynasty,</p>
+<p>392, 394</p>
+<p>390, of Kanishka, clan, 414.</p>
+<p>Ka-ni-ta, a variant Kalachurya, king Bijjala a, 432.</p>
+<p>260 n. Kalamina, legendary city, 233.</p>
+<p>Kanauj,</p>
+<p>Kanogiza, probably not Kalanjar,</p>
+<p>376.</p>
+<p>fortress,</p>
+<p>391,</p>
+<p>381,</p>
+<p>389,</p>
+<p>Kan-suh, province of China, 392, 393.</p>
+<p>248, Kalasa, king of Kashmir, 375.</p>
+<p>277.</p>
+<p>Kanva (Kanvayana) dynasty. 204- Kalidasa, date of, 201 n., 304. Kalinga, Kharavela, king of, 42 n.,</p>
+<p>Kao-fu = Kabul, 251 n., 277. 207</p>
+<p>164 king-</p>
+<p>Tosali city dom, conquered by and edicts of</p>
+<p>Kaoshan Pass, 49.</p>
+<p>Kao-tsu, Chinese emperor, 359. Asoka,</p>
+<p>173</p>
+<p>156,</p>
+<p>164,</p>
+<p>168, seventh</p>
+<p>Kao-tsung, Chinese emperor, 359. population century annexed town,</p>
+<p>356</p>
+<p>Rajaraja</p>
+<p>Kapilavastu,</p>
+<p>159 site conquered time Chola,</p>
+<p>465 deserted</p>
+<p>Fa-hien, Kulottunga, 468.</p>
+<ol>
+<li>Kalinganagaram = Mukhalingam,</li>
+</ol>
+<p>Ka-p'i-li country, 299 n.</p>
+<p>Kapin, see Ki-pin. 475.</p>
+<p>Kapi^a, kingdom, meaning of name, Kaliyuga, era, 27 n.</p>
+<p>251 n., 317 w., 354, 360, 362. Kallar, tribe, 440, 470, 476.</p>
+<p>Karachi (Kurrachee), port, 106. Kalliope, queen, 242. Kalsi, Asoka inscription</p>
+<p>Turkestan, at, 168 n.,</p>
+<p>Kara-shahr,</p>
+<p>253, 173.</p>
+<p>361.</p>
+<p>Karatoya river, 369, 371. Kalyabapuri, river, 163.</p>
+<p>Burma,</p>
+<p>Chola Kalyani, king,</p>
+<p>Karikala, early inscrip-</p>
+<p>452,<sup id="fnref:p545-1"><a class="footnote-ref" href="#fn:p545-1">14</a></sup></p>
+<p>47, 193: persecution of Buddhism Karnata-Kshatriyas, 419.</p>
+<p>drama, 380.</p>
+<p>\: submitted Karpura-manjari to China, conquered</p>
+<p>Kanishka,</p>
+<p>253 Karri, plain, 66, 71, 84.</p>
+<p>by Hiuen</p>
+<p>262</p>
+<p>Tsang, Karsha, weight, 141.</p>
+<p>visited Kartripura, ? = Kartarpur, 285 n.</p>
+<ol>
+<li>Karur,</li>
+</ol>
+<p>Tiru-Karur, ancient</p>
+<p>Khottal, province, 363. Chera capital, 457</p>
+<p>(2) in Coim-</p>
+<p>Khottiga, Rashtrakuta king, 437.</p>
+<p>Khri-ral, Tibetan king, 400. batore, 457. Karuvaki, a queen of Asoka, 191.</p>
+<p>Tibetan</p>
+<p>Khri-srong-de-tsan, king, Kasasena, 420, 421.</p>
+<p>364.</p>
+<p>Khusru Kashgar, conquered by China, 253</p>
+<p>Anushlrvan, king conquered by Kanishka, 262.</p>
+<p>II, king of Persia,</p>
+<p>321</p>
+<p>Persia, Kashgaria and China, 360-2.</p>
+<p>426.</p>
+<p>Kliwaia. HajI, Musalman general, Kashmir, chronicle of, 10</p>
+<p>\: capital built by Asoka</p>
+<p>162:</p>
+<p>censors</p>
+<p>434.</p>
+<p>\: = Ki-pin in sixth century,</p>
+<p>IGiwarizm, country, 221.</p>
+<p>Khyber (Khaibar) Pass, 50.</p>
+<p>\: Buddhist 251 n., 317 n., 360 n.</p>
+<p>Kidaram, see Kadaram.</p>
+<p>predominant council</p>
+<p>268:</p>
+<p>Kieu-tsieu-k’io = Kadphises power in seventh century, 354 history of, 372-5.</p>
+<p>250 n.</p>
+<p>Ki-pin, province, meaning of name Kail, kingdom, 30. Kasia, temple near, 159 n.</p>
+<p>of, 251 n., 361 n.</p>
+<p>Chandel Kasiarl (Kailpurl), 420.</p>
+<p>Klrtivarman, king,</p>
+<p>I and</p>
+<p>II, Chalukya Kaspatyros (Kaspapyros), city, 38 n.</p>
+<p>392 Ka^yapa, a Buddha, 32 n.</p>
+<p>kings, 425, 427, 436.</p>
+<p>Kistna, river = Krishna, Katak (Cuttack), in Orissa, 169 n.</p>
+<p>q. v., 438.</p>
+<p>autonomous Kathaioi,</p>
+<p>Kittur, village, 443.</p>
+<p>tribe,</p>
+<p>Kleophis, Assakenian queen, 55. 89, 286. Kathiawar = Surashtra,</p>
+<p>Koen-muo, chiefof the Wu-sun, 277.</p>
+<p>q. v., 290.</p>
+<p>Koh-i-Mor, probably = Mt. Meros, Kathmandu, in Nepal, 365. Katuria Raj, of Kumaon, 285 n.</p>
+<p>mouth Katyayana, date of, 451, 460.</p>
+<p>Kohrai</p>
+<p>Indus,</p>
+<p>(Korl), Katyayanl-putra, alleged convoker</p>
+<p>104 n. of Kanishka’s council, 268 n.</p>
+<p>Koinos, general, 68, 75, 76, 112.</p>
+<p>Asoka KausambI, edict</p>
+<p>Kokala, in Gedrosia, 106.</p>
+<p>city, site of, 293 n.</p>
+<p>Kol tribe, 413. from, 170 n., 174 Kautilya = Chanakya, q.v., 42, 151.</p>
+<p>Kolar gold-field, 443.</p>
+<p>Kolkai = Korkai, q.v., 450. Kautiliya-gastra — Arthasastra or Malabar Kaviri (Cauvery) river,</p>
+<p>Kollam,</p>
+<p>459 n.</p>
+<p>8, 443, 444, era,</p>
+<p>= Quilon, 465. 461. Kaviripaddanam, port, 444, 461.</p>
+<p>Kolleru (Colair), lake, 284. Kayal, port, 450.</p>
+<p>Ko-long, country, 364 n. Kayasth caste, 397, 403.</p>
+<p>Konakamana (Kanakamuni), stupa Kerala, kingdom, 185, 438 n., 441 n., of, 197.</p>
+<p>Kongoda = Ganjam, 344. 446, 447, 449-59. Keralaputra, kingdom</p>
+<p>Kongu country, 447, 457, 459.</p>
+<p>Asoka’s time, 163, 446, 450 n., 456.</p>
+<p>Konkan, censors</p>
+<p>182 Khaberis = Kaviripaddanam,</p>
+<p>Maurya dynasties of, 195, 425. 445 n.</p>
+<p>Konkans, the Southern, 447. Khaibar (Khyber) Pass, 50.</p>
+<p>Kophen, river, 50. Khajuraho, teinjiles at, 381, 391.</p>
+<p>Koppam, battle of, 431, 467.</p>
+<p>earliest known port and Khalimpur, copperplate, 398 n.</p>
+<p>Korkai, Khandesh, censoi's in, 182.</p>
+<p>Pandya capital,</p>
+<p>185, 450. Kliaravela, king of Kalinga, 42</p>
+<p>Kos , length of, 135 n.</p>
+<p>284 n. 207.</p>
+<p>North,</p>
+<p>Kosala,</p>
+<p>30-2, KharoshthI, script, 166, 234 n.</p>
+<p>South, 283. Kharwar tribe, 322.</p>
+<p>Kotaiba, Arab general, 363. Khawak Pass, 49.</p>
+<p>Kottanara = Cottonara, q.v., 457. Khotan, of Asoka</p>
+<p>Kottavai, Tamil goddess, 439.</p>
+<p>relations with, Kottayam, Pandyan town, 450</p>
+<p>Kundalavana, monastery, 269 n.</p>
+<p>Kunika (Kuniya) = Ajata^atru, q.v., 456, 457. Kottura, fort, 284 n. Kozolakadaphes= Kadphises I, q.v.,</p>
+<p>Kuntala, country, 148 n.</p>
+<p>the, Tamil poem, 445 n., 453. 250 n.</p>
+<p>Rural, Krakuchanda, a Buddha, 32 n.</p>
+<p>Kurrachee, see Karachi.</p>
+<p>Kurram (Kurmah), valley, 382. Kramaditya, title, 822 n.</p>
+<p>Kuru, sons of, 27</p>
+<p>\: land of, 336, 398. Krateros, general,</p>
+<p>Kurumba tribe, 470.<sup id="fnref:p547-1"><a class="footnote-ref" href="#fn:p547-1">15</a></sup><sup id="fnref:p547-2"><a class="footnote-ref" href="#fn:p547-2">16</a></sup> Lavasena, 421.</p>
+<p>Mahdparinibbdna Sidra, referred Lead, Andhra, coinage in, 211, 212.</p>
+<p>36 n.</p>
+<p>defended Leonnatos,</p>
+<p>Alexander,</p>
+<p>Maharashtra, country, 424.</p>
+<p>Mahasena, king of Avanti, 39.</p>
+<p>\: defeated Oreitai, 106.</p>
+<p>Maliasena-gupta, mother Levi, M. Sylvain, on Nepal, 368 n.</p>
+<p>Prab- Lhasa, foundation of, 361 hakara-vardliana, 336 n.</p>
+<p>inscrip-</p>
+<p>Mahavalipur = Mamallapuram, q. v., tions at, 364. Lha-thotliori, king, 328 n., 330.</p>
+<p>474.</p>
+<p>Mahavamsa Liaka, satrap of Taxila, 227 n.</p>
+<p>chronicle, Licence tax, 128, 143.</p>
+<p>186, 187.</p>
+<p>Mamallapuram, Lichchhavi,</p>
+<p>279-81, 327,</p>
+<p>Maliavellipore clan, 366 exposure of dead,</p>
+<p>155</p>
+<p>Mahdvibhashd Sastra, 268. era, 279, Li-I-piao, Chinese envoy, 359.</p>
+<p>Mahavlra, founder of Jainism, Limyrike, corruption of Damirike,</p>
+<p>33, 46, 48.</p>
+<p>Mahayana</p>
+<p>Buddhism, q. v., 439.</p>
+<p>‘Great</p>
+<p>Vehicle’, in Burma, 188 Lingayat, sect, 432.</p>
+<p>\: history monastery</p>
+<p>266, 269 n., 302 Literature,</p>
+<p>Sanskrit, revival adopted by 302 decadence at Pataliputra, 295</p>
+<p>357</p>
+<p>Tamil, form</p>
+<p>Harsha,</p>
+<p>347</p>
+<p>Tantric 439, 445, 449, 452, 458, 461. Longitude, reckoned from Ujjain,</p>
+<p>370.</p>
+<p>Mahendra, brother of Asoka, 292.</p>
+<p>of Ku- Lumbinl, garden, 159,</p>
+<p>441</p>
+<p>169, 197.</p>
+<p>186,</p>
+<p>187, title Lumri, tribes, 107 n.</p>
+<p>maragupta</p>
+<p>I, 332</p>
+<p>(3) king of Lysias, Indo-Greek king, 243.</p>
+<p>South Kosala, 284</p>
+<p>(4) tank, 472.</p>
+<p>M alien dragiri, fort, 284, mountain, Ma’abar, or Coromandel coast, 235.</p>
+<p>320.</p>
+<p>Mahendrapala</p>
+<p>(Mahendrayudha), Macedonia, Asoka’s mission to, 184. Macedonian king of Kanauj, 380, 391, 402 n.</p>
+<p>calendar,</p>
+<p>86, 259</p>
+<p>Mahendravadi, ruined city, 472. empire, partition of, 115. Macrinus, Roman emperor, 278.</p>
+<p>Mahendravarman</p>
+<p>I, Pallava king, Madhariputra (Mathaiiputra), me-</p>
+<p>472, 474. tronym of Sivalakura, 217.</p>
+<p>Mahi, river, 323, 326 n. Madhutan, of Harsha</p>
+<p>Mahlpala, (1) king of Kanauj, 380, inscription from, 336 n., 359.</p>
+<p>466 kings</p>
+<p>429,</p>
+<p>391, Madhyamika = NagarT,</p>
+<p>Bengal, 399, 400.</p>
+<p>201,</p>
+<p>199,</p>
+<p>Mahishmatl^ Mandhata, 129 n. 213.'</p>
+<p>Mahmud of Ghazni, Madra kingdom, 398.</p>
+<p>14, 49 n., 357, Madraka tribe, 134 n., 286.</p>
+<p>375, 382-4, 392, 396, 410.</p>
+<p>Mahoba, Chandel capital, 391, 394. Madras, 438, 449, 460.</p>
+<p>Maliodaya— Kanauj, Madura, city, q. v., 380 n.</p>
+<p>444, 450-3, 456, 464, 469 n. : cotton fabrics</p>
+<p>Mailapur, near Madras, 235.</p>
+<p>129</p>
+<p>Maison Dieu, 296 n. conquest</p>
+<p>285 district,</p>
+<p>446,</p>
+<p>Maitraka, clan, 314. 449. Magadha, kingdom, 29-31,</p>
+<p>Makran, or Gedrosia,</p>
+<p>108</p>
+<p>105, coast line of, 106 n.</p>
+<p>117,</p>
+<p>118,</p>
+<p>146, 164</p>
+<p>Malabar,</p>
+<p>Christians pro-</p>
+<p>196,</p>
+<p>202,</p>
+<p>207,</p>
+<p>295,</p>
+<p>194, 312, 313, 318, 397, 400-3.</p>
+<p>Later vince, 439, 441 n., 446, 458, 459, Gupta dynasty of, 312, 327.</p>
+<p>\: or Kollarn era, 459 n.</p>
+<p>461 Magas, king of Cyrene, 184.</p>
+<p>Malaballirum, 445 n. Mahaban, not Aornos, 57 n.</p>
+<p>Malakand Pass, 57 n. Mahabharata , epic, 10, 27.</p>
+<p>Malakuta, country, 25, 454. Mahadeva, Yadava king, 435.</p>
+<p>Malana, headland, 107. Mahakosala = Eastern Chedi, 390.</p>
+<p>Mdlatimddhava , drama, 378. Mahanadi, river, 156, 283.</p>
+<p>Malava</p>
+<p>(see Malwa), kingdom, Mahanaman, inscriptions of, 288 n.</p>
+<p>tribe, 138 w., 286</p>
+<p>164 era, 277</p>
+<p>Western, = Mo-la- p'o, 324: in Pra- Mahanandin, king, 39, 48. Mahapadma</p>
+<p>\: Pawar or Paramara</p>
+<p>Nanda, yaga, 337 n.</p>
+<p>king,</p>
+<p>39-41, dynasty of, 395. 48, 117, 125.</p>
+<p>drama,</p>
+<p>Massaga (Mazaga), town, 54-7. Malavikagnimitra</p>
+<p>198</p>
+<p>Mathematics, in Gupta age, 305. 201 n. Malay Archipelago, voyages to, 464.</p>
+<p>city, Upagupta a native</p>
+<p>Mathura, Malayalam language, 439, 460.</p>
+<p>\: occupied by Menander, of, 189</p>
+<p>\: Bud- Malda, district, 399 n.</p>
+<p>\: satraps of, 227 n.</p>
+<p>199, 214 Maldives, Chola conquest of, 465.</p>
+<p>dhist monasteries</p>
+<p>296</p>
+<p>271, Malik</p>
+<p>Kafur, compared with</p>
+<p>\: Iron Pillar at</p>
+<p>Jain cult at, 301 probably removed mudragupta, 285</p>
+<p>Delhi from,</p>
+<p>\: in the Deccan, 434, 435</p>
+<p>\: partial conquest of the</p>
+<p>386.<sup id="fnref:p549-1"><a class="footnote-ref" href="#fn:p549-1">17</a></sup><sup id="fnref:p549-2"><a class="footnote-ref" href="#fn:p549-2">18</a></sup> Buddhism</p>
+<p>203 near, 348 n.</p>
+<p>\: province, dependent history on Tseh-kia, 354. of, 316-20, 327, 333. Mihran, river, 38 n., 93 n., 231 n.</p>
+<p>Municipal administration in Mau- Milinda , Questions of, Buddhist book, rya age, 127, 128.</p>
+<p>Muhja, Paramara Raja, 395, 431. 22, 225. Mlnavar, tribe, 439.</p>
+<p>Mutilation, penalty</p>
+<p>144,</p>
+<p>130, Minglaur</p>
+<p>(Manglawar), cajntal</p>
+<p>297, 342. Suwat, 51 n.</p>
+<p>Muttra, see Mathura. Ming-ti, emperor of China, 277.</p>
+<p>Muzaffarpur, district, 159. Minnagar, capital of Sind, 231.</p>
+<p>Muziris</p>
+<p>Cranganore, 444, 457. Mlrath = Meerut,</p>
+<p>Mygdonia, a legendary lady, 233. Missions of Asoka, 184-90.</p>
+<p>Mysore, state, 423, 432</p>
+<p>438, 443,</p>
+<p>\: = Gangavadi, MUakshara, law-book, 432.</p>
+<p>460, 465, 468, 475</p>
+<p>475: Hoysa'.a dynasty Mithila, country, 400.</p>
+<p>of, 432.</p>
+<p>and</p>
+<p>Parthian Mitliradates</p>
+<p>Nabataean monarchy, 278. kings, 227-9, 244.</p>
+<p>Sumitra Mitradeva</p>
+<p>Nagabhata, Gurjara king, 378, 412.</p>
+<p>assassinated</p>
+<p>Nagananda, drama, 343. Sunga, 203, 204.</p>
+<p>Nagar Brahmans, 415 n. Mitra dynasty, coins of, 204 n.</p>
+<p>Nagarl - Madhyamika, 213. Modi script, 435.</p>
+<p>Nagarjuni inscriptions Moga, king, 227 n., 228.</p>
+<p>hills,</p>
+<p>192, 197. Moggali, father of Tissa, 189 n.</p>
+<p>Nahapana</p>
+<p>Kshaharata, chieftain, Moha, river, 326 n.</p>
+<p>209, 211, 217. Mo-la p'o, kingdom, 323-6.</p>
+<p>Nahavend, battle of, 359. Monghyr (Mungir) district, 31, 399,</p>
+<p>Nahrwalah, city, 314, 389. 402, 416.</p>
+<p>Nakkavaram =</p>
+<p>Nicobar</p>
+<p>Islands, Mongolian, accounts of Kanislika’s q. v., 466. council, 268 n.</p>
+<p>Naksh-i-Rustam, inscription Mongols, 248 w.</p>
+<p>12, 38 n. Monuments, value historical</p>
+<p>Nalanda, monastery</p>
+<p>333,</p>
+<p>312,</p>
+<p>359, 369</p>
+<p>\: temple at, 312. Mounychion, Attic month, 85, 86.</p>
+<p>Nambudiri families, 245. Mousikanos, king, 100, 101.</p>
+<p>Nameless king, identity</p>
+<p>252, Mrich-chhakatikd, play, 307 n. Mudgagiri = Monghyr, 399.</p>
+<p>277.</p>
+<p>Nanaghat inscriptions, 208 n. Mudrd lidkshasa, drama, 43 n. , 44 n.</p>
+<p>Nanda dynasty,</p>
+<p>118:</p>
+<p>39-46,</p>
+<p>\: female guards men-</p>
+<p>117, 117 ft., 120 n.</p>
+<p>Raja, 208 n. tioned in, 123 n.</p>
+<p>\: plots described</p>
+<p>Nandi, the Bull of Siva, 272.</p>
+<p>Nandivardhana, king, 39, 48. Muglialbln, in Indus delta, 104 n.</p>
+<p>Nandivarman, Muhammad, son of Bakhtyar, 371,</p>
+<p>Pallava king,</p>
+<p>451,</p>
+<p>474.</p>
+<p>Ghori — Sliihab-ud- 404-6, 416</p>
+<p>Nannuka, Chandel Raja, 390.</p>
+<p>\: bin Kasim, 91, 430. dln, 389 n.</p>
+<p>of the Wu-sun, Muhammadan</p>
+<p>Nan-tiu-mi, chief conquest,</p>
+<p>371,</p>
+<ol>
+<li>382, 389, 393, 396, 404, 407 his-</li>
+</ol>
+<p>Samudragupta</p>
+<p>Napoleon, torians and</p>
+<p>15, 430 travellers,</p>
+<p>Indian, 289. dynasty of Kashmir, 375. Muizz-ud-dln =</p>
+<p>Narasiihlia II, Hoysala king, 431.</p>
+<p>Shihab-ud-dln,</p>
+<p>Narasimhagupta</p>
+<p>Baladitya, king, 389 n. Mukhalingam =</p>
+<p>303 a., 312, 318.</p>
+<p>Kaliiiganagaram,</p>
+<p>Narasimlia-varman I, Pallava king, 475. Muktaplda = Lalitaditya,</p>
+<p>453, 463, 473.</p>
+<p>king</p>
+<p>Narmada</p>
+<p>(Narbada), river, Kashmir, 363, 372, 378.</p>
+<p>184 n., 198 n., 286,</p>
+<p>341, Mularaja, king of Gujarat, 381.</p>
+<p>118,</p>
+<p>148,</p>
+<p>425, 426, 435. Mules, use of, 134</p>
+<p>Narwar town, 283. Mulla (Mula) pass, 102 n.</p>
+<p>Naha-</p>
+<p>Nasik, probably capital Multan, not scene city,</p>
+<p>\: ? = Hippokoura,</p>
+<p>!218«.</p>
+<p>pana, 217 Alexander’s wound, probably capital of Pulake^in II, gend of massacre of Zoroastrians 426</p>
+<p>Olympic stadium , 135 n.</p>
+<p>early Rashtrakuta capital, of Taxila = Arnbhi,</p>
+<p>Omphis, king 429.</p>
+<p>of Tamil Navies</p>
+<p>States,</p>
+<p>465,</p>
+<p>444, q. v., 60. 466.</p>
+<p>Onions, forbidden, 297.</p>
+<p>Opian, ? = Alexandria Nayapala, king of Bengal, 400.</p>
+<p>under Nearchos,</p>
+<p>Alexander’s</p>
+<p>Caucasus, 49 n.</p>
+<p>admiral,</p>
+<p>(l) = Nora, town</p>
+<p>114</p>
+<p>Ora,</p>
+<p>105-9, trust-</p>
+<p>111,</p>
+<p>(2) a town in the worthy, 121 n.</p>
+<p>on use of cotton hills, 56, 57 cloth as writing material, 136 n.</p>
+<p>country of the Oreitai, 114. Nedumaran, Pandya king, 455 n.</p>
+<p>Ordeal, trial by, 342. Nedum-clieliyan, Pandya king, 452,</p>
+<p>Oreitai, nation or tribe, 106,</p>
+<p>107.</p>
+<p>Origen referred to, 231. 458. Nedumudi king,</p>
+<p>Orissa, 161 n., 400.</p>
+<p>Killi,</p>
+<p>452,</p>
+<p>458,</p>
+<p>Orkhon, river, 362. 461. Negapatam, Buddhist buildings at,</p>
+<p>Ormuz, port, 108.</p>
+<p>Orobatis, town in the hills, 57. 466. Nellore, town, 438, 446, 460.</p>
+<p>Orodes, Parthian king, 35 n.</p>
+<p>\: Lichchhavi</p>
+<p>Indo-Parthian Nepal, capitals of, 162</p>
+<p>Orthagnes, king,</p>
+<p>\: autonomous in dynasty of, 279</p>
+<ol>
+<li>time</li>
+</ol>
+<p>Samudragupta,</p>
+<p>285</p>
+<p>Ossadioi, tribe, 99.</p>
+<p>= Bihar, Wang-hiuen-t’se</p>
+<p>Otantapuri, town, route</p>
+<p>398, from China through, 354 rela-</p>
+<p>421.</p>
+<p>Otho, Roman emperor, 277.</p>
+<p>366 tions of Tibet with,</p>
+<p>361,</p>
+<p>’O-tien-p’o-chi-lo^ the Indus delta, history of, 365-8. Nerbudda, river, see Narmada.</p>
+<ol>
+<li>Nero, Roman emperor, 277.</li>
+</ol>
+<p>Oudh,</p>
+<p>204 province,</p>
+<p>199, Nerva, Roman emperor, 278.</p>
+<p>213, 280, 288, 293, 365, 379. Nestorianism in China, 359.</p>
+<p>Ou-k’ong= U-k’ong, q. v., 25. News-writers of the Maurya kings,</p>
+<p>Oxathroi, tribe, 99.</p>
+<p>Ox-races, 122. 129. Nicobar Islands, Cliola annexation</p>
+<p>250, 264</p>
+<p>Oxus, river, 220,</p>
+<p>277, of, 466.</p>
+<p>286, 289, 360.</p>
+<p>and Niese, paradoxical</p>
+<p>Oxyartes, satrap father notions 113 n., 119 n., 237.</p>
+<p>Roxana, 99, 116.</p>
+<p>autonomous</p>
+<p>Oxydrakai, Nigliva, pillar inscriptions at, 32 n., tribe the Panjab, 94, 95, 97. 169. Nikaia, (1) = Jalalabad,</p>
+<p>Oxykanos, chieftain, 101.</p>
+<p>50, 60:</p>
+<p>battle-field of the Hvdaspes,</p>
+<p>Padaria, see Rummindel, 169. 71, 80. Nikanor, son of Parmenion, 49.</p>
+<p>Padiyur, beryl mines at, 443. Nikias, Indo- Greek king, 243.</p>
+<p>Padma-Sambhava, Buddhist mismountains, Nllgiri sionary, 364.</p>
+<p>megalitliic tombs on, 444.</p>
+<p>Padmavatl, king sister</p>
+<p>(2) — Narwar, Ni-li town, 122 n.</p>
+<p>Dar^aka, N ora — Ora (1), 56, 57.</p>
+<ol>
+<li>‘Northern Circars,’ province, 438.</li>
+</ol>
+<p>Pahlava,</p>
+<p>210</p>
+<p>\: supposed tribe, be identical with Pallava, 469. Nosala, enchanted isle, 108. Nudlah (Nuddea), town, 405,</p>
+<p>Painting, origin of Indian, 426.</p>
+<p>406,</p>
+<p>Pakores, Indo-Parthian king, 416.</p>
+<ol>
+<li>Numismatics</li>
+</ol>
+<p>Paktyan country, 38 n., 278 n.</p>
+<p>(see Coins), principal works on, 17 n.</p>
+<p>Pala dynasty of Bengal, 397-404. Nunez, Portuguese chronicler, 126.</p>
+<p>Maurya,</p>
+<p>Palace,</p>
+<p>121</p>
+<p>122</p>
+<p>Kaviripaddanam, 416. Nysa, position of, 52, 53.</p>
+<p>Palaka, king, 194 n.</p>
+<p>Palakka, in Southern India, 284. Ocean, Indian, 36. Ohind (Uhand), on Indus, 60,</p>
+<p>Pali, language, 166, 303 n.</p>
+<p>Pall, village, inscription from, 327. 111, 374.</p>
+<p>Pallas, image of, 241 n.</p>
+<p>Sketches from Oldfield,</p>
+<p>Nipal,</p>
+<p>Pallava, dynasty and history, 447, 162 n.</p>
+<p>k k 2</p>
+<p>469-77:</p>
+<p>Parthian parricide kings, 35 archiearly 453,</p>
+<p>463,</p>
+<p>465, tecture, 472 n.</p>
+<p>history, 219-22 kings, Mithradates I and chiefs on Palli caste, 470, 476.</p>
+<p>Lower Indus, 230, 252, 259 Palmyra, rise of, 278.</p>
+<p>\: war Pamirs, Aryan migration of Kanishka, 262.</p>
+<p>across,</p>
+<p>\: Kanishka in, 259</p>
+<p>\: crossed by</p>
+<p>Pasianoi, horde, 226 n.</p>
+<p>\: and by Wang- Hiuen Tsang, 352</p>
+<p>Pa^upatinath, convent of, 162.</p>
+<p>Patala = Bahmanabad, 101-4. hiuen-t’se, 354</p>
+<p>Chinese opera-</p>
+<p>Patalene = delta of Indus, 101. tions on, 363. Pana , defined, 140.</p>
+<p>Pataliputra city, foundation of, 36</p>
+<p>= Kusumapura, Panchala country, 214, 375, 377.</p>
+<p>Pushpapura,</p>
+<p>= Patna and Banki- Pan-ch’ao,</p>
+<p>Chinese<sup id="fnref:p552-1"><a class="footnote-ref" href="#fn:p552-1">19</a></sup></p>
+<p>13, 23-6 Perdikkas, general, 50, 95.</p>
+<p>Pilgrims, Buddhist, Pergamnm, kingdom uen</p>
+<p>Tsang, prince rise 197.</p>
+<p>Fa-hien, earliest Periplus of the Erythraean Sea, date</p>
+<p>294.</p>
+<p>of Asoka,</p>
+<p>230, 231 n. y 445 n., 450</p>
+<p>Edicts</p>
+<p>Pillar</p>
+<p>167,</p>
+<p>161, 456.</p>
+<p>169, 174. Periyar, river, 456, 457.</p>
+<p>of Asoka,</p>
+<p>Pillars, monolithic,</p>
+<p>159, Perma- Jagadekamalla</p>
+<p>Cha-</p>
+<p>165.</p>
+<p>Pi-lo-mo-lo = Bhinmal<sup id="fnref:p553-1"><a class="footnote-ref" href="#fn:p553-1">20</a></sup><sup id="fnref:p553-2"><a class="footnote-ref" href="#fn:p553-2">21</a></sup> Prabhakara-vardhana,</p>
+<p>Raja</p>
+<p>Purra-porul</p>
+<p>Venba-Malai,</p>
+<p>Tamil poem, 439 n. Thanesar, 336. Prabodha-chandrodaya, drama, 393.</p>
+<p>Purru-ndnnurru , Tamil poem,</p>
+<p>439 Pradyota, king of Avanti, 39 n.</p>
+<p>446 n.</p>
+<p>Purushapura = Peshawar, Praesti, tribe, 101 n. Prakaiaditya, title of a Gupta king, capital of Kanishka, 261. 311, 332 n.</p>
+<p>Pushkarana (Pokurna), 290 n. Prakrit, language, 166.</p>
+<p>Pushpamitra, misreading for Pushyam itra,</p>
+<p>(Prasioi), nations, Prasii q. v., 198 n.<sup id="fnref:p554-1"><a class="footnote-ref" href="#fn:p554-1">22</a></sup> Rajuvula, satrap of Mathura, 227 n.</p>
+<p>Bitu-samhdra, date of, 304 n.</p>
+<p>Roads, in Maurya period, 135.</p>
+<p>king</p>
+<p>Kanauj, Rajyapala,</p>
+<p>383,</p>
+<p>Rock Edicts of Asoka, 158, 163 386 n. Kajyaihi, sister of Harsh a, 337.</p>
+<p>166-8, 173, 196, 197. Rajva-vardhana, Raja of Thanesar,</p>
+<p>Rohtas, in Salt Range, 63 n.</p>
+<p>Roman aurei</p>
+<p>\: coins in Southern</p>
+<p>, 254 336, 337, 359.</p>
+<p>and Ralpachan, king of Tibet, 364.</p>
+<p>empire</p>
+<p>443</p>
+<p>India,</p>
+<p>India, Ramabhadra (Ramadeva), king</p>
+<p>254, 256, 259, 278 estimation of Kanauj, 379.<sup id="fnref:p555-1"><a class="footnote-ref" href="#fn:p555-1">23</a></sup><sup id="fnref:p555-2"><a class="footnote-ref" href="#fn:p555-2">24</a></sup><sup id="fnref:p555-3"><a class="footnote-ref" href="#fn:p555-3">25</a></sup></p>
+<p>Satiyaputra kingdom, 163, 185, 446, Samarah, lake,</p>
+<ol>
+<li>Samarkand = Sogdiana, 221</li>
+</ol>
+<p>\: Arab</p>
+<p>459.</p>
+<p>Satpute families, 163 n. conquest of, 363. Samatata, kingdom, 158</p>
+<p>Satraps, Northern, of Taxila, 227.</p>
+<p>ft., 285.</p>
+<p>Satraps, Western, of Surashtra, 20, Sambastai, tribe, 99 n. Sambhar, Chauhan dynasty of, 386.</p>
+<p>145 ft., 290, 302. Sambos, chieftain on Indus, 101.</p>
+<p>Chalukya</p>
+<p>Satya^raya, kings,</p>
+<p>431, Samkhya philosophy,</p>
+<p>332.</p>
+<p>436.</p>
+<p>Buddhism,</p>
+<p>Saubhuti= Sophytes, Sammitiya, school v., 90, 238.</p>
+<p>resembled</p>
+<p>Indian</p>
+<p>Saunia, 339, 345.</p>
+<p>lance, Samprati, traditions</p>
+<p>125.</p>
+<p>192,</p>
+<p>193,</p>
+<p>Saurashtra = Surashtra, 440.</p>
+<p>and wars Samudragupta, history</p>
+<p>Savatthi = Sravasti,</p>
+<p>293, 365</p>
+<p>20, 281-90,</p>
+<p>Sculpture, Indo-Greek, 241, medi-</p>
+<p>292,</p>
+<p>Bhoja compared with</p>
+<p>Pawar, aeval, 358. 396</p>
+<p>407</p>
+<p>Kanchl,</p>
+<p>Scythia = the valley of the Lower caste 471.</p>
+<p>Indus, 230. Sananda Vikrama era, 42 ft., 387</p>
+<p>Scythian descent of Rajputs, 409.</p>
+<p>165 inscribed stupas Sanclii,</p>
+<p>Se, tribe = Saka, q. v., 226. Asoka</p>
+<p>174 pillar relic</p>
+<p>170,</p>
+<p>Selene, deity, on coins of Kanishka,</p>
+<p>\: Gupta inscripcaskets at, 190 n.</p>
+<ol>
+<li>tion at, 327.</li>
+</ol>
+<p>Seleukidan era, 196</p>
+<p>\: kings, 147. Sandaruk, legendary city, 232, 233.</p>
+<p>contempo-</p>
+<p>Seleukos,</p>
+<p>Nikator, Sangala, destruction of, 75.</p>
+<p>of Chandragupta</p>
+<p>Maurya, rary Sangam, of Madura, 453.</p>
+<p>rival of Antigonos and king Sangata, Maurya king, 197.</p>
+<p>invaded</p>
+<p>118</p>
+<p>India</p>
+<p>Syria, Sahghamitra, legend of,</p>
+<p>187.</p>
+<p>unsuccessfully and ceded a large Sangrama, king of Kashmir, 375.</p>
+<p>part of Ariana,</p>
+<p>119, 149-51, 219, of Kashmir, Sankaravarman, king dispatched Megasthenes</p>
+<p>238</p>
+<ol>
+<li>373,</li>
+</ol>
+<p>238 chronology envoy,</p>
+<p>120, Sanskrit, allied to Prakrit and Pali, son and grandson</p>
+<p>196 reign 166</p>
+<p>15, 343, 387</p>
+<p>\: revival plays,</p>
+<p>220 theoiy</p>
+<p>Niese’s about, of, 302.</p>
+<p>ft., 237</p>
+<p>(2) brother of Anti-</p>
+<p>119</p>
+<p>Buddhist mission- Santa-rakshita,</p>
+<p>220 ochos Theos,</p>
+<p>(3) Kalliary, 364.</p>
+<p>nikos, 244</p>
+<p>(4) Philopator, 244. San Thome, shrine of, 235.</p>
+<p>Semiramis in India, 49, 105.</p>
+<p>(Shahpur)</p>
+<p>kings Sapor</p>
+<p>Sena dynasty</p>
+<p>Bengal,</p>
+<p>403-6, Persia, 272, 274, 278.</p>
+<p>415-22.</p>
+<p>Septimus Severus, Roman emperor, Saptagataka, referred to, 208. Sarapis, deity on Huvishka’s coins,</p>
+<p>278.</p>
+<p>Seres = Chinese, 223 271. Sarasvatl, goddess, 396.</p>
+<p>Sevana (Seuna), the Yadava terrinear Sarnath,</p>
+<p>Benares,</p>
+<p>159,</p>
+<p>161, tory, 434. 170, 174, 256 ft., 307 «., 399</p>
+<p>Seven Pagodas, 474.</p>
+<p>Buddhist Sarvastivadin,</p>
+<p>Sha-che, not = Saketam, 213.</p>
+<p>school,</p>
+<p>Shahbazgarhi = Po-lu-sha, 267.</p>
+<p>Buddhism, Sa^anka, persecuted inscription of Asoka</p>
+<p>168</p>
+<p>346 king 203</p>
+<p>Central</p>
+<ol>
+<li>Bengal, 337, 339, 346.</li>
+</ol>
+<p>Shahdheri,</p>
+<p>Taxila, site Sa£igupta = Sisikottos, 59. Sassanian dynasty,</p>
+<p>212,</p>
+<p>273,</p>
+<p>278,</p>
+<p>Shahiya kings, 373, 383 ft., 409. 321.</p>
+<p>Shahkot,</p>
+<p>Pass, Satadhanvan, Maurya king, 197.</p>
+<p>Gujranwala District, 316 n. Satadru = Sutlaj river,</p>
+<p>Shahpur, see Sapor.</p>
+<p>v., 92 n.</p>
+<p>Shahr, capital of Bajaur, 52 n. Satakarni, name or title of Andhra</p>
+<p>Sha-lo-ka, monastery, 263. kings, 208. Satavahana = Andhra</p>
+<p>Shan, nation, 370.</p>
+<p>dynasty,</p>
+<p>She-hwang-ti, Chinese emperor, 47.</p>
+<p>v., 208,</p>
+<p>Andhra</p>
+<p>218 ShSrShah, rebuilt Pataliputra, 294</p>
+<p>Siva</p>
+<p>Skanda, king, destroyed Kanauj, 377.</p>
+<p>(table). Sher</p>
+<p>Sher</p>
+<p>Shah,</p>
+<p>Sur,</p>
+<p>Siva Sri, Andhra king, 218 (table).</p>
+<p>built 877.</p>
+<p>Skanda, deity, 271.</p>
+<p>wars Shihab-ud-dln,</p>
+<p>Sultan,</p>
+<p>Skandagupta, history</p>
+<p>308-11, 377, 385, 389.</p>
+<p>327.</p>
+<p>on Andhra</p>
+<p>Skanda Purcina, date Ships, coins, 211 of, 22.</p>
+<p>Skandastambhi, Andhra king, the South, 446, 461.</p>
+<p>216.</p>
+<p>Skeirophorion, Attic month, 87. Si, viceroy of Kadphises II, 253.</p>
+<p>Skylax of Karyanda, Sialkot, fortress, 74, 75 n., 81.</p>
+<p>Slavery in India, 100, 178, 180, 441. Siboi, tribe,</p>
+<p>Arachosia, Sibyrtios, satrap</p>
+<p>Socotra, Christians in, 235, 246. 106 n., 116, 120.</p>
+<p>Sodasa, satrap of Matthura, 227 n. Sick, Asoka’s care for, 183, Harsha’s</p>
+<p>Sogdiana — Khanate</p>
+<p>Bukhara, care for, 344.</p>
+<p>250, 251. Siddapura,</p>
+<p>Asoka’s inscriptions sixteenth</p>
+<p>Sogdioi, included near, 167 n., 172.</p>
+<p>satrapy, 221. Sien-chi, Chinese general, 363.</p>
+<p>Sokrates Scliolastikos, cited, 233 n. Sifur, legendary general, 232.</p>
+<p>SolankI clan — Chainkya, v., 412, Sigerdis, territory, 213.</p>
+<ol>
+<li>Sigiriya frescoes,</li>
+</ol>
+<p>306.</p>
+<p>SomaladevI, queen, 386 n. Sihwan, ? = Sindimana, 101 n.</p>
+<p>Soma^arman, Maurya king, 197. Sikh religion, 368 n.</p>
+<p>Some^vara</p>
+<p>I-IY, Chalukya kings, Sikkim, state, 365.</p>
+<p>431, 437, 467.</p>
+<p>king</p>
+<p>Son, river, 121, 129 n., 164. Slladitya, of Mo-la-p‘o, 325, (2) title of Harsha-vardhana,</p>
+<p>Song-yun,</p>
+<p>Chinese pilgrim, 336 w,, 338.</p>
+<p>261, 310</p>
+<ol>
+<li>Simhapura, kingdom = Salt Bange,</li>
+</ol>
+<p>Sonmiyani, near</p>
+<p>Purali river, 354.</p>
+<p>104 n. Simhavarman,</p>
+<p>Sonpat, seal of Harsha from, 336 n.</p>
+<p>Pallava king,</p>
+<p>471,</p>
+<p>Asoka 476.</p>
+<p>Sopara, inscription Simhavishnu,</p>
+<p>Pallava king,</p>
+<p>168 n.</p>
+<p>472,</p>
+<p>Sopliagasenas = Subhagasena, 223 n. 474. Simuka, first Andhra king, 207, 216.</p>
+<p>Sopliytes, king of the Salt Range, with</p>
+<p>Upagupta, Sind, associated</p>
+<p>80, 90, 238.</p>
+<p>changes 189</p>
+<p>Southern</p>
+<p>438 rivers</p>
+<p>India, defined,</p>
+<p>100</p>
+<p>231 capital defective history of,</p>
+<p>7, 449.</p>
+<p>\: kingdom of,</p>
+<p>Sovanabhumi = Pegu, 187. Kanishka held, 259</p>
+<p>\: Muhammadan conquest</p>
+<p>Indo- Parthian 354, 381 king,</p>
+<p>Spalirises, of, 389.</p>
+<p>, 229. Sindhu,</p>
+<p>Central</p>
+<p>Sravana Belgola, 146, 440.</p>
+<p>India, river 200.</p>
+<p>SravastI, capital of Kosala, 30 site Sindhuraja, king of Malwa, 396 n.</p>
+<p>\: almost deserted in time of, 30 n. Sindimana, ? = Sihwan, 101.</p>
+<p>of Fa-hien, 299</p>
+<p>Yikramaditya, Singhana, Yadava king, 434.</p>
+<p>, king of, 333. Sipraka = Simuka, q.</p>
+<p>v., 216.</p>
+<p>Srenika, king= Bimbisara, q.</p>
+<p>v. y 31. Sisikottos = Sa^igupta, 59.</p>
+<p>Andhra</p>
+<p>Kakulam, ancient</p>
+<p>Sri province, Slstan,</p>
+<p>229,</p>
+<p>209,</p>
+<p>226,</p>
+<p>See Additions.</p>
+<p>capital, 206. 243, 249 w., 273.</p>
+<p>SrImal = Bhinmal, v., 326 n. Si^unaga, king, 31, 48.</p>
+<p>Srinagar, capital of Kashmir, 162 n. Slta, river, 264 n., 265 n.</p>
+<p>Sri Purambiya, battle of, 454, 475.</p>
+<p>god, on Kushan</p>
+<p>272 coins, Siva, worshipped by Harsha and</p>
+<p>Srlrafigam, town, 468.</p>
+<p>his king</p>
+<p>Srong-tsan-Gampo,</p>
+<p>Chola</p>
+<p>Tibet,</p>
+<p>350 ancestor,</p>
+<p>345,</p>
+<p>266,</p>
+<p>465, 468</p>
+<p>330, 353, 359, 361. kings devoted to, 455,</p>
+<p>Chinese</p>
+<p>Ssii-ma-chien, historian, Pallava cult of, 476, 477. SivajI, 435 n. Sivalakura, Andhra king, 217.</p>
+<p>Stadium , 185 n. Stamp on goods sold, 143.</p>
+<p>Svetambara, Jain sect, 46 n.</p>
+<p>Aria and</p>
+<p>Swat, valley, see Suwat. Stasandros, satrap</p>
+<p>Syr Darya, river = Jaxartes, 362. Drangiana, 116.</p>
+<p>and</p>
+<p>Syria, embassies to India from, 12 satrap</p>
+<p>Bactria Stasanor, Sogdiana, 116.</p>
+<p>Asoka’s mission</p>
+<p>184.</p>
+<p>See</p>
+<p>Seleukidan and Seleukos. Steel, Indian, Sthanu Ravi, Chera king, 457 n.</p>
+<p>Syrian Church in India , 245. SthanvI^vara (Sthane^vara), Than-<sup id="fnref:p558-1"><a class="footnote-ref" href="#fn:p558-1">26</a></sup></p>
+<p>march from,</p>
+<p>154:</p>
+<p>king</p>
+<p>Ceylon, learning,</p>
+<p>186</p>
+<p>Tissa,</p>
+<p>\: Maurya administration 63, 78-85</p>
+<p>(2) Buddhist saints named, 189 n.</p>
+<p>Titus, Roman emperor, 278.</p>
+<p>129:</p>
+<p>of a viceroy, 164 seat satraps of, 227</p>
+<p>\: Parthian ruler of,</p>
+<p>Tlvara, a son of Asoka, 192.</p>
+<p>\: remains of, 256 n. 230 n.</p>
+<p>Tocharoi, tribe, 226 n.</p>
+<p>\: subject to Kashmir in seventh century,</p>
+<p>Tokmak, in Turkestan, 362.</p>
+<p>Toleration, 178, 347. 354. Telephos, Indo-Greek king, 243.</p>
+<p>Tomara, clan, 385 n., 386, 387, 396,<sup id="fnref:p559-1"><a class="footnote-ref" href="#fn:p559-1">27</a></sup></p>
+<p>of Kanauj, q. v., GO n.</p>
+<p>372&gt; Udaipur, or Mewar, 415 n., 420.</p>
+<p>378.</p>
+<p>Vakataka grant, 281 n. Udaya, king, 38, 48.</p>
+<p>in Orissa, 42 n., Udayagiri, (1) hill</p>
+<p>Yakpatiraja, poet, 378.</p>
+<p>Vakshu river = 0xus, 264 n.</p>
+<p>hill in Mahva, with 207</p>
+<p>Valabhi, dynasty inscription, 327.</p>
+<p>of, 324, 325, 327 Udayana, king of Yatsa, 39.</p>
+<p>conquered by Harsha, 340, 359. Uddandapura = Bihar town, 398.</p>
+<p>Valens, Roman emperor, 319.</p>
+<p>Valerian, Roman emperor, 278. Udhita, Baja, 351. Udyana = Suwat (Swat), 340 n.</p>
+<p>Vallabha, royal title, 430.</p>
+<p>Vallalasena = Ballal Sen, Ugrabhuti, grammarian, 382 n.</p>
+<p>Vamana, author, 330. Ugrasena, king of Palakka, 284.</p>
+<p>Vanga = Eastern Bengal, 129 n. Uhand = Ohind, v., 60 n.</p>
+<p>Yaniyambadi, beryl mine at, 443. Uigur horde, 362.</p>
+<p>capital of Malwa,</p>
+<p>Vanji</p>
+<p>Chera</p>
+<p>(Yanchi), ancient Ujjain,</p>
+<p>164</p>
+<p>Asoka administration</p>
+<p>129 capital, 457.</p>
+<p>Varada, river, 200. viceroy</p>
+<p>164 capital</p>
+<p>155,</p>
+<p>Varaguna-varman,</p>
+<p>Pandya Chaslitana,</p>
+<p>291 king,</p>
+<p>&amp;Ila-</p>
+<p>217,</p>
+<p>218,</p>
+<p>\: Brahman ditya not king of, 825</p>
+<p>454, 475. king of, 325.</p>
+<p>Varahamihira, astronomer, 305.</p>
+<p>Varahamula = Baramula, q. v. U-k’ong, Chinese pilgrim, 25. Uma, goddess, 439.</p>
+<p>Vardanes = Bardanes,</p>
+<p>Vardhamana= Mahavlra, Umarkot, town, 104. Und = Ohind,</p>
+<p>Varendra, province, 399 n., 401 n., q. v., 60 n. United Provinces, 379.</p>
+<p>421 n.</p>
+<p>Kashmir,</p>
+<p>Varna defined, 134 n., 408 n. Unmattavanti, king</p>
+<p>Vasavadattd, play, 39. 374.</p>
+<p>Vasavl, mother of Ajata^atru, Upagupta, of Asoka,<sup id="fnref:p560-1"><a class="footnote-ref" href="#fn:p560-1">28</a></sup> Vermin provided for, 188.</p>
+<p>king, 425. Vespasian, Roman emperor, 277.</p>
+<p>VisWarupasena, Sena king, 415.</p>
+<p>of Maurya dynasty, Viceroys</p>
+<p>Vitasta, river, 59 n., 78.</p>
+<p>129,</p>
+<p>Vitellius, Roman emperor, 278. 164. Vidarbha = Berar, 200.</p>
+<p>Vizagapatam, District, 438. Vidi£a- Bhllsa,</p>
+<p>Vonones, Indo-Parthian king,</p>
+<p>199.</p>
+<p>229, Vigraha-raja,</p>
+<p>(1) Chaulian, 881 n.</p>
+<ol>
+<li>(2) Tomara chief of Delhi, 387.</li>
+</ol>
+<p>Vrihaspati, Maurya king, 192.</p>
+<p>Vrishasena, Maurya king, 192. Vijaya, Andhra king, 212.<sup id="fnref:p561-1"><a class="footnote-ref" href="#fn:p561-1">29</a></sup> Xantliippos, legendary deacon, 232.</p>
+<p>252 n.</p>
+<p>Yezdigerd, king of Persia, 359. Xatliroi, tribe, 99.</p>
+<p>Yi-tsing = I-tsing, Xerxes, Indian soldiers of, 37, 38 n.</p>
+<p>q. v., 26.</p>
+<p>Yoginipura = Delhi, 385 n.</p>
+<p>Yuan Chwang = Hiuen Tsang, Yadava dynasty, 434, 435. Yadu kingdom, 398.</p>
+<p>Yudhislithira, era of, 27 n.</p>
+<p>Yue-ai, embassy to China of, 299 n. Yajna Sri, Andhra king,</p>
+<p>211, 212, migrations and empire</p>
+<p>Yueh-chi, 218 (table).</p>
+<p>\: Hinduized,</p>
+<p>256, 277 of, 248-54, Yakub-i-Lais, Arab general, 374. Yarkand (Yarkand), conquered by</p>
+<p>322, 409.</p>
+<p>Yaga-purana, 214 n.</p>
+<p>Mahayana Kanishka,</p>
+<p>262</p>
+<p>Yunnan, recovered by China, 360. 264 n.</p>
+<p>Yusufzi country, 50, 57. Yasahpala, Raja of Kanauj, 384.</p>
+<p>Yuvardja = Crown Prince, 467 n. Yasin = Little Po-lu, 363. Ya^odhannan,</p>
+<p>Raja</p>
+<p>Central</p>
+<p>Zabulistan = Ghazni, 363. India, 318, 320.</p>
+<p>Zain-ul-Akbar, history, 384 n. Yasomati, queen, 336 n.</p>
+<p>Zamorins of Calicut, 459. Yasovarman,</p>
+<p>(1) king of Kanauj,</p>
+<p>Zarangoi, nation, 100 n.</p>
+<p>(2) Chandel king, 391. 372, 378:</p>
+<p>Zeus, 77 n. Yaudheya, tribe, 286.</p>
+<p>Zimpi Taudu, stupa , 162 n. Yavana, tribe or nation,</p>
+<p>274,</p>
+<p>184,</p>
+<p>Zoilos, Indo-Greek king, 243.</p>
+<p>opponents</p>
+<p>Yasumitra, 398</p>
+<p>265</p>
+<p>266</p>
+<p>Zoroastrian deities,</p>
+<p>Menander’s 200</p>
+<p>Greeks,</p>
+<p>213 = meaning</p>
+<p>347 alleged persecution, name,</p>
+<p>See</p>
+<p>321 Roman</p>
+<p>Persian.</p>
+<p>444 colony, soldiers,</p>
+<p>Zukur, village, 260 n. ships, and wines, 444.</p>
+<p><em>Scan pages 531–562 of the <a href="https://archive.org/details/b29351261">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p533-1">
+<p>Arabioi, tribe, 106, 107 n., 111.</p>
+<p>Asoka, 191. Arabics (Arabis river, 104 n., 106.</p>
+<p>Asanga, 328. Arachcsia = the Kandahar country,</p>
+<p>Asioi, tribe, 226 n. 38, 102, 149</p>
+<p>Asoka, extent of empire</p>
+<p>\: Sibyrtics, satrap of,</p>
+<p>148, 120.</p>
+<p>Mysore</p>
+<p>of Minor</p>
+<p>161</p>
+<p>edition</p>
+<p>Rock Edicts of, 16 Aravalli mountains, 6 n.</p>
+<p>\: contemporary</p>
+<p>\: made Arbela, battle of, 228 n.</p>
+<p>with Antiochos Thecs, 20</p>
+<p>permanent Archaeology, results obtained from,</p>
+<p>Pataliputra</p>
+<p>his</p>
+<p>capital, 36 n. 2, 15, 289.</p>
+<p>five stupas at Pata- Archebios, Indo-Greek king, 242.</p>
+<p>liputra ascribed</p>
+<p>\: dates Archers of Xerxes from India, 38 n.</p>
+<p>of accession and death</p>
+<p>196, Alexander’s mounted, 68.</p>
+<p>197</p>
+<p>\: abolished royal hunt,</p>
+<p>128, Archias, officer of Nearchos, 108.</p>
+<p>Kalinga</p>
+<p>177</p>
+<p>Edicts</p>
+<p>168&#160;<a class="footnote-backref" href="#fnref:p533-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p533-2">
+<p>king’s</p>
+<p>Indian, Architecture,</p>
+<p>viceroys of, 129, 163</p>
+<p>\: the</p>
+<p>earliest</p>
+<p>men examples</p>
+<p>\: Tushaspha, govern-</p>
+<p>135</p>
+<p>not</p>
+<p>Greek,&#160;<a class="footnote-backref" href="#fnref:p533-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p533-3">
+<p>of, 130</p>
+<p>Gupta</p>
+<p>Kathiawar 240</p>
+<p>305</p>
+<p>under,</p>
+<p>132</p>
+<p>period,</p>
+<p>mentioned in Rudradaman’s inmediaeval, 358. Arcot, North and South</p>
+<p>\: beginnings of art</p>
+<p>scription, 133</p>
+<p>Districts,</p>
+<p>and architecture in reign of, 136 472.</p>
+<p>full name Asoka-vardhana, 154 Ardashlr, Sassanian king, 275 n. Aria = the Herat country, 38, 149.</p>
+<p>viceroy of Taxilaand Ujjain, 154,</p>
+<p>155: annexed Kalinga, 157, 196: Ariana,</p>
+<p>cession</p>
+<p>part</p>
+<p>119,</p>
+<p>went</p>
+<p>pilgrimage,</p>
+<p>197 149-51, 196.</p>
+<p>158,</p>
+<p>ordained as monk, 158,160: death Arigaion, town, 52. Arikesarin, Pandya king, 453.</p>
+<p>Buddhist</p>
+<p>197</p>
+<p>council</p>
+<p>192,</p>
+<p>convoked by, 161</p>
+<p>\: in Nepal, 162, Arioi, in sixteenth satrapy, 221. Arjuna, usurper, 352, 353, 359.</p>
+<p>197</p>
+<p>\: buildings of, 162, 164, 295: Arjunayana, tribe, 286.</p>
+<p>\: legend</p>
+<p>inscriptions of, 167, 172 Arkonam, town, 472.</p>
+<p>of, 170</p>
+<p>of, 175</p>
+<p>\: ,in early</p>
+<p>ethics</p>
+<p>life probably worshipped Siva, 1 76 Armenia, 259 n.</p>
+<p>enforced sanctity of animal Arms, Indian, 66, 125.</p>
+<p>life, Army, Maurya, 124-6</p>
+<p>176, 177, 202</p>
+<p>of Harsha.</p>
+<p>\: toleration of, 178:</p>
+<p>appointed Censors, 180</p>
+<p>\: provided 339.</p>
+<p>for travellers and sick, 182, 296, Arnold, Matthew, quoted, 113 n. Arnoraja, Chauhan, 388 n.</p>
+<p>344</p>
+<p>\: dispatched foreign missions, Aror = Alor, q. v.</p>
+<p>sent his brother Ma-</p>
+<p>196</p>
+<p>184,</p>
+<p>India and Arpakkam, inscription at, 455.</p>
+<p>hendra</p>
+<p>to Southern</p>
+<p>\: did not send</p>
+<p>Ceylon,</p>
+<p>441 Arrian,</p>
+<p>India,</p>
+<p>Periplns</p>
+<p>186,</p>
+<p>made</p>
+<p>Pegu,</p>
+<p>mission</p>
+<p>187 ascribed to, 231 n.</p>
+<p>Buddhism a world-religion, 188</p>
+<p>king</p>
+<p>Ura£a, Arsakes,</p>
+<p>compared with Constantine, 189</p>
+<p>Parthian</p>
+<p>leader</p>
+<p>revolt,</p>
+<p>\: sons and suc-</p>
+<p>character of, 190</p>
+<p>Indo- Par-</p>
+<p>244</p>
+<p>Theos, 222,</p>
+<p>cessors of, 191-5: chronology thian king, 228.</p>
+<p>\: disruption of empire of, 194, Arsakidan era, 221 n.</p>
+<p>196</p>
+<p>Hindu</p>
+<p>Kush</p>
+<p>earliest examples</p>
+<p>219 Art, Indian,</p>
+<p>197,</p>
+<p>198,</p>
+<p>boundary</p>
+<p>empire</p>
+<p>219</p>
+<p>\: Gupta, 306</p>
+<p>\: mediaeval, 358. 135 Artaxerxes Mnemon, king of Persia,</p>
+<p>Kanishka</p>
+<p>resembling</p>
+<p>legends</p>
+<p>\: Longimanus, 103 n.</p>
+<p>265</p>
+<p>pillar erected at</p>
+<p>those</p>
+<p>Kau^ambl by, 293</p>
+<p>\: imitated by</p>
+<p>Indo-Greek Artemidoros,</p>
+<p>king.</p>
+<p>\: Purna-varman last</p>
+<p>Harsha, 344 242.</p>
+<p>descendant of, 195, 346</p>
+<p>123</p>
+<p>151-3</p>
+<p>\: caste of, Arthadastra,</p>
+<p>cited,</p>
+<p>1626&#160;<a class="footnote-backref" href="#fnref:p533-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-1">
+<p>n., 136. Bhaglrathi river, 405.</p>
+<p>Birthday festival, 124.</p>
+<p>Births and deaths registered, 128. Bhandarkar, R. G., on early history</p>
+<p>Blsal Deo = Vigraha-raja, of India, 300 n.</p>
+<p>q. v., 387. Bhandi, cousin of Harsha, 337,</p>
+<p>Bitpalo, artist, 402. Bhanugupta, Raja, 313.</p>
+<p>Bittiga, Hoysala king, 433. Bhar tribe, 322, 413.</p>
+<p>Block-printing in Tibet, 405. Bharhut = Barhut,</p>
+<p>Boats, used by Alexander, 60.</p>
+<p>Bodh Gaya, Asoka’s monastery Bharoch (Broach) =Barygaza, 213: Gurjara kingdom of, 322, 411.</p>
+<p>287</p>
+<p>desolate in Fa-hien’s time,</p>
+<p>\: Bodhi tree at, 346 Bhasa, dramatist, 39.</p>
+<p>299</p>
+<p>\: visited Bhaskara-varman = Kumara,</p>
+<p>by Wang-hiuen-t’se, 354.</p>
+<p>king of Kamarupa, q. v., 356, 369.</p>
+<p>Bodhi tree at Gaya, 159, 346.</p>
+<p>Bodhidharma, patriarch, 313. Bhatarka, founded Yalabhl dynas-</p>
+<p>Bodhiruchi, author, 329. ty, 314. Bhattiprolu, inscriptions from, 16.</p>
+<p>Bodhisattvas, hierarchy of, 266.</p>
+<p>Bodoahpra, king of Burma, 124 n. Bhavabhuti, poet, 378. Bhillama, Yadava king, 392.</p>
+<p>Boedromion,</p>
+<p>Athenian</p>
+<p>month, Bhilsa town, 199.</p>
+<p>105 n. Bhlma,</p>
+<p>Bolan route, 102 n.</p>
+<p>(1) king of Gujarat, 392</p>
+<p>Kaivarta</p>
+<p>of Varendra, 400</p>
+<p>Bon, religion of Tibet, 364.</p>
+<p>Boukephala, city, 71. (3) king of Mithila, 401. Bhimbhar = Abhisara, 59 n., 88.</p>
+<p>Bow,</p>
+<p>the Chera</p>
+<p>Indian,</p>
+<p>125 Bhinmal</p>
+<p>Gurjara</p>
+<p>(Bhilmal),</p>
+<p>cognizance, 459.</p>
+<p>Brahma, a god, 349. capital, 321, 326, 378, 428. Bhlra (Bahrah), town, 90 n.</p>
+<p>Brahmagiri,</p>
+<p>Asoka’s</p>
+<p>inscription*</p>
+<p>at, 309</p>
+<p>at, 167 n., 172.</p>
+<p>seal from,</p>
+<p>pillar Bliitarl,</p>
+<p>Brahmakshatra, meaning of, 408 n., 281 w., 311 n., 312.</p>
+<p>(1 and</p>
+<p>2) Parihar kings Bhoja,</p>
+<ol>
+<li>Kanauj, 379, 380; (3) Pawar king</li>
+</ol>
+<p>Brahman, opposition to Alexander,</p>
+<p>caste, and Rajas, 408. of Malwa, 395</p>
+<p>101</p>
+<p>(4) tribe, 184.</p>
+<p>Brahmanabad, error for Bahmana- Bhojpur, lake, 396. Bhotan, 403.</p>
+<p>q. v., 103 n.</p>
+<p>bad,</p>
+<p>Brahmdnda Purdnct, 11, 22, 23. Bhrikuti, Nepalese princess, 361. Bhumaka,</p>
+<p>218</p>
+<p>Brahmanical reaction, 194, 202.</p>
+<p>Kshaharata,</p>
+<p>209,</p>
+<p>Brahmans, town of, 96. (table). Bhuna, on Jihlam river,</p>
+<p>Brahml script, 28 n., 167. Buckler, Indian, 66, 125. 354 \: in Ujjain, 356 Pala kings Buddha (Gautama), relics of Bengal, 370, 399, 402 \: temples birth and Piprawa, life Negapatam, Simhavar- 466&#160;<a class="footnote-backref" href="#fnref:p535-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-1">
+<p>former Budpreceded by</p>
+<p>man, Pallava king,</p>
+<p>a, 476. \: visited byAjata^atru, dhas’, 157</p>
+<p>Budhagupta, Raja, 313.</p>
+<p>to Sakya clan, 33-35 belonged</p>
+<p>Bull, the Pallava cognizance, 477.</p>
+<p>36, 46-8</p>
+<p>Bundela clan, 413. death</p>
+<p>birth-</p>
+<p>Bundelkhand = Jejakabhukti,</p>
+<p>area of personal place 159 ministry</p>
+<p>188</p>
+<p>coins</p>
+<p>390.</p>
+<p>Buner country, 54 n. Kanishka,</p>
+<p>266</p>
+<p>deified,</p>
+<p>266,</p>
+<p>Bunhar Pass, 79 n.</p>
+<p>\: Harsha’s \: footprints of, 346 345</p>
+<p>Hiuen image</p>
+<p>Burma, customs golden</p>
+<p>348</p>
+<p>Bud-</p>
+<p>123</p>
+<p>Harsha</p>
+<p>dhism in, 187</p>
+<p>352 Tsang’s</p>
+<p>\: English conquest relics seized tooth of, 372.</p>
+<p>of, 365. Buddhism,</p>
+<p>Burmese occupied Assam, 371. I-tsing on</p>
+<p>history</p>
+<p>\: Bhabru edict</p>
+<p>of, 29 origin important</p>
+<p>history</p>
+<p>168</p>
+<p>Caelobothras — Keralaputra,</p>
+<p>of Asoka’s, 176-8: leading tenet Holy Land of, 187</p>
+<p>earliest Bur-</p>
+<p>450 n.</p>
+<p>Asoka’s</p>
+<p>Caesar, ? title of Kanishka, 255 n. 187</p>
+<p>preference mese,</p>
+<p>bombardment</p>
+<p>203 188 persecutions</p>
+<p>Calicut,</p>
+<p>199 for,</p>
+<p>Zamorins of, 459. Taranath, Tibetan</p>
+<p>historian</p>
+<p>Menander</p>
+<p>Camel,</p>
+<p>347</p>
+<p>134</p>
+<p>for riding,</p>
+<p>Bactrian, 213, 215,</p>
+<p>Hlnayana,</p>
+<p>225 convert</p>
+<p>236.</p>
+<p>\: Mahayana,</p>
+<p>Candragomin ancient form of, 267</p>
+<p>(Chandragomin), newer form</p>
+<p>266, 269</p>
+<p>author,</p>
+<p>321 n.</p>
+<p>n., 301,&#160;<a class="footnote-backref" href="#fnref:p536-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-2">
+<p>dotted record’ of, 47 n. \: conversion of Kanishka to,</p>
+<p>Canton, 344</p>
+<p>punishment, Vikramaditya tolerant 265</p>
+<p>Death,</p>
+<p>Capital</p>
+<p>see \: at Mathura in Fa-hien’s 298, 303</p>
+<p>penalty</p>
+<p>Caracalla, Roman</p>
+<p>emperor, time, 296 \: merciful teachings of,</p>
+<p>278 gradual decay</p>
+<p>massacre</p>
+<p>Alexandria 297</p>
+<p>of, 298, 303, \: prevalence from 200 b. c. to</p>
+<p>445 n. 345</p>
+<p>, 452.</p>
+<p>Sammitlya 200</p>
+<p>301</p>
+<p>Carnatic, the, 470.</p>
+<p>Gupta school</p>
+<p>345</p>
+<p>favour</p>
+<p>297</p>
+<p>Caste,</p>
+<p>period,</p>
+<p>339, Gupta kings</p>
+<p>South, 441.</p>
+<p>313,</p>
+<p>292,</p>
+<p>303,</p>
+<p>of Harsha 328-34 devotion</p>
+<p>described</p>
+<p>Megas-</p>
+<p>Castes, 344-51 \: in Tibet, 364</p>
+<p>\: in Nepal,</p>
+<p>thenes,</p>
+<p>134</p>
+<p>n., 439: four varnas</p>
+<p>Bihar 368 destruction</p>
+<p>of, 408 n. decline in Deccan</p>
+<p>, Chinese weight, 264 n. 404</p>
+<p>of, 427,</p>
+<p>Catty</p>
+<p>370, 402 429 Bengal,</p>
+<p>Caucasus, Indian, 120.</p>
+<p>Cauvery river = Kaviri, Southern India, 440, 463, 476.</p>
+<p>v., 444.</p>
+<p>Ceded Districts, 463. Buddhist</p>
+<p>Chinese canon,</p>
+<p>11, 29</p>
+<p>Central Provinces = Chedi, 390.</p>
+<p>354 pilgrims,</p>
+<p>23-6,</p>
+<p>eccle-</p>
+<p>n., 33-6</p>
+<p>Ceylon, chronicles of, legends,</p>
+<p>11, 171</p>
+<p>\: pre-siastical</p>
+<p>of Asoka,</p>
+<p>159:</p>
+<p>Christian records in, 16 n. instructors</p>
+<p>\: con-</p>
+<p>157, Holy</p>
+<p>version of, 186: Meghavarna king Land,</p>
+<p>church</p>
+<p>187</p>
+<p>169, council convened by Asoka, 161,</p>
+<p>287</p>
+<p>pilgrims</p>
+<p>288</p>
+<p>from,</p>
+<p>Pandya</p>
+<p>wars 267 establishments</p>
+<p>Nepal,</p>
+<p>306</p>
+<p>frescoes 162</p>
+<p>monastic</p>
+<p>king</p>
+<p>166</p>
+<p>with,</p>
+<p>455</p>
+<p>Gajabahu, Pali books,</p>
+<p>fame</p>
+<p>\: invaded by Karikala Chola, order,</p>
+<p>350</p>
+<p>452 158,</p>
+<p>345, Asoka,</p>
+<p>influence in India</p>
+<p>invaded</p>
+<p>Parantaka 170</p>
+<p>461 vinces, 394 \: era 394. Cheh-ka, kingdom = Tseh-kia, 354. Champaran 170 District, 159, mother Chellana, 401. Ajata^atru, Chanakya, minister, 41 n. , 42, 118,&#160;<a class="footnote-backref" href="#fnref:p536-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p537-1">
+<p>n.</p>
+<p>Che-mong, Chinese pilgrim, 25 n. 122 n., 123 n., 135 n., 136, 408.</p>
+<p>Chen-kuttuvan,</p>
+<p>Chora Cliandala, outcaste tribes, 297.</p>
+<p>king,</p>
+<p>452, Chandawar, battle</p>
+<p>of, 389 n.</p>
+<p>458, 462.</p>
+<p>Chera kingdom = Kerala, Chand Bardai, Hindi poet, 387 n.</p>
+<p>v., 456.</p>
+<p>Cheralam = Kerala, q. v., 447 n. Chandel</p>
+<p>413, 414</p>
+<p>clan, 322,</p>
+<p>407, history, 390-4.</p>
+<p>Chhatai-pur State, 391, 414. Chandra, Turushka king, 421.</p>
+<p>Chilappathikaram, poem, 205 n.</p>
+<p>China, Kushan relations with, 253, Chandrabhaga river, 59 n.</p>
+<p>Gaharwar</p>
+<p>262: Gupta relations with, 306 Chandradeva,</p>
+<p>founded dynasty of Kanauj, 385.</p>
+<p>mission</p>
+<p>a. d. 539</p>
+<p>313:</p>
+<p>from,</p>
+<p>conterminous with Hun empire, Chandragiri river, 438, 447.</p>
+<p>Maurya —</p>
+<p>\: intercourse of Harsha with, Chandragupta,</p>
+<p>317</p>
+<p>?Arjuna</p>
+<p>352:</p>
+<p>brought Sandrakottos,</p>
+<p>early</p>
+<p>pri-</p>
+<p>life</p>
+<p>\: worshipped at</p>
+<p>to, 353</p>
+<p>\: Nestorianism 42-4, 46, 48, 117</p>
+<p>soner</p>
+<p>\: relations of Northern India</p>
+<p>359 Alexander’s altars, 77</p>
+<p>\: defeated</p>
+<p>363 Seleukos,</p>
+<p>148, 196:</p>
+<p>with,</p>
+<p>institu-</p>
+<p>360-5,</p>
+<p>relations</p>
+<p>119,</p>
+<p>Nepal with, 365.</p>
+<p>length</p>
+<p>of, 120-46, 237 tions</p>
+<p>Chinab (Chenab),</p>
+<p>59, 60 reign</p>
+<p>of, 144</p>
+<p>Jain legends</p>
+<p>river,</p>
+<p>Andhra kingdom 146, 440</p>
+<p>73, 79</p>
+<p>81, 88, 92, 94, 98, 114. time</p>
+<p>of, 206</p>
+<p>of, 408</p>
+<p>Chinabhukti, town, 263.</p>
+<p>caste I of Gupta dynasty, 279-81,327,</p>
+<p>Chinese</p>
+<p>335</p>
+<p>historians,</p>
+<p>pil-</p>
+<p>of Gupta dynasty,</p>
+<p>\: hostages supposed 331-4</p>
+<p>grims, 14, 23</p>
+<p>(3) II Vikramaditya, 14, 20</p>
+<p>\: history of,</p>
+<p>to be, 263.</p>
+<p>seals of queen 290-9</p>
+<p>of, 282 n.</p>
+<p>Chingleput, district, 472.</p>
+<p>Bikram,</p>
+<p>of Raja</p>
+<p>303</p>
+<p>Chiniot, fortress, 316 n. original contemporary</p>
+<p>with</p>
+<p>Kalidasa,</p>
+<p>Chionitai nation, 274 n.</p>
+<p>Chi-pin = Ki-pin, q.</p>
+<p>coins, and 304</p>
+<p>chronology,</p>
+<p>v., 251 n.</p>
+<p>Chitaldurg, in Mysore, 460. scriptions of, 327.</p>
+<p>Hindi</p>
+<p>387</p>
+<p>Chitavara country, 348 n. Chand-Kdisa,</p>
+<p>epic,</p>
+<p>Chitor, town, 199. 393. Chandra, Turushka king, 421.</p>
+<p>Chitral river, 51.</p>
+<p>Chola dynasty and kingdom,</p>
+<p>Kashmir,</p>
+<p>king Cliandrapida,</p>
+<p>425,</p>
+<p>372.’</p>
+<p>459,</p>
+<p>429, 431, 434, 446, 450, 363,</p>
+<p>454, Cliandraprakaia, prince, 330-4.</p>
+<p>460-9, 475.</p>
+<p>Chola-Pandya, viceroy, 467. Chandra Sri, Andhra king, 212.</p>
+<p>Choraganga, king of Orissa, 42 Chandra-varman, king, 290 n.</p>
+<ol>
+<li>Chandravati, Pawars at, 395, 412.</li>
+</ol>
+<p>Chorasmioi, in</p>
+<p>sixteenth</p>
+<p>satrapy, Ch’ang-an, in China, 352 n.</p>
+<ol>
+<li>Chang-kien, embassy of, 252, 277.</li>
+</ol>
+<p>Chremes, Athenian archon, 85-7. Chapa clan, 424.</p>
+<p>mission</p>
+<p>Indo-</p>
+<p>Christian</p>
+<p>146</p>
+<p>Indian, Chariot,</p>
+<p>125,</p>
+<p>126,</p>
+<p>231-5</p>
+<p>elements</p>
+<p>Parthians, disuse of, 339.</p>
+<p>Buddhism, 266. Charsadda = Peukelaotis, 57.</p>
+<p>Thomas,</p>
+<p>Christians</p>
+<p>235,</p>
+<p>daughter</p>
+<p>Asoka, Cliarumatl,</p>
+<p>245.</p>
+<ol>
+<li>162,</li>
+</ol>
+<p>Chronology,</p>
+<p>difficulties of Indian, Chashtana, satrap, 210, 211, 291.</p>
+<p>1, 18-20, 44.</p>
+<p>Sambhar,</p>
+<p>dynasty Cliaulian&#160;<a class="footnote-backref" href="#fnref:p537-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p539-1">
+<p>n.</p>
+<p>Sir</p>
+<p>of Southern</p>
+<p>Coins</p>
+<p>sect,</p>
+<p>429,</p>
+<p>India by, 15 n. 453.</p>
+<p>Elphinstone on Indian history and Dinapore, cantonment, 121, Dinnaga, author, 329.</p>
+<p>chronology, Diodotos I and II, Bactrian kings,</p>
+<p>Elura (Ellora), rock-cut temples at, 220, 222, 242.</p>
+<p>428, 430.</p>
+<p>Embolima, town, 57. Diomedes, Indo-Greek king, 242.</p>
+<p>Empire of Asoka, 6, 61-4</p>
+<p>(1) Greek ambassador,</p>
+<p>\: Ephtha- Dionysios,</p>
+<p>(2) Indo-Greek king, 242.</p>
+<p>lite, 315</p>
+<p>\: Persian, 12, 145</p>
+<p>\: Gupta, 147 Dionysos in India, 52.</p>
+<p>286</p>
+<p>of Harsha, 341</p>
+<p>of China, Dxpavam&amp;a, chronicle, 11, 171.</p>
+<ol>
+<li>Divya (Divyoka), Kaivarta, 400.</li>
+</ol>
+<p>Epander, Indo-Greek king, 242.</p>
+<p>Ephoroi — news-writers, 130. Divyasuricharita , 468 n.</p>
+<p>192, 202</p>
+<p>Ephthalite empire, 317. Divydvadana,</p>
+<p>legends,</p>
+<p>Epics, Sanskrit, 10</p>
+<p>\: rude popular, 215. Domitian, Roman emperor, 278.</p>
+<p>387</p>
+<p>\: Tamil, 453. Dorasamudra, Hoysala capital, 432,</p>
+<p>Epigraphia Carnatica, 17 n., 449.</p>
+<p>Epigraphic evidence, 433.</p>
+<p>9, 15. Kollam, 459 n. Nepalese, 367 Gandaris, in Panjab, 73. Sananda Gandhara, Pontic, 259 Vikdefined, country, rama, \: topography of, 50 n., 387 Seleukidan,&#160;<a class="footnote-backref" href="#fnref:p539-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p540-1">
+<p>n., 62 n.</p>
+<p>196, 243</p>
+<p>Traikutaka,</p>
+<p>394</p>
+<p>261</p>
+<p>184</p>
+<p>sculptures</p>
+<p>tribe,</p>
+<p>\: Hun conquest Vikramanka Chalukya,</p>
+<p>432</p>
+<p>of, 241, 266</p>
+<p>\: kingdom, Yudhishthira, 27 n.</p>
+<p>310</p>
+<ol>
+<li>Erandapalla = Khandesh, 284.</li>
+</ol>
+<p>Ganga</p>
+<p>and</p>
+<p>Eastern</p>
+<p>dynasties, Eras, numerous Indian,</p>
+<p>Western,</p>
+<p>475.</p>
+<p>468,</p>
+<p>Rajendra Eratosthenes, stadium of, 135 n.</p>
+<p>Gahgaikonda,</p>
+<p>title Erymandrus, river, 226.</p>
+<p>Choladeva I, 466, 468. Eudemos in India, 110, 115-7.</p>
+<p>- Cholapuram,</p>
+<p>Gahgaikonda</p>
+<p>city, Eukratides, Indo-Greek king, 223-</p>
+<p>466.</p>
+<p>Gacga-Pallava, king Aparajita, 454. 5, 227, 239, 242. Euphrates, voyage of Nearchos</p>
+<p>Gahgaraja, Jain minister, 433.</p>
+<p>\: Roman</p>
+<p>Gangaridae nation, 40, 43. 109</p>
+<p>conquests beyond,</p>
+<p>Gahgavadi = Mysore, 475. 259. Euthydemos</p>
+<p>II, Indo-Baetrian</p>
+<p>Ganges, river, 28, 36, 39 n., 40, 117, kings, 222, 223, 242.</p>
+<p>121, 162, 280, 294, 348, 466, 475.</p>
+<p>Gangetic plain, 6, 198, 295, 345.</p>
+<p>Gangeyadeva, king of Chedi, 392.</p>
+<p>first Chinese pilgrim, 13, Fa-liien,</p>
+<p>Ganjam, 164</p>
+<p>339</p>
+<p>translations</p>
+<p>inscription from,</p>
+<p>Travels</p>
+<p>and</p>
+<p>described</p>
+<p>359</p>
+<p>attacked</p>
+<p>Harsha,</p>
+<p>Pataliputra</p>
+<p>344, Magadha, 294-7</p>
+<p>on Gupta</p>
+<p>359</p>
+<p>District, 438. vernment,</p>
+<p>297</p>
+<p>Gardabhila tribe, 274.</p>
+<p>studied Tamralipti, 298</p>
+<p>found Kapila-</p>
+<p>Gdrgi Samhitd, cited, 214.</p>
+<p>Garhwa, inscription from, 327. vastu, &amp;c., desolate, 299. Famine, in Kashmir, 374.</p>
+<p>Garlic forbidden, 297. Fa-yong, Chinese pilgrim, 25 n.</p>
+<p>Garrisons, four, in Kashgaria, 360, Female guards, 123</p>
+<p>\: morals super-</p>
+<ol>
+<li>vised by Asoka, 181</li>
+</ol>
+<p>Kunasana,</p>
+<p>kingdom,</p>
+<p>Gatcliien</p>
+<p>seclusion, 347</p>
+<p>269 n.</p>
+<p>\: potentate in south, 451.</p>
+<p>Gauda, kingdom, 337 n. Fire-pit legend, 412. Firoz, Persian king, 316.</p>
+<p>Gaugamela, battle of, 228 n. Fish, a Pandya cognizance, 451.</p>
+<p>Gauliati, in Assam, 370.</p>
+<p>Gaur = Lakhnauti, 421 n. Fleet, Dr.</p>
+<p>F., discovered initial point of Gupta era, 20.</p>
+<p>Gautama</p>
+<p>Buddha</p>
+<p>Buddha,</p>
+<p>see</p>
+<p>of Alexander,</p>
+<p>(Gautama). Fleets, Nearchos, 106-9</p>
+<p>Gautamiputra, metronymic of two</p>
+<p>of the Cholas and Cheras, 461, 465.</p>
+<p>Andhra kings, 209-11,</p>
+<p>216, 217,</p>
+<p>and 218 (table). Fo-kwo-ki, of Fa-liien, 23.</p>
+<p>Maurya</p>
+<p>Gaya, Foreigners,</p>
+<p>sanctity</p>
+<p>desolate</p>
+<p>officials charge of, 127.</p>
+<p>a. d. 400, 299.</p>
+<p>Gedrosia = Makran, Franke, Dr. O., on Kushan period,</p>
+<p>105</p>
+<p>con- 258 n.</p>
+<p>with</p>
+<p>nected</p>
+<p>107</p>
+<p>India,</p>
+<p>105,</p>
+<p>Alexander’s march through, 109, Franke,</p>
+<p>and</p>
+<p>Prof.</p>
+<p>Pali Sanskrit, 303 n.</p>
+<p>\: included in cession to</p>
+<p>111, 114</p>
+<p>Chandragupta</p>
+<p>Maurya,</p>
+<p>119, Gad, legendary brother of Gondo-</p>
+<p>149-51. phares, 232.</p>
+<p>Gedrosioi, people, 107. Gadur, tribe, ? = Gedrosioi, 107 n.</p>
+<p>Ghatotkaclia, king, 280, 281 n.&#160;<a class="footnote-backref" href="#fnref:p540-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p542-1">
+<p>Muhammadan conquest of, 389. Harsha-Charita of Bana, 18, 21, 343. Harshapura, in Mewar, 348 n.</p>
+<p>Hingol, river, 107 n.</p>
+<p>Hippokoura, ? — Nasik, 218 n. Hasan Abdal, town, 61, 155. Hasti, chieftain, 50.</p>
+<p>Hippolytus, folk-lore tale of, 191. Hasti-varman, Raja</p>
+<p>Hippostratos, Indo-Greek king, 242.</p>
+<p>of Vengi, 471, 476 n.</p>
+<p>Hiranyavati, river, 159 n. Hathigumpha,</p>
+<p>Historian, duty of,</p>
+<p>- inscription,</p>
+<p>cave 207 n.</p>
+<p>History</p>
+<p>the</p>
+<p>South,</p>
+<p>448.</p>
+<p>See&#160;<a class="footnote-backref" href="#fnref:p542-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p542-2">
+<p>Hatthi-lar’ Pass, 57 n.</p>
+<p>Indian history. Hayobans Rajputs, 394.</p>
+<p>Hiuen Tsang, Chinese pilgrim, 14,</p>
+<p>Travels and Hazabbar-ud-dln</p>
+<p>Hasan</p>
+<p>Arnal,</p>
+<p>Life</p>
+<p>Buddhist governor, 394.</p>
+<p>335</p>
+<p>346</p>
+<p>sects, Hazara district = Ura£a, 59 n., 88,</p>
+<p>favoured</p>
+<p>Harsha,</p>
+<p>347</p>
+<p>and</p>
+<p>Kanauj 168 n.</p>
+<p>Prayaga,</p>
+<p>348-51 Hegemon, Athenian archon, 85-7.</p>
+<p>China and death</p>
+<p>return</p>
+<p>Besnagar</p>
+<p>359 Heliodoros,</p>
+<p>arrange-</p>
+<p>inscrip-</p>
+<p>351,</p>
+<p>political</p>
+<p>in Kama-</p>
+<p>ments tion, 240 n.</p>
+<p>of India, 354</p>
+<p>Bactrian</p>
+<p>rupa, 369</p>
+<p>at Kanchi, 453, 462. Heliokies,</p>
+<p>kings,</p>
+<p>224-7,</p>
+<p>Hiuen</p>
+<p>Tsung, emperor 242.</p>
+<p>China, Helios, on Kanishka’s coins, 265.</p>
+<ol>
+<li>Hellenic, see Greek.</li>
+</ol>
+<p>Hiung-nu, horde, 248, 250, Hellenistic kings, intercourse with</p>
+<p>Honours, sale of, 142.</p>
+<p>Hormazd II, king of Persia, 274. India of, 184. Helmund river,</p>
+<p>see HUmand.</p>
+<p>Pushyamitra,</p>
+<p>Horse-sacrifice Hemachandra, Jain monk, 181 n.</p>
+<p>288</p>
+<p>Samudragupta,</p>
+<p>200-2, Hemadri</p>
+<p>(Hemadpant),</p>
+<p>of Kumaragupta</p>
+<p>288</p>
+<p>I, 299</p>
+<p>Sanskrit author, 435.</p>
+<p>Adityasena, 313. Hemantasena, 403, 415.</p>
+<p>Hoshyarpur, district, 76. Hephaistion,</p>
+<p>Hospitals</p>
+<p>animals,</p>
+<p>183</p>
+<p>general,</p>
+<p>for 88-90, 102, 103, 113.</p>
+<p>Pataliputra, 296. Herakles,</p>
+<p>legend</p>
+<p>Hostages, of Kanislika, 263. Kuslian coins, 271</p>
+<p>Ho-ti, Chinese emperor, 254 n.</p>
+<p>\: in the South,</p>
+<p>Hoti Mardan, town, 60 n. 451. Herat (Hirat),</p>
+<p>city and</p>
+<p>Houpian, town, 49 n.</p>
+<p>territory,</p>
+<p>Hoysala dynasty, 433. 38, 120, 149, 151, 221. Hermaios,</p>
+<p>Hsiao Yen, emperor of China, 160,</p>
+<p>the</p>
+<p>Indo-Greek</p>
+<p>last king, 236, 240, 242.</p>
+<p>313.</p>
+<p>Humayun, Moghul, used Khaibar Herodotus, on India, 10,</p>
+<p>12, 38 n. Hesidrus, river, 92 n.</p>
+<p>Pass, 50 n. HUmand, river, 226.</p>
+<p>Huna = Huns, the, q. v.</p>
+<p>Kadphises = Kadphises Ilima</p>
+<p>Huns,</p>
+<p>of India</p>
+<p>first invasion</p>
+<p>the,</p>
+<p>\: second invasion of</p>
+<p>by, 310, 316 Himalayan nations, 184.</p>
+<p>India by, 316</p>
+<p>\: Valabhi tributary</p>
+<p>two main streams Hlnayana,</p>
+<p>monastery</p>
+<p>Kapi&amp;a</p>
+<p>316</p>
+<p>Toramana 263</p>
+<p>\: doctrine in Kashgar, 264 n.</p>
+<p>316</p>
+<p>315</p>
+<p>leader monastery</p>
+<p>Asiatic empire</p>
+<p>295</p>
+<p>315</p>
+<p>era</p>
+<p>Pataliputra,</p>
+<p>318 primitive doctrine, 345.</p>
+<p>316</p>
+<p>characteristics Hindu period, 1</p>
+<p>\: mode of thought,</p>
+<p>extensive</p>
+<p>320</p>
+<p>extinction 445</p>
+<p>in Gupta</p>
+<p>ravages</p>
+<p>318:</p>
+<p>reaction</p>
+<p>effects</p>
+<p>age,</p>
+<p>317, 303.</p>
+<p>invasions of, 410.&#160;<a class="footnote-backref" href="#fnref:p542-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p543-1">
+<p>= Bias,</p>
+<p>\: Gupta government</p>
+<p>tury</p>
+<p>of, 286</p>
+<p>altars on,</p>
+<p>Bhandarkar 76-8: route from Taxila</p>
+<p>298</p>
+<p>to, 79:</p>
+<p>early changes in course</p>
+<p>92, 93</p>
+<p>history</p>
+<p>300</p>
+<p>history</p>
+<p>normal Oxydrakai on banks of, 94</p>
+<p>\: joined</p>
+<p>century</p>
+<p>335</p>
+<p>sixth</p>
+<p>anarchical autonomy of, 357 third</p>
+<p>confluence,</p>
+<p>effects mutiny</p>
+<p>bassies between Persia and, 426.</p>
+<p>of Alex-</p>
+<p>111</p>
+<p>date ander’s arrival at, 114; Menander</p>
+<p>Indian history, sources of, 9</p>
+<p>\: chro-</p>
+<p>Ocean,</p>
+<p>equipcrossed, 213.</p>
+<p>nology, Hyrkania, province, 221, 222</p>
+<p>ment,</p>
+<p>208, 304</p>
+<p>literature,</p>
+<p>art, 239, 266</p>
+<p>lyre, 288. Ichthyophagoi, savages, 107.</p>
+<p>, of Arrian, 13</p>
+<p>Inclika</p>
+<p>Indo-Greek</p>
+<p>219-27, Ili, river, 248.</p>
+<p>dynasties,</p>
+<p>Alexander’s</p>
+<p>236-43.</p>
+<p>sacred</p>
+<p>shield Ilion,</p>
+<p>Indo-Parthian from, 97.</p>
+<p>227-36,</p>
+<p>dynasties, Iltutmish (Altamsh), took Kanauj,</p>
+<p>252.</p>
+<p>Indor inscription, 327. 389</p>
+<p>Indo-Scytliian = Kushan,</p>
+<p>\: connexion India, lost history of, 1</p>
+<p>v., 20. with West of, 2</p>
+<p>Indra</p>
+<p>III, Rashtrakuta,</p>
+<p>\: story of ancient,</p>
+<p>429,</p>
+<p>380,</p>
+<p>paramount</p>
+<p>unity</p>
+<ol>
+<li>power</li>
+</ol>
+<p>Indradyumna, ruler of Bihar, 401</p>
+<p>foreign</p>
+<p>earliest</p>
+<p>Indrapalita = Sali4uka Maurya, q.v</p>
+<p>\: Greek and Chinese notice of, 12</p>
+<p>12-14</p>
+<p>Alberunfs accounts</p>
+<p>197.&#160;<a class="footnote-backref" href="#fnref:p543-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p544-1">
+<p>w., Iron,</p>
+<p>(Jlielum),</p>
+<p>liver,</p>
+<p>71, 79-84: Pillar of Delhi, 290 n., 386.</p>
+<p>Dis-</p>
+<p>city, 63, 65, Irrawaddy, river, 461.</p>
+<p>trict, 60.</p>
+<p>Maurya</p>
+<p>Jinasena, Jain leader, 429. Irrigation</p>
+<p>period,</p>
+<p>in S. India, 464 132, 141</p>
+<p>Jlvitagupta, king, 313.</p>
+<p>Jnana Ya£a, Buddhist saint, 260 Isamus, not identified, 213. panadevl, queen of Jalauka, 192.</p>
+<p>Joan-joan, horde,</p>
+<ol>
+<li>Isapur inscription, 133</li>
+</ol>
+<p>Jodhpur, chiefs of, 885</p>
+<p>ft., 390. Isfandiyar, Persian chief, 103 ft.</p>
+<p>Jogaltemblii hoard, 215.</p>
+<p>Judas = St. Thomas, 232. Issyk-kul, lake, 249, 362.</p>
+<p>Julia Domna, empress, 13. I-tsing, Chinese pilgrim, 26, 359.</p>
+<p>Julianus, Roman emperor, 278. Jagannatli, temple of, 475.</p>
+<p>Julien,</p>
+<p>translator</p>
+<p>Stanislas, Jahangir quoted, 140.</p>
+<p>Iliuen Tsang, 24.</p>
+<p>Jumna, river, 310, 350, 381. Jaichand, Raja of Kanauj, 385.</p>
+<p>texts, and</p>
+<p>Junagarli, town, 133 n ., 309. Jain</p>
+<p>historical</p>
+<p>biblio-</p>
+<p>Juslika, Kuslian king, 260 n. graphy, 10</p>
+<p>\: chrono-</p>
+<p>ft., 31, 46 logy,</p>
+<p>traditions,</p>
+<p>193,</p>
+<p>146,</p>
+<p>river = Ivophen,</p>
+<p>Kabul,</p>
+<p>pro- 440</p>
+<p>\: religion akin to Vishnuism,</p>
+<p>vince = satrapy of Paropanisadai, 183 w.</p>
+<p>\: Kharavela a, 120 n.</p>
+<p>\: cult</p>
+<p>kingdom related to the Buddhist, 301.</p>
+<p>Kuslian</p>
+<p>151</p>
+<p>149,</p>
+<p>Shahiya</p>
+<p>kings Jainism, origin</p>
+<p>274</p>
+<p>Turk!</p>
+<p>33, 46: per-</p>
+<p>of, 29,</p>
+<p>of Menander,</p>
+<p>203</p>
+<p>374 secution</p>
+<p>455</p>
+<p>capital</p>
+<p>city, Vaisali and Eastern Bengal, 346</p>
+<p>199, 225.&#160;<a class="footnote-backref" href="#fnref:p544-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-1">
+<p>n.</p>
+<p>in Nizam’s tions</p>
+<p>458, 461. Dominions, dynasty of, 430-2.</p>
+<p>Karka, a district of Kerala, 457. Kamakhya, temple at, 370.</p>
+<p>Karkota dynasty of Kashmir, 372. Kamara — Kaviripaddanam,</p>
+<p>Karluk, horde, 362, 363.</p>
+<p>Karma nia, province of Persia, 108, 423, 445 n. Kamarupa, kingdom, 285, 341, 348,</p>
+<p>109, 114.</p>
+<p>Karnadeva,</p>
+<p>king 356, 365, 369-71, 419.</p>
+<p>Chedi,</p>
+<p>392, Kamauli, copperplate, 400 n.</p>
+<ol>
+<li>Kamboja tribe, 184</li>
+</ol>
+<p>Karnal, in Panjab, 388.</p>
+<p>rebellion, 399, Kampilya, city, 377.</p>
+<p>Karna-suvarna, kingdom, 337 n.&#160;<a class="footnote-backref" href="#fnref:p545-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p547-1">
+<p>90, 102. Krishna, (1) Andhra king, 207, 216</p>
+<p>Kunala = Da^aratha,</p>
+<p>q. v., 197. ‘(2) demigod, 309</p>
+<p>Kush an,</p>
+<p>chronology,</p>
+<p>dynasty</p>
+<p>I, II, III, Rashtrakuta kings, 425, 427,</p>
+<p>Northern</p>
+<p>250-</p>
+<p>India,</p>
+<p>236, 437, 464.</p>
+<p>Kushans, or Yueh-chi. Hinduized, Krishna, river, 8, 162, 206, 423, 425. 467.'</p>
+<ol>
+<li>Krishnaraja = Upendra,</li>
+</ol>
+<p>Ku^inagara,</p>
+<p>of, 159</p>
+<p>q.v., 395.</p>
+<p>deserted</p>
+<p>site</p>
+<p>in time of Fa-hien, 299. Kshaharata,</p>
+<p>clan,</p>
+<p>217,</p>
+<p>209,</p>
+<p>211,</p>
+<p>Kusumadhvaja = Pataliputra, 214 n. 291.</p>
+<p>Kusumapura = Pataliputra, 36, 39 n. Kshatraujas, king, 48.</p>
+<p>Kutb, mosque, near Delhi, 886.</p>
+<p>group Kshatriya,</p>
+<p>castes,</p>
+<p>408,</p>
+<p>Kutb-ud-dln</p>
+<p>Ibak, 413.</p>
+<p>general,</p>
+<p>393,&#160;<a class="footnote-backref" href="#fnref:p547-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p547-2">
+<ol>
+<li>Kshemadharman, king, 48.</li>
+</ol>
+<p>Kuvana, monastery, 269 n. Kshemajit, king, 48. Kshudraka nation, 94, 138 n.</p>
+<p>Kuvera, the Great Spirit King, 264.</p>
+<p>Kwan, Chinese emperor, 254 n. Ktesias, account of India by, 10, 12. Kubja</p>
+<p>Vishnuvardhana,</p>
+<p>Eastern Chalukya king, 359, 425.</p>
+<p>Laccadives, islands, 452 n., 465. Kuch aborigine, 369.</p>
+<p>fictitious name, 310</p>
+<p>Lae-lih, Kucha, in Turkestan, 248, 253, 361.</p>
+<p>317 n. Kudal, = Madura city, q.v., 450.</p>
+<p>Lahore, city, 81. Kudal Sangamam, battle of, 467.</p>
+<p>Lakes, artificial, 391, 396. Kudam, a district of Kerala, 456.</p>
+<p>Lakhmaniya Rai, king of Bengal, Kuddam, a district of Kerala, 456.</p>
+<p>403-6, 415. Kujulakarakadphises = Kadphises</p>
+<p>LakhnautI, city, 406.</p>
+<p>Lakshmanasena,</p>
+<p>king</p>
+<p>of Bengal,</p>
+<p>q. v., 251 n. Kulinism, 403.</p>
+<p>403-6, 415. Kulja, recovered by Chinese, 360.</p>
+<p>Muktaplda,</p>
+<p>king</p>
+<p>Lalitaditya, Kulottuhga, see Rajendra Chola II,</p>
+<p>Kashmir, 363, 372, 378.</p>
+<p>Patan Kulottuhga, 468.</p>
+<p>Asoka’s</p>
+<p>Lalita</p>
+<p>(Lalitpur), Kulottuhga Chola III, 469.</p>
+<p>capital of Nepal, 162, 197.</p>
+<p>dram a, Kumaon, province, 285, 365.</p>
+<p>Lalita- Vigraha-rdja-nataka,</p>
+<p>of Kamarupa, Kumara, king</p>
+<p>387</p>
+<p>348,</p>
+<p>Lalkot, at Delhi, 386 n. 349, 351, 353. Kumara Devi, queen</p>
+<p>of Chandra-</p>
+<p>Lalliya, king of Kabul, 374.</p>
+<p>Lamghan = Jalalabad, 882. gupta I, 279.</p>
+<p>Gupta Kumaragupta,</p>
+<p>Lance, Indian, 125.</p>
+<p>Land-revenue, or crown-rent, dynasty, 299, 304, 327</p>
+<p>(2) II of</p>
+<p>131, Gupta dynasty, 281 n., 312, 327</p>
+<p>141.</p>
+<p>Langdarma, king of Tibet, 364, 400. (3) Later Gupta, 312. Kumarajlva, author, 329.</p>
+<p>Lan-sheu, Ta-hia capital, 277.</p>
+<p>queen Kumarapala,</p>
+<p>(1) king</p>
+<p>Antiochos</p>
+<p>Laodike,</p>
+<p>of Gujarat,</p>
+<p>mother</p>
+<p>220</p>
+<p>(2) king of Bengal, 401.</p>
+<p>Theos, 181 Kumrahar,</p>
+<p>and</p>
+<p>Eukratides, 242.</p>
+<p>121</p>
+<p>village,</p>
+<p>Lata = Southern Gujarat, 425, 429. Additions. Kuna, Pandya, 455.</p>
+<p>Laukika era, 251 n. Kunala,</p>
+<p>legendary son</p>
+<p>of Asoka,</p>
+<p>Lauriya-Araraj,</p>
+<p>159</p>
+<p>pillar</p>
+<p>170 n. 191-3. Kunar, river, 51, 52.</p>
+<p>Lauriya-Nandangar</p>
+<p>pillar Kundala, meaning of, 269 n.</p>
+<p>159 n., 170 n.&#160;<a class="footnote-backref" href="#fnref:p547-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p549-1">
+<p>South by, 456, 469.</p>
+<p>Matsya, kingdom, 398.</p>
+<p>Matsya Purana, date of, 11, 21-3, and Malin, Cape, 107, 151. Malkhed — Manyakheta, 429.</p>
+<p>corrections. Malli, tribe in Sind, 99 n.</p>
+<p>Ma-twan-lin,</p>
+<p>Chinese</p>
+<p>encyclopae-</p>
+<p>autonomous Malloi,</p>
+<p>dist, 250 n., 340 n.</p>
+<p>the</p>
+<p>tribe</p>
+<p>Mauakes (Mabakes), Punjab, 74, 94-7, 99 n.</p>
+<p>a Saka</p>
+<p>chief, Malwa kingdom</p>
+<p>228 n.</p>
+<p>Malava),</p>
+<p>(see</p>
+<p>Maues, Indo-Parthian king, 227 n., Avanti, 29</p>
+<p>\: Saka satraps of, 211,</p>
+<p>228, 229, 244. 217</p>
+<p>conquered</p>
+<p>Chandra-</p>
+<p>312</p>
+<p>Maukliari,</p>
+<p>dynasty, gupta II, 290</p>
+<p>coins,</p>
+<p>\: described by Fa-</p>
+<p>312 n.</p>
+<p>unnamed hien,</p>
+<p>296</p>
+<p>king</p>
+<p>Maurya, dynasty, 324</p>
+<p>\: mediaeval dynasties of, 395.</p>
+<p>117,</p>
+<p>127,</p>
+<p>42, 48,</p>
+<p>238 Mamallapuram,</p>
+<p>origin&#160;<a class="footnote-backref" href="#fnref:p549-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p549-2">
+<p>Seven</p>
+<p>151,</p>
+<p>133,</p>
+<p>194,</p>
+<p>Pagodas’</p>
+<p>name,</p>
+<p>117</p>
+<p>empire,</p>
+<p>139,</p>
+<p>137, at, 474.</p>
+<p>145, 153</p>
+<p>buildings,</p>
+<p>165</p>
+<p>; Rajas Manalur,</p>
+<p>South and</p>
+<p>North,</p>
+<p>450,</p>
+<p>in the Konkan, 195, 425. 460. Manavamma of Ceylon, 473.</p>
+<p>Mau-Sahaniya, Parihar capital, 391.</p>
+<p>Mazdai, legendary king, 232-4. MandakinI, river, 198 n.</p>
+<p>McCrindle, works of, 13 n., 121 n. Mandasor, inscription, 327.</p>
+<p>Mediaeval period, 408. Mangale^a,</p>
+<p>Chalukya</p>
+<p>king,</p>
+<p>425,</p>
+<p>Meerut (Mlrath), Asoka pillar from, 436.</p>
+<p>170 n. Mangalore, town, 185, 438, 446.</p>
+<p>Megalitliic tombs, 444. Mangla, on the Hydaspes, 83.</p>
+<p>Megasthenes, Manigramakar caste, 247.</p>
+<p>India,</p>
+<p>120,</p>
+<p>211 n., 123 w., 129 n., 130, 133, 134 n., Manikka Va&amp;agar, 246.</p>
+<p>136</p>
+<p>n., 142, 147 n., 151, 196, 442, Manitasena, 421.</p>
+<p>452 n. Mahju</p>
+<p>Patan,</p>
+<p>oldest</p>
+<p>capital</p>
+<p>Meghaduta, of Kalidasa, 304 n., 406. Nepal, 162.</p>
+<p>Meghavarna,</p>
+<p>king</p>
+<p>of Ceylon, Mansera (Mansahra), Asokainscrip-</p>
+<ol>
+<li>tions at, 168 n., 173.</li>
+</ol>
+<p>Meghavarnabhaya — Gotliakabhaya, Mantaraja, king, 284. Manu, laws of, 144, 305.</p>
+<p>Mekran, province, = Makran, q.v. Manufactures, regulation of, 128.</p>
+<p>Meleager, Greek general, 82. Manyakheta,</p>
+<p>Rashtrakuta</p>
+<p>later</p>
+<p>Memnon, satrap of Gedrosia, 106 n. capita], 429.</p>
+<p>Menander, Indo-Greek</p>
+<p>king, Maratha wars, 5 n.</p>
+<p>213, Marathas compared with Pallavas,</p>
+<p>225, 239, 241, 243.</p>
+<p>Mercenaries, massacre of, 55. 447, 470.</p>
+<p>Meros, Mount, 53. Marava (Maravar), tribe, 440, 470.</p>
+<p>Merutunga, Jain author, 46 n. Marco Polo, in Southern India, 15,</p>
+<p>Mesopotamia, Roman conquest 451. Marcus Aurelius, Roman emperor,</p>
+<p>259, 278.</p>
+<p>Metageitnion, Attic month, 86. 273, 278.</p>
+<p>Metempsychosis, 175. Mdrkay,deya</p>
+<p>Purana,</p>
+<p>cited,</p>
+<p>Mewar -- Udaipur, 415 n. used by Bapa, 22.</p>
+<p>of Mahendra</p>
+<p>MihintalS, Married monks, 367.</p>
+<p>stupa Martaban (Matarna), port, 466.</p>
+<p>186.</p>
+<p>Mihira Bhoja, 379, 411 n. Martanda, temple, 372.</p>
+<p>Mihiragula</p>
+<p>(Mihirakula),</p>
+<p>Sakala Marwar, state, 290 n., 348 n., 389.</p>
+<p>of, 75</p>
+<p>capital</p>
+<p>persecution Masistes, story of wife of, 124 n. 1626&#160;<a class="footnote-backref" href="#fnref:p549-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p552-1">
+<p>n.</p>
+<p>general,</p>
+<p>253,</p>
+<p>\: municipal administra-</p>
+<p>pore, 121 254, 262, 278. Pandaia, mythical queen, 451.</p>
+<p>127-9</p>
+<p>tion</p>
+<p>exploration Pandion, king, 452.</p>
+<p>site of, 136</p>
+<p>\: Asoka’s capital, 158: Pandrethan, old capital of Kashmir,</p>
+<p>animal hospital at, 183</p>
+<p>\: hermit-</p>
+<p>of Mahendra 162 n.</p>
+<p>age</p>
+<p>187</p>
+<p>the</p>
+<p>Sunga Pandu, sons of, 27.</p>
+<p>198</p>
+<p>threatened</p>
+<p>capital,</p>
+<p>\: = Kusurna- Pandya,</p>
+<p>kingdom,</p>
+<p>Menander,</p>
+<p>199</p>
+<p>defined,</p>
+<p>446, 447</p>
+<p>214</p>
+<p>probably</p>
+<p>\: history of, 449-58, 422.</p>
+<p>dhvaja,</p>
+<p>occupied</p>
+<p>by the Lichchhavis, 279 Pangu, regent of Kashmir, 374.</p>
+<p>\: ceased</p>
+<p>to be ordinary residence of Gupta Panini, date of, 451 n. Panjab, changes in rivers of, 91-3</p>
+<p>rebuilt by Sher</p>
+<p>emperors, 293 in the seventh century, 354.</p>
+<p>Shah, 294</p>
+<p>free hospital at, 295 Panjkora, river, = Gouraios, 54.</p>
+<p>of Buddha</p>
+<p>footprints</p>
+<p>346 Pantaleon,</p>
+<p>Indo-Greek</p>
+<p>ruins</p>
+<p>seventh</p>
+<p>king,</p>
+<p>century,</p>
+<p>224,</p>
+<p>under</p>
+<p>Dharmapala,</p>
+<p>recovered 243. Paper introduced into Europe, 363.</p>
+<p>398.</p>
+<p>See Additions. Parakrama-bahu,</p>
+<p>Pataliputtiram ,in South Arcot, 472.</p>
+<p>king</p>
+<p>Ceylon,</p>
+<p>Patan (1) Asoka's capital of Nepal, 455.</p>
+<p>(2) — Nahrwalah Paramara</p>
+<p>( see Pawar), dynasty of</p>
+<p>337</p>
+<p>162,</p>
+<p>Anhilwara in Gujarat, 314. Malwa, 395. Paramardi (Parmal), Chandel king,</p>
+<p>grammarian,</p>
+<p>Patanjali,</p>
+<p>202,</p>
+<p>213,</p>
+<p>214, 451 n. 393. Paramartha, Buddhist author, 47</p>
+<p>Patharghata, in Bhagalpur, 399 n.</p>
+<p>Patika, satrap of Taxila, 227 n. describes</p>
+<p>Kanislika’s</p>
+<p>council,</p>
+<p>Patna, city = Pataliputra, 120, 121</p>
+<p>Yasubandhu</p>
+<p>and 268</p>
+<p>latitude and longitude the Guptas, 330-4.</p>
+<p>of, 122 n. Parantaka I, Chola king, 464.</p>
+<p>District, 29, 31.</p>
+<p>Pattiali = Padiyur, Parchment,</p>
+<p>writing-material,</p>
+<p>Patumitra dynasty, 308 n. 136 n.</p>
+<p>St., compared</p>
+<p>with</p>
+<p>Asoka, Parihar,</p>
+<p>Paul,</p>
+<p>clan,</p>
+<p>384,</p>
+<p>322,</p>
+<p>378,</p>
+<p>380,</p>
+<p>\: rule in Bundelkhand, 390. 390</p>
+<ol>
+<li>Paripatra mountains, 6 n.</li>
+</ol>
+<p>Paundravardhana,</p>
+<p>kingdom,</p>
+<p>373, Parla-Kimedi, in Orissa, 476 n.</p>
+<ol>
+<li>Parnadatta, viceroy of Skandagupta,</li>
+</ol>
+<p>Pawa, death of Mahavlra at, 29.</p>
+<p>Pawar</p>
+<p>and</p>
+<p>Paramara'),</p>
+<p>clan 309.</p>
+<p>(see Parnotsa = Punacli, 354 n.</p>
+<p>dynasty of Malwa, 395.</p>
+<p>and</p>
+<p>Peach Paropanisadai, satrapy of, 116, 119,</p>
+<p>introduced</p>
+<p>pear</p>
+<p>into 149-51.</p>
+<p>India, 263. Paropanisos = Hindu</p>
+<p>Kush,</p>
+<p>Pearl trade, 443, 450, 452. Indian</p>
+<p>Pegu, Asoka’s</p>
+<p>alleged mission</p>
+<p>Caucasus,</p>
+<p>120:</p>
+<p>spelling</p>
+<p>\: kingdom</p>
+<p>187 of, 149 n.</p>
+<p>of, 466.</p>
+<p>Peitlion, son of Agenor, 99 «., 101, Parricide kings, 35. Par^va (Par&amp;vika). Buddhist leader,</p>
+<p>110, 115, 116. 267, 268 n.</p>
+<p>Penal code of the Mauryas, 130,143. Partha, king of Kashmir, 374.</p>
+<p>Pennar, Northern, river, 438, 446. Parthia</p>
+<p>Pepper trade of Malabar, 443, 444,</p>
+<p>221</p>
+<p>proper,</p>
+<p>allotted St. Thomas, 231.</p>
+<ol>
+<li>lukya, 395. (Bhilmal), Persecution , 326 n. religion India, Pimprama, capitulation of, 74. 202, 346, 455. Persepolis, inscription at, 12, 38 n. Pinjrapole , 183 n. persecution Piprawa, from, Persia, Christians early inscription \: Hun attacks on, 315 \: = Kapilavastu in, 234 n. Asoka, Khusru king 316 159 n. Flroz, Pishtapura = Pithapuram, 284. Anushlrvan, king 321 bassies between India Pitenika, tribe or nation, 184. and, Rai = Prithivi-raja Chau- Pithora 426. Persian hair-washing festival, 124: han, 387. penalty of shaving the hair, 130 n. Pituva country, 348 n. exposure of the dead to vultures, Plague, of a.d. 167, 273. \: names in Indian inscrip- 154 n. Plato, Bactrian king, 243. \: influence on India, tions, 133 n. Plays, Sanskrit, inscribed on tables of stone at Ajmer and Dhar, 15 273 of Asoka’s style 145, 238, \: connexion in third Tamil pillars, 165 ascribed to Harsha, 343 century with India, 273 \: combat and Aryan, 445. with a lion, 293 religion, 348 n, recorded Pliny, distances by, 81 Pertinax, Roman emperor, 278. date of his Natural History, 148 Peshawar = Purushupura,g.'r.,60n. Po-fa-to, probably = Jamu, 354. Po-lu, Little = Yasin, 363. birthplace of Vasubandhu, 330. Po-lu-sha = Shahbazgarhi, 60 n. Petra, Nabataean capital, 278. Peukelaos, Indo-Greek king, 243. Polygamy at Taxila, 154. Peukelaotis= Charsadda, Polyxenos, ? a Bactrian king, 243. Ponani river, 456.</li>
+</ol>
+<p><a class="footnote-backref" href="#fnref:p552-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p553-1">
+<p>n. Peukestas, defended Alexander, 96.</p>
+<p>Pontic era, 259 n. Peutingerian Tables, 71 n ., 439 n .,</p>
+<p>Pooli, a district of Kerala, 456. 444 n.</p>
+<p>Poros, (1) gave information to Alex-</p>
+<p>kingdom Phaedra, folk-lore tale of, 191.</p>
+<p>ander,</p>
+<p>ruled</p>
+<p>tween the Hydaspes</p>
+<p>and Ake- Pharro, the fire-god, 271. Phegelas = Bhagela, 40.</p>
+<p>sines, 60 n.</p>
+<p>\: refused submission,</p>
+<p>\: had army 50,000 strong, 64</p>
+<p>, 135 n. Phileterian stadium</p>
+<p>was Philip II of Spain, compeared with</p>
+<p>gave</p>
+<p>defeated,</p>
+<p>battle,</p>
+<p>70, 113: taken prisoner, 70: was Asoka, 190.</p>
+<p>countries</p>
+<p>granted territory of the Glausai, Philippos,</p>
+<p>satrap</p>
+<p>\: murdered,</p>
+<p>Alexander, west of the Indus, 98</p>
+<p>reinforced</p>
+<p>was promoted, 89</p>
+<p>\: was placed in 109, 115. Philipps, Mr. W. R., on St. Thomas,</p>
+<p>and</p>
+<p>charge</p>
+<p>the</p>
+<p>Panjab,</p>
+<p>murdered</p>
+<p>Eudemos, 233 n.</p>
+<p>115</p>
+<p>(2) nephew</p>
+<p>of, 125</p>
+<p>chariots Philostratos,</p>
+<p>Apollonios</p>
+<p>Life Tyana,</p>
+<p>of (1), 73.</p>
+<p>Indus,&#160;<a class="footnote-backref" href="#fnref:p553-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p553-2">
+<p>n., 107 n., 230 n.</p>
+<p>Porticanus,</p>
+<p>chieftain Philoxenos, Indo-Greek king, 243.</p>
+<p>101 n.</p>
+<p>Portuguese, called Hunas, 321</p>
+<p>Parthian</p>
+<p>Phraotes, Phraates, kings, 35 n., 226, 230 n., 244.</p>
+<p>at Tuticorin, 451.</p>
+<p>Po-ta, ? = Bactria, 278 n. Phrynoi, people, 223 n.</p>
+<p>Pounnata, beryl mine at, 443. Plch, Sultans of, 50 n. Piety, law of, 175, 177, 179, 180.</p>
+<p>Poura, capital of Gedrosia, 106 Pigeons, carrier, 140.</p>
+<p>114.</p>
+<p>Poysala = IIoysala, q.v. Pilgrimage of Asoka, 158-60. Pushpapura = Pataliputra, q.v., 126 n., 206. Prabhakara- Pushyabhuti, ancestor of Pratapa^Ila, title Harsha, vardhana, 336 n. 345. Pratihara = Pariliar, q.v. Pushyagupta, Yai^ya, viceroy Pratijnd, meaning of, 198 n. Chandragupta Maurya, 132. assembly Harsha’s Prayaga, Pushyamitra, (1) Sunga king, 195, 350. 197-203, 215: nation, 214, Prithirdj-Paisa, Hindu epic = Chand- 308. Rdisa , 387 n. Prithivl-raja, Chauhan, II, 387, Queen, of Bimbisara, 32, 35 \: Kleo- 388, 393. of Mahaphis of Massaga, Prithivi-rdja-vijaya , poem, 387 n. padma Nanda, 117 \: ofDevabhuti Privy Council, Maurya, 140. Sunga, 204 n. \: Tertia, of Mazdai, PriyadanHkd , drama, 343. \: Dhruva Devi, of Yikrama- 233 Prome, kingdom of, 466. \: Ananda, of Kumaraditya, 299 Maurya corre- Proxenoi, officials \: Didda of Kashmir, gupta I, 311 sponding to, 127 n., 238 n. 375 \: Pandaia, 451. Ptolemy, son of Lagos, Queens, of Asoka, 191.&#160;<a class="footnote-backref" href="#fnref:p553-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p554-1">
+<p>n.</p>
+<p>(2) Philadelphos, 147, 184,</p>
+<p>Questions of Milinda, Buddhist book,</p>
+<p>geographer, 197</p>
+<p>218,</p>
+<p>438,</p>
+<p>22, 225. 443 w., 445, 450 n.</p>
+<p>Quetta route, 102 n. Pudukottai, town and</p>
+<p>state,</p>
+<p>446,</p>
+<p>Quilon, annexed by Rajaraja Chola, 460, 470.</p>
+<p>\: church at, 245. Puhar - Kaviripaddanam, q. v., 444.</p>
+<p>465 Pulake^in, Chalukya king,</p>
+<p>424, 436:</p>
+<p>Paghuvams'a, date of, 304 n.</p>
+<p>425-7,</p>
+<p>340,</p>
+<p>359,</p>
+<p>437,</p>
+<p>Rai</p>
+<p>Jaipal, misreading</p>
+<p>for Rajya- 473, 474. Pulicat, town, 438, 447.</p>
+<p>q. v., 383 n., 386 n.</p>
+<p>pala,</p>
+<p>Rajadhiraja, Chola king, 431, 467. Pulinda, tribe or nation, 184. Pulumayi, Andhra</p>
+<p>Rajaditya, Chola king, 429, 464.</p>
+<p>kings, 209-12,</p>
+<p>Rajagriha, ancient capital</p>
+<p>of Ma- 216, 217.</p>
+<p>first Buddhist council Punach, state, 354 n.</p>
+<p>gadlia, 31 Punch-marked coins, 62 n.</p>
+<p>at, 268.</p>
+<p>Rajanya = Kshatriya, 134 n. Punic war,</p>
+<p>196, 197. Punnata, beryl mines at, 443.</p>
+<p>Chola</p>
+<p>Rajaraja</p>
+<p>the</p>
+<p>Great,</p>
+<p>king, Puragupta, history of, 311, 332 n.</p>
+<p>431, 454, 464-6. Purali, river, 106 n.</p>
+<p>Raja^ekhara, dramatist, 380. Purdna , coin, 140.</p>
+<p>Rdjasuya , sacrifice, 201.</p>
+<p>\: value of, 12</p>
+<p>Kash- Purdnas, eighteen, 11</p>
+<p>chronicle</p>
+<p>Pdjatararigim, date of, 21-3, 305, and Additions</p>
+<p>mir, 10.</p>
+<p>Rajauri = Abhisara, 59 n., 88, 354 n. on Andhra dynasty, 216</p>
+<p>\: ignore</p>
+<p>Rajendra Choladeva the South, 449.</p>
+<p>I, history Puranic</p>
+<p>397 n. , 466.</p>
+<p>lists,</p>
+<p>Rajendra-Chola figures for duration of reigns, 48,</p>
+<p>Kulottuhga,</p>
+<p>\: Hinduism, 346 216</p>
+<p>\: pantheon,</p>
+<p>history of, 468.</p>
+<p>Rajendra</p>
+<p>Parake&amp;arlvarman, 427.</p>
+<p>suc- Puri, temple of Jagannath</p>
+<p>cessor of Rajadhiraja, 467.</p>
+<p>at, 475. Purna-varman, the last descendant</p>
+<p>Raji, king of Kanauj, 381 n. of Asoka, 195, 346.</p>
+<p>Rajput, clans, 322, 407-15. Purnotsanga, Andhra king, 216.</p>
+<p>Rajputana, Gurjaras in, 321, 379. beryls, 443. Ramachandra, Yadava Raja, 435. Rome, see Roman. Rdmacharitam , poem, Roxana, consort of Alexander, 18, 400 n. Ramadatta, Raja of Mathura, 227 n. 116. Ramahnade4a, antiquitie s of, 188 n. Rudradaman, Western Satrap, 132, Ramanuja, Yaishnava, philosopher. 133, 210, 217. Rudrasena, Western Satrap,^292. 433, 468. Ramapala, king of Bengal, 400. Rudrasimha, Western Satrap, 292. Rummindel, of Asoka Ramayana inscription , epic, 10. Ramt ^varam, Adam’s Bridge, 285. at, 169, 174. Rampal, in Dacca District, 403. Rupnath, of Asoka inscription Rampurwa, pillars at, 170 n., 174. 167 n., 172. Rana^ura, chief, 397 n. Rangamati, Karnasucapital Sabarcae, tribe, 99 n. varna, 337 n. Sabuktigln, Sultan, 382, 891, 393. RaptI, river, 80, 159 n. Sacrifice, prohibited by Asoka, 176, RaptI, Little, river, 159 n. 194 \: revival of, 190, 194,303. Rasena, Tornar Raja, 385 n. Sagara, legendary king, 201. Rashtrakuta, 381, 400 clan, 380, Sahasram, inscription of Asoka at, king Indra 380 dynasty, III, 167 n wars with the Pallavas, , 172. 427-31 Saisunaga, dynasty, 9, 31, 44-8. 475. Ras Malin, cape, 107. Saka, dynasty, 274 era, 278, 471 n. Ratanpur, capital of Eastern Chedi, 348 Satraps religion, Sui ashtra, 145 n., 290, 302 390, 394. \: tribe Rathikasena, 421. or horde, 226, 249, 277, 322, 409. Sakala = not = Sangala, Rathor, clan, 379, 385, 390, 418. Sialkot, Rainavali, drama, 343.&#160;<a class="footnote-backref" href="#fnref:p554-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p555-1">
+<p>n.</p>
+<p>capital of Miliiragula, 316, Ratta, clan = Rashtrakuta, q</p>
+<p>v., 424.</p>
+<p>354.</p>
+<p>8akambharI = Sambhar, q. v., 386. Raverty, works of, 15</p>
+<p>n., 93 n.</p>
+<p>on Mu- Alexander’s</p>
+<p>route,</p>
+<p>Sakarauloi, tribe, 226 n. hammadan</p>
+<p>Sakastene = Sistan, 209,</p>
+<p>382</p>
+<p>conquests,</p>
+<ol>
+<li>on foundation</li>
+</ol>
+<p>384</p>
+<p>Delhi,</p>
+<p>Saketam,</p>
+<p>Southern Oudh,</p>
+<p>199, Rawalpindi, town and cantonment,</p>
+<p>213, 214.</p>
+<p>Sakra, a god, 349. 61, 155. Records, official, 342.</p>
+<p>Sakta Hindus, 370. Red Fort, at Delhi, 386.</p>
+<p>Sakya territory, 29</p>
+<p>\: clan, 37. Reign, average length of, 44.</p>
+<p>Sakyamuni,</p>
+<p>Buddhism</p>
+<p>Buddha,</p>
+<p>became</p>
+<p>epithet Religion,&#160;<a class="footnote-backref" href="#fnref:p555-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p555-2">
+<p>n.</p>
+<p>\: of the pundits, 302 world, 188</p>
+<p>Salaries, Maurya, 140.</p>
+<p>845 Harsha’s</p>
+<p>eclecticism</p>
+<p>Salem,</p>
+<p>District, 443,</p>
+<p>447, 457, 459. Jain, 440, 453, 454, 455, 463, 473.</p>
+<p>Sales, tax on, 128, 142.</p>
+<p>treatises, 30</p>
+<p>centre Religious</p>
+<p>Salisuka, Maurya king, 197, 208 n., Magadha, 31</p>
+<p>\: persecutions,</p>
+<p>202,</p>
+<ol>
+<li>203, 368. Rest-houses, described by Fa-hien,</li>
+</ol>
+<p>Salt Range,</p>
+<p>79, 80, 83, 238</p>
+<p>\: crossed</p>
+<p>by Hiuen Tsang, 351</p>
+<p>\: subject to 295.</p>
+<p>Kashmir in seventh century, 354. Reverence, duty of, 177.</p>
+<p>Sdmannaphala</p>
+<p>Epigraphia</p>
+<p>Carnatica, Rice,</p>
+<p>Sidra,</p>
+<p>referred&#160;<a class="footnote-backref" href="#fnref:p555-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p555-3">
+<p>n. 449.</p>
+<p>Samantasena, 402, 415.</p>
+<p>, quoted, 92 n. Big Veda&#160;<a class="footnote-backref" href="#fnref:p555-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p558-1">
+<p>esar, 335.</p>
+<p>Tabakat-i-Ndsiri , history, 416.</p>
+<p>Mahayan a</p>
+<p>Buddliist Sthavira,</p>
+<p>Muhammadan</p>
+<p>Tabari,</p>
+<p>historian, school, 287, 473.</p>
+<p>426 n. Sthiramati, Buddhist teacher,</p>
+<p>314,</p>
+<p>south</p>
+<p>Tabaristan,</p>
+<p>of the</p>
+<p>Caspian, 329.</p>
+<ol>
+<li>Sthulabhadra, Jain saint, 46 n.</li>
+</ol>
+<p>Pamir = Tsungling</p>
+<p>Taghdumbash Stoic, Asoka resembled a, 190.</p>
+<p>range, 253, 262. Stone, inscriptions on, 16.</p>
+<p>Ta-hia, Chinese name for Bactrians, Strabo, on Alexander’s route, 80-3.</p>
+<p>250, 277. Strato I, II, Indo-Greek kings, 227,</p>
+<p>TaKkik-i-Hind, by AlberunI, 243.</p>
+<p>Chalukya</p>
+<p>Taila,</p>
+<p>III,</p>
+<p>kings,</p>
+<p>ascribed</p>
+<p>Asoka, Stupas,</p>
+<p>164,</p>
+<p>395, 431, 432, 437.</p>
+<p>Harsha, 165</p>
+<p>erected</p>
+<p>344,</p>
+<p>Tai-tsung, Chinese emperor, 352 n., 349.</p>
+<p>353, 359, 362. Subhagasena = Sophagasenas,</p>
+<p>222,</p>
+<p>Takht-i-Bahai, inscription, 234 n. 223 n.</p>
+<p>(Taksha^ila) = Taxila,</p>
+<p>Takkasila Sudar^ana, lake at Girnar, 132.</p>
+<p>v., 61 n. Sudra, king of Sind,</p>
+<p>354</p>
+<p>castes,</p>
+<p>Takkola, battle of,</p>
+<ol>
+<li>134 n., 408 n.</li>
+</ol>
+<p>Takkolam (Takola), port, 466. Sue Vihar, inscription from, 257 n.</p>
+<p>Taklamakan, desert, 248. Suhastin, 440.</p>
+<p>Talas, in Turkestan, 362. Sujyeshtlia, Sunga king, 203.</p>
+<p>Talawarl, battle of, 388. Sukalpa, Nanda, 40.</p>
+<p>Talent, value</p>
+<p>of, 38 n. Sukhchainpur, ? = Nikaia</p>
+<p>Tamil,</p>
+<p>historical poems,</p>
+<p>\: king- Sumatra, Hindu colonies in, 26.</p>
+<p>doms,</p>
+<p>445</p>
+<p>hostility</p>
+<p>163, Sumitra, Sunga king, 203.</p>
+<p>413</p>
+<p>Ceylon,</p>
+<p>187</p>
+<p>country, Sun</p>
+<p>and</p>
+<p>worship,</p>
+<p>438</p>
+<p>language</p>
+<p>354,</p>
+<p>345,</p>
+<p>346,</p>
+<p>350,</p>
+<p>litera-</p>
+<p>423,</p>
+<p>460 372.</p>
+<p>ture,</p>
+<p>439,</p>
+<p>445,</p>
+<p>449,</p>
+<p>452,</p>
+<p>a Pandyan</p>
+<p>name, Sundara,</p>
+<p>royal</p>
+<p>441</p>
+<p>religion,</p>
+<p>social</p>
+<p>con-</p>
+<p>440, 456.</p>
+<p>dition, 441, 445.</p>
+<p>Tamilakam,</p>
+<p>Tamil &amp;uiiga dynasty, 198-204, 214.</p>
+<p>the</p>
+<p>country,</p>
+<p>annexed</p>
+<p>Chandra- Surashtra,</p>
+<p>438.</p>
+<p>Tamluk — Tamralipti, 162, 298.</p>
+<p>annexed gupta</p>
+<p>145</p>
+<p>n., 290</p>
+<p>Tamralipti = Tamluk, by Menander,</p>
+<p>223</p>
+<p>162, 298.</p>
+<p>199,</p>
+<p>213, satraps of, 145 n., 290, 302</p>
+<p>Tamraparni, river, 450.</p>
+<p>\: held by kings of Kanauj, 380.</p>
+<p>T’ang, dynasty of China, 359, 361. Surat, animal hospital at, 183.</p>
+<p>Tangyur encyclopaedia, 405.</p>
+<p>\: great temple</p>
+<p>Alexander’s return</p>
+<p>Tanj ore, District, 187 Susa,</p>
+<p>109, 110, 114.</p>
+<p>at, 465.</p>
+<p>last Kanva</p>
+<p>Tantric Buddhism, 367, 370. Su^arman,</p>
+<p>king,</p>
+<p>205,</p>
+<p>Tara, Green and White, 361. 206, 216. Sushkaletra, in Kashmir, 260 n.</p>
+<p>inscriptions</p>
+<p>Tarai,</p>
+<p>pillar</p>
+<p>167, Susima Jdtaha</p>
+<p>, referred to, 62 n.</p>
+<p>169, 174</p>
+<p>\: country, 365.</p>
+<p>Taialn, battle of, 388. Sutlaj, river, 92, 93, 379.</p>
+<p>Tarim basin, 259. Suvarna, a gold coin, 311.</p>
+<p>Hellenic Suvarnagiri, hill, 164 n.</p>
+<p>Tarn,</p>
+<p>influence, Suvarnarakha river, 420.</p>
+<p>241 n. Suwat, valley and</p>
+<p>Tashkurghan, pass, 253.</p>
+<p>river, 53 n., 250 n.: = Udyana,</p>
+<p>Tatta, see Thathah.</p>
+<p>363.</p>
+<p>\: submitted Suya^as, a son of Asoka, 197 n.</p>
+<p>city, 50</p>
+<p>Taxila, a great</p>
+<p>seat of Hindu Suyya, a minister in Kashmir, 373.</p>
+<p>to Alexander, 60 language and Telugu, population, 414. Tomeros, river, 107. 423, 460.&#160;<a class="footnote-backref" href="#fnref:p558-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p559-1">
+<p>Ten</p>
+<p>T’ong-she-hu, Turkish chief, 360.</p>
+<p>Tribes</p>
+<p>country</p>
+<p>(Turks),</p>
+<p>Asoka</p>
+<p>Topra, 362.</p>
+<p>inscribed</p>
+<p>pillar Tents, invention of, 341.</p>
+<p>from, 170 n.</p>
+<p>Toramana, Hun chief, 316, 327. Tertia, legendary queen, 233. Thanesar = SthanvI^vara, 385.</p>
+<p>Tortoise shell, 97 n. Tharekhettra =</p>
+<p>Kadaram,</p>
+<p>Torture, judicial,</p>
+<ol>
+<li>466 n.</li>
+</ol>
+<p>Tosali, city, 129, 164. Thathah (Tatta), in Sind, 103.</p>
+<p>Tradition, value</p>
+<p>Suwat</p>
+<p>Traikutaka era, 394. Theodore,</p>
+<p>inscription, 240 n.</p>
+<p>Indian</p>
+<p>embassy</p>
+<p>259</p>
+<p>Trajan,</p>
+<p>of Mesopotamia</p>
+<p>see Diodotos I, 222 n.</p>
+<p>annexation Theodotus,</p>
+<p>Indo-Greek Theopliilos,</p>
+<p>king,</p>
+<p>259, 278.</p>
+<p>Travancore, 243, (2) missionary, 246.</p>
+<p>state,</p>
+<p>488,</p>
+<p>446,</p>
+<p>447,</p>
+<p>Tibetan Thi-srong-de-tsan,</p>
+<p>king,</p>
+<p>449, 458.</p>
+<p>Asoka’s</p>
+<p>provision 864.</p>
+<p>Travellers,</p>
+<p>for, Thoas, satrap of Gedrosia, 106 n.</p>
+<p>182</p>
+<p>Harsha's</p>
+<p>institutions</p>
+<p>for, Thomas, St., 231-5, 245-7.</p>
+<ol>
+<li>Thracian</li>
+</ol>
+<p>of Alexander,</p>
+<p>Trichinopoly, district, 467, 472.</p>
+<p>troops</p>
+<p>Trilochanapala, (1) Raja of Kanauj, 88, 98, 99 w., 115. Tiastanes = Chashtana, satrap,</p>
+<p>(2) Shahiya of Ohind,</p>
+<p>383, 384</p>
+<ol>
+<li>Tiberius, Roman emperor, 277.</li>
+</ol>
+<p>384 n. Tibet, Kambojas</p>
+<p>of, 184</p>
+<p>persecu-</p>
+<p>Triparadeisos,</p>
+<p>partition</p>
+<p>110,</p>
+<p>of Buddhism</p>
+<p>203 tion</p>
+<p>115.</p>
+<p>of India</p>
+<p>360-5</p>
+<p>Tripura, Chedi capital, 390. relations</p>
+<p>with, Buddhism in, 364, 402.</p>
+<p>Trivatiir</p>
+<p>(Tiruvattur),</p>
+<p>sculptures Tibetan</p>
+<p>Lichchhavis,</p>
+<p>at, 455.</p>
+<p>affinities</p>
+<p>Truthfulness, duty of, 178.</p>
+<p>traditions,</p>
+<p>defeat by Lalita-</p>
+<p>kingdom</p>
+<p>Panjab,</p>
+<p>361 alphabet,</p>
+<p>Tseh-kia, ditya of Kashmir, 372.</p>
+<p>354.</p>
+<p>Tsing, or Issyk-kul lake, 249. Tigris, river, 109, 259. Tilaura Kot = Kapilavastu of Hiuen</p>
+<p>Tsung-ling, mountains, 259.</p>
+<p>country and</p>
+<p>Tulu Tsang, 159 n.</p>
+<p>(Tuluva),</p>
+<p>lan- Timber,</p>
+<p>in ancient Indian</p>
+<p>guage, 163, 438 n., 446, 460.</p>
+<p>build-</p>
+<p>Tungabhadra, ings, 122.</p>
+<p>river,</p>
+<p>431,</p>
+<p>423,</p>
+<p>429, Timmu, confluence of Jihlam and</p>
+<ol>
+<li>Chinab at, 91.</li>
+</ol>
+<p>Turfan, in Turkestan,</p>
+<p>361,</p>
+<p>of Kabul and</p>
+<p>TurkI kings</p>
+<p>Ohind, Tinnevelly, District,</p>
+<p>450.</p>
+<p>446,</p>
+<p>449,</p>
+<p>Talawarl Tirauri,</p>
+<p>error</p>
+<p>for</p>
+<p>373, 409. Tat am,</p>
+<p>Turkomans,</p>
+<p>v., 888 n.</p>
+<p>the</p>
+<p>Parthians</p>
+<p>392</p>
+<p>sembled, 220. Tirhut,</p>
+<p>province,</p>
+<p>353, = Tlrabhukti, 390 n.</p>
+<p>Turks, destroyed Asiatic empire of</p>
+<p>the Huns Tirujhanasambandar, saint, 455.</p>
+<p>\: heirs of the Ephtlia- Tirupathi,</p>
+<p>hill, 438, 447.</p>
+<p>lites, 420.</p>
+<p>Tamil</p>
+<p>445</p>
+<p>Turushka, king, 260 w., 317 n. Tiruvallava,</p>
+<p>poet,</p>
+<p>Tusliaspha,</p>
+<p>Asoka’s 453.</p>
+<p>Persian</p>
+<p>Chera Tiruvanji-kalam,</p>
+<p>early</p>
+<p>governor, 132.</p>
+<p>Tuticorin, Portuguese port, 451. capital, 457.</p>
+<p>a legendary queen Tishyarakshita,</p>
+<p>Tyriaspes,</p>
+<p>satrap</p>
+<p>the</p>
+<p>Paroof Asoka, 191.</p>
+<p>panisadai, 50, 99.&#160;<a class="footnote-backref" href="#fnref:p559-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p560-1">
+<p>n.</p>
+<p>teacher</p>
+<p>159,</p>
+<p>Vasco da Gama bombarded Calicut, 189. Upendra, Paramara (Pawar)</p>
+<p>199.</p>
+<p>chief,</p>
+<p>Kushan</p>
+<p>Vasishka,</p>
+<p>133</p>
+<p>king, 395. Upper</p>
+<p>255 n., 258 n., 270.</p>
+<p>India,</p>
+<p>states</p>
+<p>389,</p>
+<p>392,</p>
+<p>of Andhra</p>
+<p>Vanish tiputra,</p>
+<p>epithet 404. Uraiyur, ancient Cliola capital, 185,</p>
+<p>kings, 209-11, 216-8.</p>
+<p>Vasubandhu, Buddhist sage, 303 n., 460, 461. Ura£a — Hazara</p>
+<p>308, 328-34.</p>
+<p>District,</p>
+<p>Kanva</p>
+<p>Vasudeva 168 n., 354 n.</p>
+<p>(Yasudeva), Ushkiir — Hushkapura, 271.</p>
+<p>(2) Kushan kings, 207,</p>
+<p>king, 204 Uttiya, king of Ceylon, 186 n.</p>
+<p>212, 258 n., 260 n.,</p>
+<p>275,</p>
+<p>272, 273, Uvasaga Dasdo</p>
+<p>, cited, 46 n.</p>
+<p>278.</p>
+<p>Sunga</p>
+<p>Vasumitra,</p>
+<p>king,</p>
+<p>200, Vahlka tribe, 134 n.</p>
+<p>(2) Buddhist leader, 268.</p>
+<p>203 Yaidyadeva,</p>
+<p>Vasurata, grammarian, 332.</p>
+<p>minister, 401.</p>
+<p>Vatapi =Badami, Clialukya capital, Yaigai river, 8. Yaikkarai, port, 450 n., 457.</p>
+<p>424-7, 473. Vaikuntha Perumal, temple, 475.</p>
+<p>Vatsa, perhaps = Kau^ambl, 129 n. Vai^ali = Basar and Bakhira, 29 n.</p>
+<p>Vatsaraja, Gurjara king, 398, 428.</p>
+<p>Vatsiputra, Buddhist leader, 269 n. Lichchhavi clan at, 32, 279, 366 annexed</p>
+<p>Magadha,</p>
+<p>Vatteluttu, alphabet, 458. visited by Wang-hiuen t’se,</p>
+<p>Vdyu Parana, date of, 1 1, 21-3, 30 n.</p>
+<p>354.</p>
+<p>44-6, Add. and Corr. Vaishnava, religion, 183</p>
+<p>philosopher, Ramanuja, 468.</p>
+<p>Yedavati river, 148 n. Vai^ravana, deity, 264.</p>
+<p>Yellala caste, 470, 476. Vai^ya castes, 134 n. , 408 n.</p>
+<p>Vellaru, river, 446, 460.</p>
+<p>Yellura = Elura, Vajheshka, father of Kanishka, 257.</p>
+<p>v., 428 n.</p>
+<p>Yen (Venadu) = South</p>
+<p>Travancore, Vajra, king, 333. Vajradaman,</p>
+<p>captured</p>
+<p>Gwalior,</p>
+<p>447, 450/456.</p>
+<p>284, 425, 429, 468</p>
+<p>Veiigi, kings of, 381. Yajrayana sect, 367 n.</p>
+<p>country, 471, 472. Vrijjian confederacy, 29. Vijayaditya, Chalukya king, 436. Vultures, exposure of dead to, 54. Vijayalaya, Cliola Raja, 463. Vyaghra Raja, 284. army 126 Vijayanagar, vast kingdom of, 435. Vyatli, river, 78 n. Vijayapala, king of Kanauj, 382. of Sena dynasty, Vijayasena, 403, Waddell, Lt.-Col., on Pataliputra, 415, 418. V ijayaskanda-varman, 121 n. Pallava Wages fixed by authority, 127. king, 476 n. Wahindah = Hakra, the&#160;<a class="footnote-backref" href="#fnref:p560-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p561-1">
+<p>lost river Vijjana, Kalachurya king, 432.</p>
+<p>92, 98, 355, 379, 430. Vijnane^vara, jurist, 432.</p>
+<p>Wala — Valabhl,</p>
+<p>q. v., 324. Vikrama, Cliola king, 468, 476.</p>
+<p>Wang-hiuen-t’se,</p>
+<p>Chinese</p>
+<p>envoy, Vikramaditya,</p>
+<p>Cliandra-</p>
+<p>title</p>
+<p>\: of Chandra-</p>
+<p>352, 353, 859, 361, 866. gupta II, 14, 20, 290</p>
+<p>War, Asoka forswears, 157. gupta</p>
+<p>Skandagupta,</p>
+<p>832</p>
+<p>Warda, river, 200.</p>
+<p>Chalukya 332</p>
+<p>several</p>
+<p>Wardak vase, 271 n. kings,</p>
+<p>463,</p>
+<p>427,</p>
+<p>436,</p>
+<p>437,</p>
+<p>454,</p>
+<p>War-office of Mauryas, 126 n. 467, 476.</p>
+<p>Water, king owner of, 131 n. Vikramanka, Chalukya king, 432.</p>
+<p>Water-rate, 132. Vikramankadeva-charitci,</p>
+<p>of Billiana,</p>
+<p>Watters, On Yuan Chwang's Travels, 18, 432 n. Vikramasila monastery, 398.</p>
+<p>Wazlrabad, town, 73 n., 81.</p>
+<p>II, Andhra kings, Vilivayakura</p>
+<p>Weapons, Indian,</p>
+<p>68, 125. 217.</p>
+<p>Wei dynasty of China, 360 n. Villavar, tribe, 439.</p>
+<p>Weight of coins, 254 n., 257, 311.</p>
+<p>(1) king of Kashmir, Vinayaditya,</p>
+<p>Weights and measures,</p>
+<p>128.</p>
+<p>\: Chalukya king, 436. 372</p>
+<p>Wei-shu, a Chinese work, 130. Vindhya mountains, 6, 163.</p>
+<p>rells, constructed by Alexander in Vindhyan forests, 337.</p>
+<p>\: constructed by Asoka,</p>
+<p>Sind, 104 Vipaia, river, 92.</p>
+<ol>
+<li>Vlra, (1) kings of Assam, 419, 422</li>
+</ol>
+<p>Wen-cheng,</p>
+<p>Chinese princess, 861, (2) a Pandya royal name, 456.</p>
+<ol>
+<li>Vlra Ballala, Hoysala king, 434.</li>
+</ol>
+<p>West and East, 2, 239. Vlrarajendra Chola, 467.</p>
+<p>Western Ghats, 425.</p>
+<p>of Agnimitra’s</p>
+<p>brother Vlrasena,</p>
+<p>Western</p>
+<p>Satraps,</p>
+<p>145</p>
+<p>209-11, queen, 198 n.</p>
+<p>217, 218, 261, 290. Virudhaka, 37.</p>
+<p>Western Turks, 317 n., 320. Vi^akha, deity, 271.</p>
+<p>Whipping, seven kinds of,</p>
+<ol>
+<li>Vi^akha, town,</li>
+</ol>
+<p>214.</p>
+<p>White Huns, 316-22, 327. Vlsaladeva = Vigraha-raja (1), q.</p>
+<p>Wima</p>
+<p>Kadpliises ^Kadpliises 387.</p>
+<p>q. v., 252 n. Vishnu</p>
+<p>476</p>
+<p>deity,</p>
+<p>292,</p>
+<p>346,</p>
+<p>Wine,</p>
+<p>Yavana,</p>
+<p>forbidden,</p>
+<p>297 (2) Hoysala king, 434.</p>
+<ol>
+<li>Vishnugopa, Pallava king, 284, 471,</li>
+</ol>
+<p>Wounding, penalty for, 180. 476 n.</p>
+<p>Writing, art of, ‘27,</p>
+<p>136, 166. Vishnugupta = Chanakya,</p>
+<p>q. v., 42,</p>
+<p>Wu-sun, horde, 248-50. 137 n.</p>
+<p>Wu-ti, Chinese emperors, (1) Liang,</p>
+<p>date Vishnu Parana,</p>
+<p>21-3,</p>
+<p>II, Han, 277.</p>
+<p>160 Add. and Corr.&#160;<a class="footnote-backref" href="#fnref:p561-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="epilogue.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: EPILOGUE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+EPILOGUE
+</div>
+</div>
+</a>
+<a href="additions-and-corrections.html" class="md-footer__link md-footer__link--next" aria-label="Next: ADDITIONS AND CORRECTIONS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
