@@ -1,0 +1,620 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history-2/rare-history-2/lib-artscraftsofind00coom-text/chapter-four-architecture.html">
+<link rel="prev" href="chapter-three-painting.html">
+<link rel="next" href="chapter-five-metal-work.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=55fce7ceba"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. CHAPTER FOUR: ARCHITECTURE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-chapter-four-architecture" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. CHAPTER FOUR: ARCHITECTURE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The arts & crafts of India & Ceylon (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-arts-crafts-of-india-ceylon.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ARTS & CRAFTS OF INDIA & CEYLON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-one-indian-character-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER ONE: INDIAN CHARACTER & HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-two-sculpture.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER TWO: SCULPTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-three-painting.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER THREE: PAINTING
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. CHAPTER FOUR: ARCHITECTURE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-four-architecture.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. CHAPTER FOUR: ARCHITECTURE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-chapter-four-architecture" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 CHAPTER FOUR: ARCHITECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-five-metal-work.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER FIVE: METAL WORK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-six-woodwork.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER SIX: WOODWORK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-seven-ivory.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER SEVEN: IVORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-eight-stone.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER EIGHT: STONE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-nine-textiles-embroidery-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER NINE: TEXTILES, EMBROIDERY, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ten-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER TEN: ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-eleven-mughal-painting-calligraphy.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER ELEVEN: MUGHAL PAINTING & CALLIGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-twelve-of-the-minor-mughal-arts.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER TWELVE: OF THE MINOR MUGHAL ARTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chief-publications-on-the-subject-of-this-volume.html" class="md-nav__link">
+<span class="md-ellipsis">
+CHIEF PUBLICATIONS ON THE SUBJECT OF THIS VOLUME
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-chapter-four-architecture" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 CHAPTER FOUR: ARCHITECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-chapter-four-architecture">Chapter 4: CHAPTER FOUR: ARCHITECTURE<a class="headerlink" href="#chapter-4-chapter-four-architecture" title="Permanent link">&para;</a></h1>
+<h2 id="41-chapter-four-architecture">4.1 CHAPTER FOUR: ARCHITECTURE<a class="headerlink" href="#41-chapter-four-architecture" title="Permanent link">&para;</a></h2>
+<p>EXCEPT IN TECHNICAL WORKS, REferences to architecture are almost as rare in Indian as in any other old literature. There are, however, enough of such allusions, and so poetical, as to show very clearly that Indian architecture was no accident, but did very really correspond to an enthusiasm such aswe canhardly conceive inconnection with our modern cities.</p>
+<p>Lanka, in the Ramayana, is likened to a mindwrought city in the air; and again, to a beautiful woman, with banners for her earrings and the towers upon the walls for her breasts. And this image we meet with once more a millennium and a half later, in the Wahavamsa, when the chronicle tells us that a king of Kandy “raised for himself a monument of glory by building a wall enclosing the great d0tree, the chaztya, and the Natha deva/e that stood in the middle of the city—a wall of stone, thick, high, and shining with plaster work, like unto a beautiful string of pearls adorning the neck of the city that was like a fair woman.”</p>
+<p>The Indians indeed loved their cities, ‘abounding in white houses.” Bana (7th century A.D.) compares Ujjayini to Kailasa, with its many peaks clear-cut against the sky, ‘‘for joy at being Shiva’s home.” The light-hearted folk that dwell there ‘‘ order the</p>
+<p>105 making of water-works, bridges, temples, pleasuregrounds, wells, hostels, cattle-sheds, and halls of assembly”; they are masters of the whole circle of the arts; and the city is like the magic tree that grants all wishes: ‘its courts are open to all, yet its glory is undimmed.” Ontheother hand, the ruin of Polonnaruva is described (13th century a.p.) in the M/ahavanesa, with an even more significant sadness; ‘‘its palaces and temples are tumbling down, because _ there is nothing to support them. Sad, indeed, is it also to see others, unable to stand by reason of decay and weakness, bending down to their fall day by day, like unto old men.”</p>
+<p>Town planning wasno secular matter, but according to sacred traditions recorded in the Shz/pashastras. The proper place for each kind of building was strictly prescribed, as well as the measurements of the actual buildings down to the smallest mouldings. The whole was modelled upon the plan of a city in heaven; when the king desired to build, he called his architect, saying, “Send to the city of the gods, and procure mea plan of their palace, and build one like it.” Thus all human building is traced back to the work of the divine architect, Vishvakarma; and architecture, like painting and sculpture, becomes a hieratic and sacred calling, with the master-crafts-</p>
+<p>106 man as priest. These conceptions belong not only to the past, but survive to the present day in the traditions of the builders’ guilds.</p>
+<p>The beginnings of Indian architecturehave left no traces, for almost the first use of permanent materialis in the 3rd century B.c., and the remains of that date already belong to a perfected style. When a little later we meet with the excavated chaztya-halls, and, laterstill, theearliest Hindt templesof the Aryavarta and the Dravidian school, we are again faced with the same problem, of the origin of styles which seem to spring into being fully developed.</p>
+<p>It is clear that architecture had not made much progress amongst the Aryans when they first entered India; on the contrary, all the later styles have been clearly shown to be developments of aboriginal and non-Aryanstructures builtof wood (posts and beams, bamboo, thatch), the intermediatestages being worked out in brick. The primitive wooden and brick building survivestothe present day side by side with the work in stone, a silent witness of historic origins.</p>
+<p>Some of the details of the early stone architecture point to Assyrian origins, but this connection is, for India, prehistoric. How the use of stone was first suggestedisAmatterof doubt; none of theearly forms have a Greek character, but (like the Sanchi gates)</p>
+<p>107 are translations of Indian wooden forms into stone; while stone did not come into use for the structural temples of the Brahmans until so late as the 6th century A.D.</p>
+<p>The earliest formof architecture of which we have abundant remains is that of the more or less domeshaped monuments (chaztyas) (figs. 23, 79), constructed of solid brick or stone (except for the hollow relic chamber), and called stfas (‘‘topes”) in India, and dagabas in Ceylon. These monuments are usually Buddhist, occasionally Jain,never Brahmanical. The most ancient (Sanchi) are plain domes usually with a spire and surrounded bya “ Buddhist railing” as a protection against evil spirits. These railings (fig. 79) aremassive stone copiesof wooden post and rail fences, the three rails probably symbolising the ‘triple refuge” (Buddha, Dharma, Sangha): slightly later (Bharhut, Amaravati), the railings are ornamented with elaborate decorative and narrative sculpture. The stiipas vary from miniature votive models, to the largest at Anuradhapura, exceeding in size all but the two greatest of the Egyptian pyramids. Stiipas are not temples, but monumentserected over sacred relics, or to mark a sacred place. Their origin issomewhat doubtful: they are probably older than Buddhism, and some regard them as derived</p>
+<p>108 Torana, or gateway, nchi luvindrypemeyy ‘vyzey “fg eyurydals, ‘zg PANIG, "1G AISEN ‘Ptzz2ny~D og SHIdNAL OIHLIIONOW GNV GALVAVOXG from the primitive earthen sepulchral mound, while others have traced their form to that of a primitive circular wooden hut-shrine. The most important examples are at Sanchiand Bharhut(2ndcentury B.c.), Amaravati and Sarnath (6th century a.p.), in India, and Anuradhapura (3rd century B.c. to 8th a.p.) and Polonnaruva in Ceylon. The Ceylon Skz/pashastras preserve canonsof form and proportion for six different types, called by such names as Bell-shape, Heap of rice, Lotus, and Bubble.</p>
+<p>It is important to remark that the globular stupa dome-form was not confined to solid monuments or miniature votive dagabas, but was also a common feature of the open structural shrines, as represented at Bharhut, Amaravati and Ajanta.</p>
+<p>Somewhat later than the earliest stupas and railings are the great stone gateways, or Zoran, of which the finest and most perfectly preserved examples are at Sanchi (fig. 79). These are clearly copied from wooden forms. Those at Sanchi are completely covered withdelicate sculptures that present us with a most interesting and intimate series of pictures of contemporary Indian life, including many very instructive representations of civil and secular architecture. No such gateways are found in Ceylon: but some of the d@@gaédas have, on the other hand, elabor-</p>
+<p>109 ate altars or “reredos” on the four sides, flanked with carved monolithic pillars of moderate height, with ornamentation somewhat reminiscentof Amaravati.</p>
+<p>Another most important class of early buildings, and one purely Buddhist, is that of the chaztya-halls (Buddhist temples). Of free-standing structural examples of this type there survive only two with the original barrel roof intact. The vast majority must have been built of wood, upon a brick foundation, and have now perished. The prototype perhaps survives in the dairy temple of the Todas. Weare well acquainted with the structural peculiarities of the chaitya-halls, from the many examples excavated in solid rock. Thesehave barrel roofs, like the inverted hull of a ship, with every detail of the woodwork accurately copied instone. The earliest date fromthe timeofAsoka(3rdcenturys.c.)and are characterised by their single-arched entrance and plain facade. In later examples (fig. 80) the single-arched opening is reduced in size and becomesa window repeated above a smaller doorway, while the whole facade is often covered with sculptured figures. The characteristic arched window survives as an almost universalornament in later architecture, particularly in Southern India (figs. 83, 88, 118), and Ceylon. The wooden prototype of these pointed arched entrances and win-</p>
+<p>110 dows is recognisable in the doorway of the Toda hut. It is noteworthy that the chaztya-halls in groundplan resemble the earliest Christian basilicas, and may possibly represent their actual prototype.</p>
+<p>6020009098366</p>
+<p>@eeceoosooe se</p>
+<p>CHAITYA</p>
+<p>VIHARA</p>
+<p>Plan of chaitya-cave and vihaéra, Bhaja, After Fergusson.</p>
+<p>Scale 50 feet to 1 inch.</p>
+<p>Another form of much interest is that of the stambha or Za, represented by the monolithic pillars of Asoka, with Buddhist inscriptions and surmounted by lion capitals: in later times Jains and Hindis also erected similar pillars. Several of the Gupta period are secular monuments. Many of the early types (Bharhut, etc.) have bell-shaped capitals of a Persian character. One at Allahabad has a fine Assyrian “honey-suckle ’ornamentcarved asa fillet round the lower part of the capital. Another, even more fam-</p>
+<p>111 ous, is the Iron Pillar of Delhi, a monument erected by Samudragupta about 415 a.p. There are many beautiful medizeval Jain and Hindi pillars; those of the Jains in the Kanara district are especially graceful and well-proportioned, while there is a beautiful Hindi example outside the great temple at Puri.</p>
+<p>In Ceylon no separate monoliths have been discovered, but some of the early dagabas(Thiparama, etc.) are surmounted by very graceful and tall stone pillars withcarved capitals, in placeof the more usual Buddhist railing. These pillars perhaps supported a light roof, and served for the attachment of festoons of lamps on all festive occasions.</p>
+<p>Not only the single 2s, but also the supporting columns of excavated and structural temples, are of great interest, so much so that the latter might alone demand a separate monograph. There are four especially characteristic forms, the early Persepolitan type, with kneeling bulls or other animals, and three distinctively Indian types, one with foliage overfalling from a vase-shaped capital, another with a ribbed cushion capital (figs. 81, 82) resembling the amalaka of the Aryavarta shzkhara, the third and simplest form square in section, with a simple bracket capital supporting the horizontal beams of the roof, whether wood or stone (figs. 89, 98). By chamfer-</p>
+<p>112<sup id="fnref:p204-1"><a class="footnote-ref" href="#fn:p204-1">1</a></sup> ings, the square column becomes octagonal in whole or part (fig. 95). The bracket may be elaborated in many ways (figs. 96, 97, 143). Many of the wooden forms are of circular section (figs. 97, 98); a simple tree trunk is the prototype of all.</p>
+<p>Still another early type of building is the pansala, vthara, or monastery. Many of theearly monasteries (Kanheri, Gandhara, Elura, Karli, Ajanta, Nasik, Bagh, Udayagiri, etc.) are hewn in solid rock and associated with the excavated chaztya-halls. Inother places, such as Sarnath, Nalanda, and Anuradhapura, where largecommunitiesof monks residedand all the traditions of a great university were maintained formany centuries, there existed elaborate structural monasteries of manystories, of which onlythe foundations now remain. Some idea of the appearance of such an ancient Indian university may be gathered from Hiouen Tsang’s description of Nalanda in the beginning of the 7th century. ‘‘One gate,” he says, ‘opens into the great college, from which are separated eight other halls, standing in the middle of the monastery. The richly adorned towers, and the fairy-like turrets, like pointed hill-tops, are congregated together. The observatories seem to be lost in the mists of the morning, and the upper rooms tower above the clouds. ... All the outsidecourts, in which</p>
+<p>113 8 are the priests’ chambers, are of four stages. The stages have dragon projections and coloured eaves; the pearl-red pillars, carvedandornamented, therichly adorned balustrades, and the roofs covered with tiles that reflect the light in a thousand shades, these things add to the beauty of the scene.” Of Nalanda only traces are now recognisable, and of the “Brazen Monastery” at Anuradhapura there remain only the 1600 monolithic pillars which originally supported a splendid wooden superstructure, “ built after the model of a palace of the devas.” There are also at Anuradhapura remains of many smaller pansalas, or monks’ houses, with their characteristic flights of steps (fig. 85), wing-stones, and ‘‘moonstones,”’ the latter being semicircular doorsteps carved with animal processions (horse, elephant, lion, bull, and hamsa, or sacred goose) and lotus centres.</p>
+<p>We have still to refer to the early secular buildings. We know practically nothing of them from actual remains: but there are so many good pictures of them at Sanchi, Bharhut, etc., sculptured in low relief, that we can tell exactly what they were like. The ground floor was probably used for shops or for cattle; a second story was supported on pillars. A narrow verandah runs along the second story, protected by a “ Buddhist railing,” while the rooms be-</p>
+<p>114 hind have a barrel roof and chaztya-windows exactly resembling those of the caves. Balconies are a conspicuous feature of Indian architecture from first to last.</p>
+<p>areas</p>
+<p>SESS |SSSISS S151</p>
+<p>UU UU U UU</p>
+<p>Houses: from bas-reliefs at Sinchi and Bharhut. After Beylié. A few words must also be devoted to the important subject of reservoir construction. Irrigation works are of two main types, viz., canals diverting water from rivers, and reservoirs fed by canals or natural drainage. Works of both kinds were undertaken in the Euphrates valley as early as 4000 B.c., and wereprobably well known in India in thesecond millenniums.c. India is even nowcovered with village tanks, shallow pools with artificial banks in which rain water is stored from season to season; the 12th century (4.D.) Sagar Dighi at Gaur in Bengal is nearly a mile long by half a mile broad; the 17th</p>
+<p>115 century Jaisamand lake at Udaipurissomeninemiles long by five broad; butit was only notably in Ceylon that there existed conditions favourable to the construction of very large works at a much earlier date. The largest of the embankments of these Ceylon reservoirs measures nine miles in length, and the area of the greatest exceeds 6000 acres. The earliest large tank dates from the 4th century B.c. What is even more remarkable than the amount of labour devoted to these works, is the evidence they afford of early skill in engineering, particularly in the building of sluices: those of the 2nd or 3rd century B.C. forming the type of all later examples in Ceylon, and anticipating some of the most important developments of modern construction. The most striking features of these sluices are the valve pits (rectangular wells placed transverselyacross the culverts and lined with close-fitting masonry), and the fact that the sectional area of the culverts enlarges towards the outlet, proving that the engineers were aware that retardation of the water by friction increased the pressure, and might have destroyed the whole dam if more space were not provided. Such contrivances, of course, remain hidden under water; but we find, both in Ceylon and in India, that the smaller reservoirs and bathing pools (fig. 84) built</p>
+<p>116<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">2</a></sup> in great cities for popular use, or in connection with temples—forming in either case the chief centre of communal life—were designed with a keen sense of fine proportion, and a wonderful elegance of detail. With these should be classed the architecture of the great riverside ghats, as at Benares (fig. 93), where noble building combines with a perpetuation of the life of ancient India to form one of the most wonderful spectacles the world can still present.</p>
+<p>The buildings so far described are mainly Buddhist, and not later than the Gupta period. In medieeval times there were other important buildings at Gaya (restorations by Burmese), Sarnath, and other places in India, and at Polonnaruva in Ceylon, and in Java; while Buddhist architecture survives to the present day as a living tradition in Nepal, Ceylon, Burma, and Siam. The leading motifs of Chinese and Japanese building art—e.g. the pagoda and ¢orzz —are also of Indian origin.</p>
+<p>We must now describe the Brahmanical and Jain temples, which are found throughout India in bewildering variety, and are far more familiar totravellers than the older and less conspicuous Buddhist remains. There is scarcely any Hindu building standing which can be dated earlier than the 6th century A.D. Soon after that, however, we find an</p>
+<p>117 abundance of temples which seem to spring into being without any trace of historic origins. The explanation of this circumstance is again to be found in the loss of earlier buildings constructed of perishable materials; allthegreatarchitectural types must have been worked out in timber and brick before the erection of the stone temples which alone remain. One point of particular interest is the fact that the early temples of the gods, and prototypes of later forms, seem to have been cars, conceived as self-moving and rational beings. In the Ramayana it is said that in Ayodhya therewere so many shrines that it seemed as if itwere the very home of the living cars of the gods: and in another place, the whole city of Ayodhya is compared toa celestial car. The carrying of images in processional cars is still an important feature of Hindi ritual. The resemblance of the Aryavarta shikhara to the bamboo scaffolding of a processional car is too striking to be accidental. More than that, we actually find stone temples of great size provided with enormous stone wheels (Konarak, Vijayanagar): and the monolithic temples at Mamallapuram (7th century) (fig. 83) are actually called vazhas, that is cars, while the term vzmdna, applied to later Dravidian temples, has originally the same sense, of vehicle or moving palace. Something of the sense</p>
+<p>118 of life belonging to the older vehicles remains associated with the later buildings: it has been well said, that ‘in Indian temples, we feel an infinite power of increase.”</p>
+<p>Theessential partsofa Hindi temple are the nave or porch, withor withoutpillars,andopen to all twiceborn men; and a square shrine containing the image and entered only by the Officiating priests, but often with a passage for circumambulation, by worshippers. The nave has a flat or comparatively low roof, while the shrine is cov- [¥- ered by a spire or shzkhara. The whole |€ temple with its subsidiary chapels and |f other buildings is usually surrounded by a high wall, with entrances on four sides. Plan of Papanatha</p>
+<p>Hindii temples are built notfor men, [ouPieat Fate butfor the godand his service. The idol gusson. Scale 50 may be no more than a plain Angam, "®t tot inch. but, once consecrated, it becomes a special mode of the god-consciousness, and for this reason no expenditure and no labour have seemed to his devout worshippers too great to be lavished onhis sanctuary. Nowadays we conceive that churches should correspond in number to the local population, and</p>
+<p>119 are satisfied with any building, however mean, if it shelters a sufficient congregation. Such ideas were far from the mind of the Indian builders: their cathedral towns came into being for the churches, not the churches for the towns; while sometimes they built whole cities (e.g. Bhuvaneshwar, Palitana, etc.) of temples for the gods alone, visited by none but priests and pilgrims. The Hindi shrine is essentially a place for pilgrimages and circumambulations, where men come for darshan, to ‘‘see” the god. Inall these ideas the Indian and the medizval European cathedral builders were essentially at one: not only in external forms, but in underlying spirit, Gothic art was a flowering of the Oriental consciousness in Europe. Gothic art and Roman Catholic Christianity are an interpretation of the East, while modern cities and the Protestant consciousness hold East and West for ever apart.</p>
+<p>The two great styles of Hindi architecture are the Aryavarta or Indo-Aryan, found throughout Hindustan from Gijarat to Bengal and Orissa: and the Dravidian, in Southern India and Ceylon. The style called Chalukyan, intermediate in character and distribution, belongs to the Deccan and Mysore.</p>
+<p>The chief feature of the Aryavarta style (fig. 86) is the bulging spire (skzkhara) with carved ribs, ris-</p>
+<p>120 ing above the shrine and constantly used on a smaller scale,often repeated uponitself,as an architectural ornament. The shkzkhara is capped by a huge ribbed stone (@malaka) of flattened circular cushion form, with a stone vase above this. The earliest phase of the northern style, however, appears in the excavated caves, where the relation to the structural temples appears most evidently inthe form of thecarved pillars (fig. 82). The spire has analogies on the one hand with the wooden processional car, on the other with the Buddhist s¢zpa, the relic chamber of the latter corresponding to the gardha of the Hindi shrine. It may be mentioned here that Hindi and modern Buddhist temples have often been spoken of as “pagodas.” In point of fact, the Chinese pagoda form is of Indian Buddhist derivation; the superposition of roofs which constitutes its chief peculiarity is a development of the old Buddhist motif of the chatta, or umbrella,—the symbol of regal honour which usually crowned the solid s¢#as and structural domes. Hindi temples of the pagoda type are frequent in the Panjab Himalayas, and Buddhist ‘‘pagodas” in Nepal, Burma, and Ceylon; but the same multiplication of roofs is also recognisable in other areas (¢f fig. 86). Theoldeststructural exampleinthe northern style</p>
+<p>121 is abrick temple at Bhitargaon, perhaps of the 4th century; and from the 7th century onwards there is an abundance of stone temples. Amongst the oldest are the 7th-century Vaishnava temple at Aihole, the 7th—8th century Parashurameshwar and Mukteshwar temples at Bhuvaneshwar, and Jain temples at Aiholeand elsewherein the Dharwardistrict,and the 8th-century Hindi temples at Osia in the Jodhpur state. The fine examples at Khajuraho (ca. 10004.D.), Bhuvaneshwar (10th century), and Puri (12th century illustrate a second phase where the shzkhara has become much higher and proportionately more slender. The Great Temple at Bhuvaneshwar, with its many smaller buildings clustered about the huge spire, is one of the most impressive of all Hindu shrines. Later than the Great Temple are the Rajrani Temple at Bhuvaneshwar, decorated with columns and statues set in niches, as if on the facade of a Gothic cathedral: and the 13th century ruined temple of the Sun at Konarak, perhaps more splendidly designed and lavishly decorated than any other in India.</p>
+<p>The medieval western Jainstyle of Kathiawar and Gijarat is distinguished by its use of veryrichly carved columns, strut brackets, and elaborately carved domed ceilings with central pendants. Some of these</p>
+<p>122 features appear also in the fine woodwork of secular buildings of towns such as Surat, Ahmadabad, and even Bombay. The most splendid temples are those of Mt. Abi (1031 and 1230 A.D.); somewhat similar must have been the famous temple of Somnath (Shiva) destroyed by Mahmid about 1000 a.p. Most remarkable, also, are the Jain temple cities (11th century or older, present day) at Palitana and Girnar, the former containing over 500 shrines without any secular building whatever. There are two beautiful Jain towers, respectively of the roth and 15th century, at Chitor. The medizval Aryavarta style gradually passes into a modern phase, characterised by a slenderer and almost straight-sided tower, constantly repeated onitselfasan architectural ornament; the modern temples of Benares, Delhi, Ahmadabad, and most other parts of Hindustan, areof this type, A Bengali variety has a roof with curved outline, andoverhanging eaves derived, like the Rajput 7arokha, from bent bamboo and thatched prototypes. The Dravidian temples are clearly distinguished from those of Hindustan by their great towers horizontally divided in terraces, and by the form of the roof, either a barrel roof (fig. 83) of the old chaztyahall type, or a globular dome. These roof types</p>
+<p>123 are taken over directly from the old Buddhist forms.</p>
+<p>Buddhist, Dravidian, and Rajput domes, The dome is usually ribbed, affording clear vestigial evidence of an original construction dependent on the elasticity of bent bamboo; thus the Dravidian and Aryavarta shzkharas are actually closely related; the one has developed in height and is differently terminated, the other retains a bulbous form. The Aryavarta dome has never beenadapted to secular purposes; but the Dravidian dome, always recognisable by the lotus moulding or calyx beneath and inverted lotus (maha-padma) above the actual globe, reappears in the Rajput ch/atris, and is, moreover, the predominating element in the design of even such typical Indo-Muhammadan domes as those of the Taj, or the Bijapur tombs. The globular motifis also constantly recognisable in metal work (e.g. figs. 115,117,122).</p>
+<p>124 indypof -6 sarvaagy "£6 andypof * AYOLOALIHOUV LAV</p>
+<p>ALIPEMS) Thewalledquadrangleusually includes a number of temples, withtanks, ambulatories, and many-columned halls. As a rule the central and original shrine is comparatively small, and quite dwarfed by the enormous towers (gofurams) over the entrance gates. The earliest monuments of the style are the beautiful monolithic vathas (cars)on theshore at Mamallapuram, thirty-five miles south of Madras (hg: 83). All these belong to the 7th century,and but few are finished.</p>
+<p>Slightly later are the structural temples at Conjeevaram, in the same style. The great rock-cut temple of Kailasa at Elira (fig. 87) belongs to the latter half of the 8th century: this wonderful — work is not, like other excavations, a pee al cave, but a copy of a structural temple mi. After Fercarved out of the living rock of the hill- ae side. It has therefore the disadvantage of standing in a pit, so that it can be looked down upon from above. The Jain “Indra Sabha” cave at Elura is not less distinctively Dravidian than the Hindu Kailasa.</p>
+<p>The Viripaksha temple at Pattakadal (South Bombay) is astructural templeclosely resembling the Kailasa and is of about the same date. Slightly ear-</p>
+<p>125 lier is the beautiful Malegitti Shivalaya at Badami, which is very like the Mamallapuram vathas, and has also a small porch with four massive pillars recalling the type of the Ajanta caves, Nos. 1 and 17.</p>
+<p>The earliest of the structural temples in the south are the sea-shore temple at Mamallapuram, and the great temples at Tanjore and Gangaikondapuram, and the smaller Subrahmaniya temple at Tanjore. These, except the last, are the work of Chola kings of a little before and after 1000 a.p. The Subrahmaniya temple is finely proportioned, and covered with a profusion of delicate ornament (fig. 83). An interesting tradition relates that the king himself came to see the master sculptor at work, and stood behind him as he was intent upon his carving; then the sculptor held out his hand without turning, to receive a fresh wad of betel from his servant and pupil, and the king, unseen, placed a royal betel leaf in the sculptor’s hand. He, when he began to chew it, recognised theunusual delicacy of thecondiments, and turned in fear to ask the king’s pardon; but the king answered, ‘‘I ama king of men: but you are a king of craftsmen, and merit royal delicacies.”</p>
+<p>Before the middle of the 14th century the second phase (1350-1750a.D.) of the Dravidian style had been elaborated—probably in wooden forms, and</p>
+<p>126 for some features perhaps also in terra-cotta. The most characteristic feature of this style is found in its pillared halls, whether open naves (mantapams, asat Vellore) or separate “‘choultries.” These halls are roofed with horizontal stone slabs, and have most elegant cornices with a double flexure, supported on delicate pseudo-wooden transoms: the pillars, though monolithic, are often ofcompounddesign,and may be combined with figures of monsters (ya/s), rearing horses, gods or shakézs, warriors, dancing-girls, or other motifs. The style culminates at Vijayanagar and Tadpatri in the 16th century; andinthe even more exquisite Avadaiyar Kovil, probably of the same date (fig. go); the last exhibits very well the wonderful refinement, vitality, and mystery of this best phase of the later Dravidian style.</p>
+<p>The last and most productive form of the Dravidian style is distinguished by its enormous towering gateways, extensive corridors, and multiplicity of buildings included within the high encircling walls. The high external walls and gateways (gopurams) oftencompletely dwarf the original shrine. The best-known example is the great temple at Madura (fig. 89) built for Tirumalai Nayyak during the years 1623 to 1625,and the elaborate three-aisled “choultry” (chattram) in front of it. The great corridors,</p>
+<p>127 about 4000 feet in all, at Rameshwaram are almost equally remarkable.</p>
+<p>The more conspicuous secular forms of Dravidian architecture, the 17th and 18th century palaces at Madura and Tanjore, are of little interest. Quite the reverse, however, is true of the domestic wooden building; much of this, dating from the 18th century, preserves far oldertraditions, and is wonderfully beautiful. The ordinary thatched, one-storied house, of the South Indian and Ceylon type, consists of rooms grouped about a square open court, and separated from it by a wide covered verandah where all: household work is carried on; there may be a second verandah, long and narrow, facing the street. The wooden formsof interest are the inner and outer verandah pillars, ceilings, cornices, and doorways, and these often serve to throw much light on the history of the ecclesiastical buildings in stone(figs. 95 to 98). Thechief characteristics of the Chalukyan or Hoysala style of the Deccan and Mysore are the high and very richly carved plinth, thestar-shaped ground plan, and low pyramidal roof. The best-known examples are at Belur (ca. 1117 A.D.) and Halebid (12th to 13thcentury). Templesin the Bellary district, though built by Chalukyan kings and most ornate, are more Dravidian than Chalukyan in design.</p>
+<p>128 95, 96. Tanjore 97. Ramesvaram 98, Jafina</p>
+<p>Oneother and quite isolated style of temple building to whichreferencemust be made, is thatof Kashmir (8th to 13th century). This is a style with pointed arches, and is partly derived from Western classicmodels; the most important example is the temple of the sun at Martand, built by Lalitaditya in the 8th century. No traces of this ancient style survive in later Kashmir art, which is for the most part of Indian origin in the 14th century, and in its recent forms distinctly of Musulman character. Kashmir thus affords a strong contrast with Nepal, another great Himalayan state which has preserved old Buddhist traditions of architecture and sculpture up to the present day. We have so far left out of account the splendid civil architecture of Hindustan. This is best exemplified in the palaces and cenotaphs of the Rajput chiefs (Jodhpur, Bikaner, Udaipur, Gwaliar, etc.), the houses of wealthy merchants (Bikaner, Jaisalmer, etc.), and the riverside ghats (Benares, Ujjain, Hardwar, etc.). There are no prouder nor more splendid buildings in the world than the Rajput palaces, nor builton finer sites. We often think nowadays of building as a desecration of natural beauty, because it has in Europe for so long actually been so; but these palaces, crowning the summits of lofty crags or flat-</p>
+<p>129 9 topped hills, fortified on every side, or overlooking lakes or reservoirs, seem to be a living part of the soil on which they stand, and themselves have somewhat of the grandeur and nobility of mountains. The most conspicuous features of detail in the Rajput palaces and contemporary domestic architecture are the curved overhanging cornices(sharokha) (fig. 94), the small domes, plain or ribbed, and the massive bastions of the larger buildings. The 72arvokha form recalls the curved roof and overhanging eaves of one of the vathas at Mamallapuram,and both derive from the curved overhanging thatched roof of primitive domestic buildings.</p>
+<p>Scarcely any palaces now standing are older than the 13th century. Most of those at Chitdr are later than Alau-d-din’s raid in 1303; the 15th-century pal- » ace of Kumbha Rana is especially beautiful. Thefinest of the old Rajput palaces, however, isthat of Man Singh (1486-1518) at Gwaliar (fig. 91), with additions by his successor and subsequently by Jahangir and Shah Jahan. The Mughal emperor Babur saw it in 1527, and has recorded his admiration as follows: “They are singularly beautiful palaces . . . wholly of hewn stone . . . the small domes are one on each side of the greater, according to the custom of Hindustan. The five large domes are covered with plates</p>
+<p>130<sup id="fnref:p229-1"><a class="footnote-ref" href="#fn:p229-1">3</a></sup> of copper gilt. The outside of the walls they have inlaid with green painted tiles. All around they have inlaid the walls with figures of plantain trees made of painted tiles.”</p>
+<p>Next in importance to Gwaliar is the palace at Amber near the quite modern city of Jaipur; but it is a century later, and is less purely Hindi. This palace is mainly the work of another Man Singh, the friend of Akbar; to whom also is due a fine ghat and observatory on the riverside at Benares.</p>
+<p>Less imposing than Gwaliar, and more exquisite than even Amber, is the late 16th-century palace at Udaipur, where the Sesodia dynasty founded a new capital after the fall of Chitor. Additions to the original building, in perfect accord with the design, have been made from time to time up to the present day. The famous ¢7zpu/za (three-arched gate) leads to a terrace which extends the whole length of the palace. This terrace is built up fifty feet from the ground on triple arches, over the slope of the hill away from the palace; and though it is thus hollow beneath, it has a range of stables built along the outer edge, and cansupport the Maharaja’s whole army, elephants, cavalry, and infantry, when assembled for review. On the lake are two small islands, with palacesand pavilions of the 17th and 18th cent-</p>
+<p>131 uries: Fergusson thought these island palaces the most beautiful things of their kind in the world.</p>
+<p>More masculine incharacter is the palace at Jodhpur (fig. 92), built up on a high crag overlooking the city; the whole rock is faced with masonry and fortified with bastions or half-round towers of great solidity, on the summit of which reststhe airy superstructure ofthe palaceitself. There areother splendid palaces at Bikaner, Dig, Datiya, Urcha, and some twenty more of the Rajput capitals. Jaipur is interesting as a well-planned and on the whole well-built modern city.</p>
+<p>The Rajputs have also erected many beautiful cenotaphs, usually in the form of a chhatvi raised on the spot where the body was burnt. Such monuments are grouped together in some wooded or secluded spota little distance from the town: theycommemorate not only the departed warrior prince, but also the widow or widows who would not be separated from him even by death. Fergusson watched the erection of one of these monuments in 1839. ‘From its architect,” he says, ‘I learned more of the secrets of art as practised in the Middle Ages than I have learned from all the books I have since read.” The best examples of 19th-century architecture</p>
+<p>132<sup id="fnref:p233-1"><a class="footnote-ref" href="#fn:p233-1">4</a></sup> are the wérzs or residences and hostels of the Rajput princes, built along the gas at Benares. The Ghonsla Ghat of the princes of Nagpur is illustrated in fig. 93. It is a style such as this, and such as that of the palaces of Rajputana, which is still a living tradition in Hindustan, and could be utilised in the making of the new Delhi. Engraved design from a copper-plate grant: Silahara, 11th century A.D.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0189.jpg" alt="Page 189 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 189.</strong> Page 189 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0190.jpg" alt="Page 190 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 190.</strong> Page 190 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0195.jpg" alt="Page 195 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 195.</strong> Page 195 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0196.jpg" alt="Page 196 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 196.</strong> Page 196 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0197.jpg" alt="Page 197 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 197.</strong> Page 197 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0198.jpg" alt="Page 198 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 198.</strong> Page 198 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0203.jpg" alt="Page 203 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 203.</strong> Page 203 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0210.jpg" alt="Page 210 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 210.</strong> Page 210 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0219.jpg" alt="Page 219 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 219.</strong> Page 219 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0220.jpg" alt="Page 220 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 220.</strong> Page 220 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0225.jpg" alt="Page 225 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 225.</strong> Page 225 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0226.jpg" alt="Page 226 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 226.</strong> Page 226 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0229.jpg" alt="Page 229 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 229.</strong> Page 229 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0230.jpg" alt="Page 230 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 230.</strong> Page 230 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0234.jpg" alt="Page 234 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 234.</strong> Page 234 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0236.jpg" alt="Page 236 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="774">
+<figcaption><strong>Scan page 236.</strong> Page 236 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 189–236 of the <a href="https://archive.org/details/artscraftsofind00coom">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p204-1">
+<p>Bathing- pool, Anuradhapura 85. Steps and moonstone,</p>
+<p>Anuradhapura</p>
+<p>Hindi temple, Bhuvaneshvara&#160;<a class="footnote-backref" href="#fnref:p204-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-1">
+<p>87. Kailasa temple, Elira 88. Subrahmaniya temple, ‘Tanjore 89. Gopuram, Madura 90, Mantapam, Auvadaiyar Kovil&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-1">
+<p>gg. Steel elephant goad 100. Bronze plummet 101, Vajra-Tara shrine 102, A silver lamp&#160;<a class="footnote-backref" href="#fnref:p229-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-1">
+<p>103. A gargoyle, Nepal 105. Bzdri vessel 104. Lamps, Nepal 106. Fish, Orissa</p>
+<p>107. Horse, Rajputana&#160;<a class="footnote-backref" href="#fnref:p233-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-three-painting.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. CHAPTER THREE: PAINTING">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. CHAPTER THREE: PAINTING
+</div>
+</div>
+</a>
+<a href="chapter-five-metal-work.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. CHAPTER FIVE: METAL WORK">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. CHAPTER FIVE: METAL WORK
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
