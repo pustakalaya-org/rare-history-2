@@ -1,0 +1,650 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history-2/rare-history-2/lib-cu31924024052973-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="letter-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=55fce7ceba"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Letters written in a Mahratta camp during the year 1809 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letters-written-in-a-mahratta-camp.html" class="md-nav__link">
+<span class="md-ellipsis">
+LETTERS WRITTEN IN A MAHRATTA CAMP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-most-noble-the-marques-wellesley-k-g.html" class="md-nav__link">
+<span class="md-ellipsis">
+TO THE MOST NOBLE THE MARQUES WELLESLEY, K.G.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="letter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LETTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LETTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LETTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LETTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LETTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LETTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LETTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LETTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LETTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LETTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LETTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LETTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LETTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LETTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LETTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LETTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. LETTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. LETTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. LETTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. LETTER XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. LETTER XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. LETTER XXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. LETTER XXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. LETTER XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. LETTER XXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. LETTER XXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. LETTER XXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xxx.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. LETTER XXX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xxxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. LETTER XXXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-xxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. LETTER XXXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>THE author of the book which Mr. Constable now reproduces in the series so intelligently planned and successfully commenced, was a great-grandson of Dr. Broughton, chaplain to the first Duke of Marlborough, and author of a sermon on the battle of Blenheim. He was educated at Eton, went out to India as a cadet in 1795, and rana useful if not a very brilliant career. He was at the siege of Seringapatam in 1799, and for a short time before the restoration of Java to the Dutch commanded in that island. When he wrote the letters which are reprinted in this volume he held the rank of Captain. He married a Miss Chamier, a member of one of those Huguenot families which have in so many different ways distinguished themselves in the countries which afforded them hospitality.</p>
+<p>A Chamier co-operated with Johnson, Reynolds, Burke, and four others, in founding “The Club.” Another was a popular writer in the days of our grandfathers, and they have been for several generations closely connected both with Civil and Military affairs in the Presidency of Madras. The energy and ability of General Chamier, C.B., who is happily still alive, contributed not a little to the rapid success of the Burmese Expedition in 1885.</p>
+<p>After Captain, later Colonel, Broughton’s return home, he became Honorary Secretary to the Royal Asiatic Society, and filled that office while Colonel Tod, the author of the “Annals of Rajasthan,” was Honorary Librarian. The two comrades and colleagues died, strange to say, within two days of each other, in November, 1835.</p>
+<p>The only one of Colonel Broughton’s writings which seems to have attracted any general attention was that which recorded his experiences in the Camp of Scindia, where he lived as commander of the escort of the British Minister, or, in Anglo-Indian phraseology, the Resident, deputed to keep up relations between our Government and that Potentate.</p>
+<p>It is well, perhaps, that a narrative like this should have been left behind by a man for whom the scenes which he describes had no novelty, and who saw nothing very extraordinary either in the picturesqueness or the squalor of his surroundings in a Mahratta Camp. Here and there some display more brilliant than ordinary excites his admiration, or some peculiarly horrid atrocity is duly reprobated ; but the dirt and the scampishness, and the absurdity and the impecuniosity, and the faithlessness and the mutiny, and the extortion and the superstition seem to him, so to speak, “all in the day’s work.”</p>
+<p>If his rather matter-of-fact method of treatment detracts from the pleasure which the reader experiences, the truthfulness of the picture is brought better home to the mind than it could have been by a more brilliant presentation, and, after all, nothing much could have been made of the main story Colonel Broughton had to tell. Something no doubt might have been made of the accessories, but he does not seem to have had much interest in nature, or much acquaintance with the history of the country in which his lot was cast. His literary power was small, and he constantly forgot the maxim which he probably learnt at Eton, “‘the half is more than the whole ;” but he was fortunate in the moment at which he served in India. Only a few years before, the Mahratta power, which seemed likely, up to its crushing defeat at Panipnt in 1761, to overshadow the whole peninsula, and which even after that catastrophe was strong enough to give us a prodigious amount of trouble for nearly sixty years, received its deathblow on the field of Kirkee.</p>
+<p>The existing generation in India, safe under the zgis of the British power, is apt to forget how hideous was the. state of things which prevailed before we struck up the swords of all combatants, and commanded peace. Those who wish to know from what they have been saved, can hardly do better than to run through Colonel Broughton’s pages.</p>
+<p>The work is thrown into the form of a series of letters to the Author’s brother, who seems to have represented to him that, since the war which was illustrated by the victory of Assaye, a considerable interest in the Mahrattas had been excited in England, and that the Commander of the Resident’s escort was in a position to gtatify the natural curiosity of the public. The part of the country to which the letters almost exclusively relate is Rajpootana, which was eighty years ago like the Laigh of Moray in the 17th century, a place “where all men take their prey.” Speaking generally, we may say that the theatre of the scenes described was the valley of the Chumbul and of the streams which feed it, more especially the Banas, together with the tangled hills through which they find their way; but the latest letters describe Ajmere and its neighbourhood—deal, that is, with the centre of the country, and not merely with that portion of it which is nearest to the territories still belonging to the House of Scindia.</p>
+<p>Colonel Broughton begins by an account of his journey from Agra to Kerowli, whence the first letter is dated in the December of 1808, but there is little of much interest save an indication here and there of the terrible incubus laid on the country by the Mahratta raids, till we come to Letter III., which contains a full account of the disposition of a Mahratta camp. In the fourth there is a sketch of Scindia himself, who was by this time over thirty, and about as unlike as a man of his race well could be, to his vigorous and statesmanlike predecessor Madhoji Rado, whose life has been so well described by Mr. Keene in the Rulers of India series which Sir William Hunter is now editing. In the same letter there is a description of sitting in “dharna,” which was probably more interesting to European readers eighty years ago than it is now, when Mr. Whitley Stokes and Sir Henry Maine have shown that far from being peculiar to India, it was well known in Ireland many hundred years since. In the fifth letter there is a vigorous picture of crossing a ford on the Chumbul, and of the elephants forcing a way through a thick jungle, ‘‘ pushing with their foreheads against the trees, till they had bent them low enough to place their fore-feet upon the trunks, when, with another effort, they broke them to the ground.”</p>
+<p>The following passage is highly characteristic of those evil times :—</p>
+<p>“The road lay over a continued plain, covered with fields of young corn affording fine forage for the Mahrattas; who were to be seen in every direction, men, women, and children, tearing it up by the roots; while their cattle were turned loose to graze at liberty, and make the most of such an abundant harvest.” While this agreeable state of things was of the order of the day in the region which fell a prey to Scindia, matters went even worse in the domains of Holkar. The head of the race, Jeswunt Rao, had, indeed, after a long course of atrocity, gone fairly out of his mind; the nominal ruler was a child of four years old, the son of one of his concubines, and the government was in the hands of a Regency controlled by the notorious Mussulman adventurer, Ameer Khan; but even he went off to pursue the designs which ended in the consolidation of his power in the small Principality of Tonk, leaving Indore and all that depended upon it to confusion worse confounded.</p>
+<p>In the seventh letter there is an account of the great Shiah festival of the Mohurrum, which has been adopted by the Hindus in many parts of India, and was a special favourite with the Mahrattas. This is the celebration which has so puzzled the British private soldier, and has been christened by him Hobson-Jobson, that being the nearest imitation at which he could arrive of the cry which goes forth from the crowd of ‘‘ Hassan, Hussein,” the martyred sons of Ali, It is this confusion of his which has given its name to Sir Henry Yule’s great Glossary of Oriental words which have come into use in English books or newspapers, a work abounding in facts of the most curious interest not elsewhere put together, and which ought to<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">1</a></sup> the tenth contains a very edifying narrative of the fecklessness with which the army of Scindia conducted the siege of Doonee, a small fort belonging to a near relation of the ruler of Jeypore. No one could be surprised to read, after studying it, the remark made to Colonel Broughton, or one of his party:—‘ Why don’t you let your two companies come and take the fort for us? They could do it if they would; ze, you know, are Mahrattas!”</p>
+<p>Some readers will remember the words of the Rajpoot chief of the old school in Sir Alfred Lyall’s Poems, which contain, in their too few pages, so much of the perfume of India :—</p>
+<p>‘Eight months my grandsire held the keep,</p>
+<p>Against the fierce Mahratta hordes;</p>
+<p>It would not stand three Winter suns,</p>
+<p>Before the shattering English guns ;””</p>
+<p>The portrait of Scindia in Letter XI. is very lifelike, and the following passage in the fourteenth, which deals with the period immediately after the conclusion of peace between him and the Jeypore State, is quite of a piece with it :—</p>
+<p>“Mark the consistency and good faith of this Durbar; in the evening, Seendhiya receives an entertainment from an Ambassador, upon the occasion of a peace being concluded ; and the very next morning wantonly plunders a miserable little hamlet, for we are still in the Jypoor country, that chances to be in his road; then, to complete the farce, writes letters to Meer Khan (whose troops are playing the same game in the vicinity of Oojyn, Seendhiya’s own capital) remonstrating upon the unfriendliness and impropriety of his conduct.” This hamlet was inhabited by Meenas, whose habits are related in Letters XIII. and XIV. That such ruffians should have their houses burnt over their heads by other tuffians is not a matter of much importance, but that it should happen just after the chief of the one set of ruffians had, after long and intricate negotiations, made a treaty with the chief of the other set, is sufficiently amusing and characteristic. It is true that the Jeypore authorities did not deserve any great amount of compassion, for here is the account of their proceedings with regard to treaty obligations in Letter XV. :—</p>
+<p>“The mode in which the Jypoor Durbar is accustomed to execute such agreements is quite notorious. They pay one-half, and agree to pay a quarter, after a certain number of months; and the remainder after another lapse of time. The payment of the second instalment is generally delayed, upon various pretences, for about a year, and for the last, they fight again, and if worsted, enter into another treaty.”</p>
+<p>In the sixteenth letter there is an excellent account of a Nautch, a form of entertainment in which /’exnui tombe du plus haut than it does in any of those Western pleasures whose absence would, according to an eminent statesman of the last generation, render life endurable. The murder of the Minister Surjee Rao, Scindia’s own father-in-law, in Letter XX., is racy of the soil of Maharashtra, and no less so is the free fight described in Letter XNIIL., between two parties of camp-followers, or the account of the gymnastic exercises in Letter XIX.</p>
+<p>Letter XXIV. is remarkable as being almost the only one which contains a story creditable to human nature, while XXV. is interesting as fully redressing the balance by its account of the worthless prince who was then the head of the Lunar race, of the base conduct of Scindia to two Pindaree chiefs, themselves the most detestable of mankind, and of two separate attempts made to poison members of the House of Holkar. A description of the festival of the Dussera in Letter NNVII. is well worth reading, and not less so is the account in Letter XXX. of the Mohammedan Fakir who was the spiritual adviser of Scindia, himself, of course, a Hindu. Interesting too are visits to the great Moslem shrine of Ajmere, and the Brahmin one a few miles off at Poshkur. Colonel Broughton was more impressed with the priests at the latter place than was a great Continental Sanskritist who visited me at Madras. I had been remarking to him that the ignorance of the Jain priests at Mount boo, with regard to the beautiful temples under their care, had somewhat surprised me. “Yes,” he said, “but the priests who provoked me most were those at Poshkur, in the temple of Brahma. It is the only temple he has got in the whole of India, and they don’t even know his name; they call him Barma</p>
+<p>Before Colonel Broughton had done his self-imposed task he was sick enough of it. His second last letter, which was meant to be his last, ends as follows :—</p>
+<p>“But enough of Seendhiya and Mahrattas. Let me close my descriptions of them with a fervent wish that the coming year, and many successive ones, may rise upon my dear brother, not only rich in health and happiness, but in a mind more and more impressed with the blessings he enjoys as an Englishman; blessings which, I hope, may have been rendered more evident, and consequently more dear, by a perusal of my attempts to depict the manners and customs of a people as much separated from Englishmen by character, as they are by actual distance upon the face of the globe. Farewell !” Two thoughts will arise in the minds of many persons acquainted with India who read these letters ; first, how far away seem the scenes which they describe, which were nevertheless being enacted when the present Prime Minister of England was in long clothes, and, secondly, how soon they would come back if the power, which saved and saves India from tearing her own vitals, were to be withdrawn for a single lustrum. How different is the state of Rajpootana now from that which we here contemplate! It is now in many ways the most delightful portion of the peninsula, possessing all the charm of old India, with all the evils left out. Just compare the wretched ruler of Jeypore described in these pages with his successor who occupied the same position in 1875, and may not impossibly have suggested Sir Alfred Lyall’s noble poem, “Meditations of a Hindu Prince.”</p>
+<p>Then look at the other side. Who can doubt that all the jealousies, all the passions, all the superstitions which are set forth in Colonel Broughton’s narrative, are still there ready to break forth at any moment ? Very gradually, yet as fast as in any way possible, we are raising up barriers against their coming in as a flood. In every direction we are working ; but a great many of the best things we set on foot are dependent for their continuance on the maintenance of British power in India for a quite indefinite period. The only influences which are working directly towards rendering it possible for India to govern herself, if Great Britain ever got tired of her Asiatic experiment, are the habit of peace and the habit of justice. Our army, our police, our codes, our fiscal system ; these, and I think these only, are bringing at all nearer the end which some political philosophers have put before their mind—the abandonment of a regenerated India to its own devices. Many of our other useful and even admirable works have a very complex effect. Education, excellent as it is, has introduced many new elements of disintegration, Railways, telegraphs, and other facilities of intercourse could be used quite as freely by the lawless as by the law-abiding if we were not there to look after them.</p>
+<p>In many parts of the country they have not even yet quite realized that they are living under a settled government. Some years ago there was a dispute about the exact line of demarcation between one of our Madras districts and a tiny, extremely well-managed little State called Cochin, which is an ezc/ave in Madras territory. The then Governor of the Presidency was about to pay a visit to the Anamalai hills, which lie close to the disputed boundary. A number of the perfectly harmless but wild people who inhabit those hills disappeared from their homes, “for,” they said, ‘‘he is coming to make war on the Raja of Cochin, and we shall all be impressed to carry baggage for the army.” That is to say, they conceived themselves still precisely in the position of the Bégars described in the twentieth of these Letters. Any one who is well acquainted with India could cap this anecdote by numbers of others, showing how very little way civilization has penetrated below the surface. One in a thousand we are scattered over the country, white grains, as has been said, “ amongst the myriads of black ones, but each white grain linked to. the next white grain by a slender line of steel!” So long as that organization continues, all will go well enough; but if ever, by mistakes at home or, by what is far less likely, some shock from abroad, the delicate mechanism of our rule is broken up, then our descendants will see all over the land the same sort of “devil’s delight” which Colonel Broughton has described in the work to which, with these few introductory remarks, I now invite attention.</p>
+<p>I ought perhaps to mention that Colonel Broughton’s very peculiar way of spelling Indian words has been carefully retained in the text of his letters, and that a map, which will be found very useful by the reader, has been specially compiled for this edition.</p>
+<p>M. E. GRANT DUFF.</p>
+<p>LETTERS</p>
+<p>FROM</p>
+<p>LETTER I Introduction—March from Agra-—Ruins of Kumal Khan’s palace—</p>
+<p>Kagarol— Sepou—Baree— Moohumedan tombs— Marauding chiefs</p>
+<p>—Hunting seat of Shah Jihan—Siree-Muttra—Dreary country—</p>
+<p>Visit of the Raja—Dholpoor Wukeel—March—Kirnolee—Bad weather—Halt.</p>
+<p>KIRUOLEF, Dec. 26¢h, 1808.</p>
+<p>My DrEaAR BROTHER,</p>
+<p>You have often urged me to give you some account of the people among whom I have been living for the last three years ; and, when I have objected the dulness and uninteresting nature of the subject, you have replied, that those incidents, manners, and customs, which may, from habit, have lost all interest for myself, will at least possess the charm of novelty for you: especially as, since the late war! in India, the Mahratta name has become more commonly known in England, and, consequently, all which<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">2</a></sup> relates to it an object of more general inquiry and attention. I have now resolved to gratify your curiosity ; and have only to express a hope, that you will not find my former objections too well founded.</p>
+<p>Of the origin and early history of the Mahrattas so many accounts have been published, that it would be superfluous for me to dwell upon those points: and as a history of their empire’ is now, I understand, about to proceed from hands every way better qualified than mine to elucidate the subject, I shall confine myself to a simple narration of their manners and customs such as they appear to me. The end of my journey to the Company’s provinces having been attained, I am now on my way back to resume my situation in the camp of Seend,hiya ; and as I carry with me a numerous train of servants, and a large quantity of supplies for the use of the Residency, I shall consequently travel sufficiently at my leisure to detail all the incidents of the march. After my arrival in camp, I propose to note down events as they arise, together with such observations as may occur to me, for your amusement. I must, however, premise two things: first, that you expect no political secrets, not merely because I have little opportunity of procuring authentic information on such topics, but because, if I had, you would derive no pleasure from reading a dry narrative of measures, the offspring of systematic meanness, bad faith and constitutional cunning. As the intrigues and common politics of a Mahratta Durbar are, however, always matters of public notoriety and discussion, I shall be able to lay before you enough of each to convey a tolerably correct idea of that policy and faith, which have become as proverbial in modern India, as those of Carthage were among the ancient Romans. Secondly, I must beg you always to bear in mind, that when an English gentle-<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">3</a></sup> man undertakes to give an account of Indian manners and habits of private life, he labours under many disadvantages. The obstacles which prevent our ever viewing the natives of India in their domestic circles are great and insuperable; such as the restrictions of caste on their side, rank and situation on ours, &amp;c. ‘We do not intermarry with them, as the Portuguese did; nor do we ever mix with them, in the common duties of social life on terms of equality. What knowledge we have acquired of their domestic arrangements has been gained chiefly by inquiry; and hence we are often led to describe customs and institutions unfavourably, because our own prejudices render us incompetent to feel their propriety, or correctly to judge of their effects. These observations apply more particularly to the Mahrattas, with whom neither we ourselves, nor our Indian fellow subjects, have little else than merely a political intercourse. As it is probable, therefore, that I may often view things in an imperfect light, or perhaps with a prejudiced eye, I shall confine myself as much as possible to plain matters of fact, and leave you to draw your own conclusions. These two provisos being made, I now proceed to my narrative.</p>
+<p>On the 2zoth inst. I marched from Agra to a small village named Kagarol, a distance of about fourteen miles; the country flat and open, and pretty well cultivated ; but with very few trees, except in the vicinity of three or four large villages which lay on either side of the road. I saw no tanks, nor any za/as or rivulets, which had water in them at this season; but several wells, from which alone the country seemed to be watered. About two miles from the cantonments at Agra are the ruins of a palace built by Kumul Khan, a nobleman of the Emperor Acbar’s court. The buildings are all of a fine red stone ; and some of them are still very perfect ; especially a spacious éow/ee, or well, surrounded by a handsome circular building consisting of two tiers of arches, in each of which a pair of bullocks used to be employed to draw the water. On the 21st I marched about fifteen miles to Sepou, a village belonging to the Rana of Dholpoor, situated on the bank of the river Parbuttee. The villagers pointed out to me the remains of a mud fort called Roshungurh, which, they said, was once a place of considerable strength. They were civil and attentive, and willingly supplied me with wood, straw, and such other necessaries as I required for the use of my little camp. On this day’s march I passed the boundary which separates the territories of the Company from those of the Rana of Dholpoor.</p>
+<p>On the 22nd I reached Baree, fourteen miles from Sepou, the second town, in point of consequence, in the Rana’s dominions. The streets are narrow; but many of the houses, which are built of the red stone found in the neighbourhood, are two stories high, and have a greater appearance of comfort than is usual in Indian habitations. The town is surrounded by gardens, and groves of mango and tamarind trees. The Rana sometimes resides here ; and has a good house within an inclosure, dignified with the appellation of the Fort, but which is nothing more than an open square space surrounded by a wall of red stone, and having round towers at each angle and centre. Baree has for many years been chiefly inhabited by Pithans ; and some handsome Moohumedan tombs are still to be seen in the environs. The country on this side of Sepou is nat so well cultivated as on the other ; neither did I] observe so many or so large villages. Provisions, however, are cheap for this part of the country ; wheat flour selling at eighteen seers, and gram, a grain with which we feed our cattle, at twenty-four seers for the rupee: a seer is very nearly two pounds. An officer of the Rana’s, who was himself at Dholpoor, waited upon me by desire of his master, and took care that I was plentifully supplied with every thing which I stood in need of. He informed me that an attack had been made upon the town a short time before by a party of plunderers in the service of Ram Pal and Bukhshee Goojnr, two notorious marauding chieftains; and that they had been beaten off, with some loss, but were still encamped in the neighbourhood. In the afternoon I rode out to see a hunting seat built by the Emperor Shah Jihan. It is situated in the midst of an extensive plain, about two miles from the town. The palace is built upon the borders of a fine piece of water, formed by strong embankments faced with stone, along the top of which runs a wide and well paved terrace. At three angles of the cmbankment are as many handsome pavilions, each containing a complete suite of apartments ; and on the northern bank is an enclosure, about a hundred and fifty yards square, which was formerly a garden surrounding the apartments allotted to the ladies. The whole of the buildings are faced with massy slabs of red stone, and are in very good repair.</p>
+<p>On the 23rd we had a tedious and disagreeable march of eighteen miles to Siree-Muttra ; the residence of a petty Raja, a tributary of the Rana of Dholpoor. The road lay over rocks of the red stone, so common in this part of the country, covered only in a few places by shallow strata of mould. Near a cluster of little hamlets I saw some spots cultivated with inferior kinds of grain, a little sugar cane, castor, and cotton: the rest of the country was a perfect desert. Siree-Muttra is a pretty large town, built ona naked rock of red stone; of which material all the houses are constructed: so that, at a little distance, it is not easy to distinguish that there is any town at all. The houses are mean, and the streets so narrow, that it was with difficulty my elephant passed through without injuring the roofs. The chief occupation of the inhabitants seemed to be working the red stone into slabs, with which the whole country around is covered in such abundance, that it was some time before I could find a spot to pitch my tent upon. The Raja was very civil, and gave immediate orders for furnishing me with whatever I required. In the afternoon he came to wait upon me, attended by his Deewan or minister, and a Wukeel or envoy, of the Rana’s. The Raja himself is a fat good-looking man, middle aged, and apparently not marked with any striking character: but his minister is a lively sensible old man, very inquisitive, and talked a great deal. He examined every thing about the tent ; and seemed particularly pleased with a printed book, which lay upon the table; an art of which he appeared to have had before no conception. It happened to contain a portrait of Marquis Wellesley, which I showed to him: he instantly inquired if it was he who beat the Mahrattas ; and when I told him it was, “it makes my heart quake to look at him,” cried he, and shut the book. ‘The Wukeel was going on a mission to Seend,hiya’s camp ; andthe main object of his visit to me was to ask permission to proceed under my protection. He had halted at Siree-Muttra for seven days, from a fear of falling in with the marauding chiefs: to one of whom, Bukhshee Goojur, he was particularly an object of hatred ; having been the adviser of his dismissal from the Rana’s service, and since placed in the very situation which the Bukhshee had filled. As I was aware of this, and had been informed that the Goojur was awaiting his arrival at Kiruolee, I did not at all relish the idea of this addition to my party. I told him, therefore, as politely as I could, that I should be most happy in his company; but as I had a large quantity of baggage, upwards of fifty camels and three elephants, and a numerous train of followers with me, and scarcely fifty Sipahees to protect them, it was important that I should become as little an object of jealousy to these people as possible ; and therefore I recommended that we should move separately, and that he should wait for a more favourable opportunity of prosecuting his journey. He acquiesced ; but seemed, I thought, still to harbour an idea of joining me at the next stage. You may judge in what estimation British soldiers are held here, when I tell you that this Wukeel, who wanted protection from my little detachment, had with him upwards of two hundred armed men. While my visitors stayed with me, they all expressed themselves in terms of high admiration of the prowess, humanity, and justice of the British Government; which alone, the Deewan said, seemed to understand and to practise the true art of ruling. Above all things they commended our having crushed the intolerable power of the Mahrattas ; and launched forth in unqualified praise of Lord Wellesley; whose character seems, amongst these rescued states, to have secured that veneration and esteem which-his splendid talents and distinguished services so eminently entitled him to.</p>
+<p>On the 24th the road was so bad, that I with difficulty reached a small village on the Siree-Muttra territory, a distance of only eight miles, where I encamped for the day; and had the satisfaction to find that the Wukeel had given up his intention of joining me. Yesterday I reached this place [Kiruolee], after a march of fourteen miles. Soon after we started in the morning it began to rain, and continued to do so throughout the remainder of the day: in consequence of which, and the badness of the road, I did not get to the ground till past one o'clock, wet to the skin, cold and tired. The baggage did not arrive till two hours after; and, as the tents were by that time completely wetted, the people fatigued, and the cattle jaded, I resolved to halt to-day. Our supplies did not come from the town till late in the evening; and altogether it was the most comfortless Christmas Day I ever passed. No people suffer more from cold and wet than the natives of India; at this season, they dress in clothes stuffed with cotton, and wrap themselves in shawls or quilts, according to their means. The poorer sort throw a coarse blanket over their shoulders, and, with their lower extremities always exposed, go about shivering and shaking in the most lamentable manner. They never dream of keeping themselves warm by exercise ; but cower round the embers of a few burnt sticks, with more eagerness than we crowd about a fire in the severest weather: and should a shower of rain chance to fall, it renders them absolutely helpless. I shall take the opportunity of a messenger’s going off to camp, to send this account of my journey thus far. Wishing you many happy returns of the season, and a much merrier Christmas than I am likely to pass,</p>
+<p>Tam,</p>
+<p>My dear brother,</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0036.jpg" alt="Page 36 of the scan: a picture, a plate or a page with little text." loading="lazy" width="444" height="749">
+<figcaption><strong>Scan page 36.</strong> Page 36 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 25–44 of the <a href="https://archive.org/details/cu31924024052973">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p29-1">
+<p>form part of every library of the smallest pretension, public or private.</p>
+<p>In the ninth letter the even madder follies of the Hohlee, the vernal festival of the Hindus, are fully detailed, while&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>The second Maratha War of 1803-4, in which General Wellesley defeated the armies of Sindhia and Raghuji HI. of Nagptr, and Venkaji, his brother, at Assaye (23rd Sept., 1803), and Argaum (28th Nov., 1803), in the south, while Lord Lake was victorious over Maratha armies at Delhi (14th March), and Laswari (ist Nov.) in the north. On the 14th Nov., 1804, General Fraser defeated ITolkar at Deeg, thus ending the campaign.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>“A Tiistory of the Mahrattas,” since published by Mr. Scott Waring. B. [‘‘ A History of the Mahrattas; to which is prefixed an Historical Sketch of the Deccan.” London, 1810. 4to.]&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="letter-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. LETTER II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. LETTER II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
