@@ -1,0 +1,577 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-history-2/rare-history-2/lib-ancientindiaits01weyegoog-text/the-study-of-sanskrit.html">
+<link rel="prev" href="publishers-note.html">
+<link rel="next" href="the-religion-of-the-veda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=55fce7ceba"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. THE STUDY OF SANSKRIT - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-the-study-of-sanskrit" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. THE STUDY OF SANSKRIT
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ancient India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANCIENT INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publishers-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHERS’ NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. THE STUDY OF SANSKRIT
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-study-of-sanskrit.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. THE STUDY OF SANSKRIT
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-study-of-sanskrit" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE STUDY OF SANSKRIT
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-religion-of-the-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE RELIGION OF THE VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-study-of-sanskrit" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE STUDY OF SANSKRIT
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-the-study-of-sanskrit">Chapter 1: THE STUDY OF SANSKRIT<a class="headerlink" href="#chapter-1-the-study-of-sanskrit" title="Permanent link">&para;</a></h1>
+<h2 id="11-the-study-of-sanskrit">1.1 THE STUDY OF SANSKRIT<a class="headerlink" href="#11-the-study-of-sanskrit" title="Permanent link">&para;</a></h2>
+<p>rise of a new branch of historical inquiry, the possibility of which preceding generations had barely or never thought of.</p>
+<p>Englishmen began the work ; soon it was taken up by other nations; and in the course of time, in a much greater degree than is the case with the study of hieroglyphic and cuneiform inscriptions, it has become ever more distinctly a branch of inquiry peculiarly German.</p>
+<p>The little band of workers who are busy in the workshops of this department of science, have not been accustomed to have the eyes of other men turned upon their doings—their successes and failures. But, in spite, nay, rather in consequence of this, it is right that an attempt should be made to invite even the most disinterested to an inspection of these places of industry, and to point out, piece by piece, the work, or at least part of the work, that has been done there.</p>
+<p>There still lies formless in the workshops of this department of inquiry many a block of unhewn stone, which perhaps will forever resist the shaping hand. But still, under the active chisel, many a form has become visible, from whose features distant times and the past life of a strange people look down upon usa people who are related to us, yet whose ways are so far removed in every respect from our ways.</p>
+<p>We shall first cast a glance at the beginning of Indian research toward the close of the last century. We shall trace the way in which the new science, after the first hasty survey of its territory, at once concentrated its efforts to a more profound investigation of its subject and advanced to an incomparably broader plane of study. We shall, above all, follow the difficult course pursued in the study of the Veda, the most important of the literary remains of ancient India, a production with which even the works of the oldest Buddhism are not to be compared in point of historical importance. Of the problems that this science encountered, its aspirations, and of the successes that attended its efforts in solving difficult questions, we may venture to give a description, or at least an outline.</p>
+<p>The first effective impulse to the study of Sanskrit and Sanskrit literature was given by Sir William Jones, who, in 1783, embarked for India to assume the post of Judge of the Supreme Court of Judicature at Fort William. The honor of having inaugurated a new era of philological inquiry, was heightened by the lustre and charm of personal character which this gifted and versatile man exerted upon his contemporaries. In prose and in verse Jones is extolled by his friends of both sexes as the phcenix of his time, “the most enlightened of the sons of men”—encomiums many of which a calmer and more distant observer would be inclined to modify. The correspondence and other memoranda of Jones, which exist in great abundance,* furnish the reader of to-day rather the picture of an indefatigable ‘and euphuistic dilettante, than that of an earnest investigator,—apart from the fact that he was alike greatly deficient in discernment and zeal.</p>
+<p>As a young man we find Jones engaged in reading and reproducing in English verse, the works of Persian and Arabian poets; occasionally also with glimpses into Chinese literature. Then, again, a project of his own, an heroic epic—a sort of new /neid, for which, and certainly with ingenuity enough, the Pheenician mythological deities were impressed into servicewas to celebrate the perfections of the English constitution. On the journey to India this man of thirty-seven sketched a catalogue of the works, which, God granting him life, he hoped to write after celebrated models. These models were carefully designated opposite the separate projects of the outline. By the side of this heroic epic (after the pattern of Homer), we find a history of the war with America (after the patterns of Thucydides and Polybius), a philosophical and historical dialogue (after the pattern of Plato), and other plans of similar works.</p>
+<p>With this feeling of omnipotent self-assurance, wholly untroubled with doubts, Jones was placed in India before the task of opening a way into the gigan-<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">1</a></sup> tic masses of an unknown literature, of a strange and beautiful poetry. He was as well qualified for the purpose (perhaps in a higher degree so) as many a more earnest and gifted scholar might have been.</p>
+<p>The situation of affairs which he found in India forced it upon the European rulers of the land as a duty, to acquaint themselves with the Sanskrit language and its literature. The rapid extension and at the same time the redoubled activity of the English rule made it inconceivable that the existence of the old indigenous civilization and literature of the nation could long remain ignored or merely superficially recognized.</p>
+<p>Preéminently did this necessity assert itself in the administration of justice, where the policy of the East India Company imperatively demanded that the natives should be suffered to retain as many of their laws and customs as it was possible to concede them. Already, in an act of parliament passed in 1772 in regard to the affairs of the company, a measure had been incorporated, at the suggestion of Warren Hastings, providing that Mohammedan and Indian lawyers should take part in court proceedings, in order to give effect to native laws and assist in the formulation of judgments. The dependence that thus resulted, of European judges upon the reliability or unreliability of Indian pandits, must have been trying indeed, to the conscientious jurist; for the assertions of Indian councillors as to the principles of the Law of inheritance, contract, etc., contained in the native books, were subject to no control.</p>
+<p>Warren Hastings, in order to obviate the difficulty, had a digest made by several Brahmanical jurisconsults from the old Sanskrit law books, and this was translated into English. The undertaking had but little success, principally because no European was to be found who could translate directly from the Sanskrit. A translation had first to be made from Sanskrit into Persian and from Persian again into English.* The necessity therefore of gaining direct access to the Sanskrit language was unquestionable. The undertaking was not an easy one, though it was still quite different from such apparently impossible feats of philological ingenuity as the deciphering of hieroglyphic and cuneiform inscriptions.</p>
+<p>The knowledge and likewise the use of Sanskrit in India had lived on in unbroken tradition.| There were countless pandits who knew Sanskrit as well as the scholars of the Middle Ages knew Latin, and who were eminently competent to teach the language. It was easy to overcome the opposing Brahmanical pre-judices. To become master, however, of the obstacles which emanated from the indescribably intricate and perverted grammatical system] of the Hindus, offered greater difficulties, which could only be overcome by patience and enthusiasm.</p>
+<p>Just at the first moments of this trouble came the arrival of Sir William Jones in India. Immediately he was the central figure. From him came the founding of the Asiatic Society; from him, the impulse to a new revision of the Hindu law of contract and inheri-<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">2</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">3</a></sup> tance, this time undertaken on a surer basis. He assembled about him competent Brahmans versed in Sanskrit. In the year 1790 he wrote: “Every day I talk Sanskrit with the pandits; I hope before I leave India to understand it as I understand Latin.”</p>
+<p>It was not now a question of research, but of acquisition, of study; that clear and satisfactory results might rapidly be acquired, and that a proper selection of noteworthy productions of the Hindu mind might be made and presented before the eyes of all. Jones translated the most delightful of all Hindu dramas, the story of the touching fate of the ascetic maiden, Sakuntala, who in the sylvan quiet of her retreat was seen and loved by the kingly hunter Dushjanta—a work, full of the most delicate sentiment, exhaling fragrance like the summer splendor of Indian Nature, and sung in the delicate rhythms of Kalidasa, of inspired eloquence. *</p>
+<p>Still more important than the version of Sakuntala was the publication of a second great work, which Jones translated, the Laws of Manu. It seemed as though a Lycurgus of a primitive oriental era had come to light; for this wonderful picture of a strange people’s life was ascribed to the remotest antiquity—a description of Brahmanical rule by the grace of Brahma, magnified and distorted by priestly pride, in which the people are nothing, the prince is little, the priest is everything. In the face of such an abruptly accumulated mass of unexpected revelations, respecting an an- *It was formerly thought, for reasons that have not withstood the assault of criticism, that Kalidasa flourished in the first century before Christ; it was the custom to compare him to the Roman poets of the Augustan era, whose contemporaries he in that event would about have been. In point of fact he must be assigned to an era several centuries later,—about the sixth century after Christ. cient civilization hitherto removed from all knowledge, how could one resist an attempt to give to that civilization and its language a place among known civilizations and languages? Wherever the eye turned weighty and pregnant suggestions offered themselves, and with them the temptation to let fancy stray in aimless sallies. What is more, Jones was in no wise the man to resist such a temptation. The vocabulary and the grammatical structure of Sanskrit convinced him that the ancient language of the Hindus was related to those of the Greeks, Romans, and Germans, that it must have been derived with them from acommon mother tongue.* But side by side with the conception of this incomparably suggestive idea, innumerable fanciful theories abound in the works of Jones, concerning the relationship of the primitive peoples, where everything was found to be in some way related to everything else. Now the Hindu tongue was identified with that of the Old Testament; now Hindu civilization was brought into connection with South American civilization. Buddha was said to be Woden; and the pyramids and sphinxes of Egypt were claimed to show the style of the same workmen who built the Hindu cave-temples and chiseled the ancient images of Buddha.</p>
+<p>Fortunately for the new study of Sanskrit, the continuation of the work begun by Jones fell to one of the most cautious and comprehensive observers of facts that have ever devoted their attention and talent to<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">4</a></sup> the study of oriental literatures. This was Henry Thomas Colebrooke (born 1765; went to India 1782), the most active in the active band of Indian administrative officers. He officiated now as an officer of the government, now again as a justice, then as diplomatist—a man well versed in Indian agriculture and Indian trade.. One can scarcely regard without astonishment the multitude of disclosures which, during the long period he devoted to Sanskrit, he was able to make from his incomparable collection of manuscripts. These to-day are among the principle treasures of the India Office Library. From the province of Indian poetry, Colebrooke, who well knew the limits of his own power, kept aloof. But in the literature of law, grammar, philosophy, and astronomy, he had a wide reading, which in scope may never again be reached. He it was who made the first comprehensive disclosure in regard to the literature of the Veda.</p>
+<p>Colebrooke’s investigations are poor in hypotheses; we may say he withheld too much from seeking to comprehend the historical genesis of the subjects with which he dealt. But he established the actual foundation of broad provinces of Hindu research; filled with wonder himself at the ever widening vistas of that literature which were now revealed to him, and awakening our just wonder by the sure and patient toil with which he sought to penetrate into those distant parts.</p>
+<p>While Colebrooke was at the height of his activity, interest in Hindu inquiry began to be awakened in a country which has done more than any other land to make of Hindu research a firm and well-established science—in Germany.</p>
+<p>For the discoveries of Jones and Colebrooke there could have been no more receptive soil than the Germany of that time, full of spirited interest in the old national poetry of all nations and occupied with the stirring movements rife in its own philosophy and literature. Apparently, indeed, the latter were closely allied to the spirit of the distant Hindu literature; for here too oriental romanticism and poetical thought sought no less boldly than the absolute philosophy of Germany, to penetrate to the primal and formless source of all forms. From the beginning, poets stood in the foremost ranks among the Sanskritists of Germany ; there were the two Schlegels and Friedrich Rickert, and beside these, careful and unassuming, the great founder of grammatical science, Franz Bopp.</p>
+<p>In the year 1808 appeared Friedrich Schlegel’s work, Ueber die Sprache und Weisheit der Inder (The Language and Learning of the Hindus). From what was known to him of Hindu poetry and speculation, and according to his own ideas of the laws and aims of the human mind, Schlegel, with warm and fanciful eloquence, drew a picture of India as a land of exalted primitive wisdom. Hindu religion and Hindu poetry he described as replete with exuberant power and light, in comparison with which even the noblest philosophy and poetry of Greece was but a feeble spark The time from which the masterpieces of the Hindus dated, appeared to him a distant, gigantic, primeval age of spiritual culture. There was the home of those earnest teachings, full of gloomy tragedy, of the soul’s migration, and of the dark fate which ordains for all beings their ways and their end:</p>
+<p>Obedient to this purpose set, they wander; from God to plants;</p>
+<p>Here, in the abborred world of existence, that ever moves to destruction.</p>
+<p>While Schlegel gave to the world this fanciful picture of Hindu wisdom, highly effective from its prophetic perspectives, but still wanting in sober truth, Bopp applied himself, more unassumingly, but with an incomparably deeper grasp and patient sagacity, to investigating the grammatical structure of Sanskrit; and, on the recognized fact of the relationship of this language with the Persian and the principal European tongues, to establishing the science of comparative grammar. In the year 1816 appeared his Conjugationssystem der Sanskritsprache in Vergleichung mit jenem der griechischen, lateinischen, persischen, und germanischen Sprache (Conjugational System of the Sanskrit Language in Comparison with that of the Greek, Latin, Persian, and Teutonic Languages).</p>
+<p>This was no longer merely an attempt to find isolated similarities in the sounds of the words of related languages, but an attempt to trace back not only uniformities but also differences to their fixed laws; and thus in the life and growth of these languages, as they sprang from a common root and evolved themselves into a rich complexity, to discover more and more the traces of a necessity dominated by definite principles.</p>
+<p>We can here only briefly touch upon the investigations made during the last seventy years, for which Bopp laid the foundation by the publication of his work. Rarely have such astonishing results been achieved by science as here. Elucidative of the early history of the languages of Homer and the old Italian monuments before they acquired the form in which we now find them written, the most unexpected witnesses were brought to give testimony; namely, the languages of the Hindus, the Germans, the Slavs, and the Celts. Of these related tongues, the one sheds light upon the obscure features of the others, just as natural history explains the stunted organs of some animals by pointing out the same organs in their original, perfect form, in other animals.</p>
+<p>The picture of the mother tongue, whose filial descendants are the languages of our linguistic family, was no longer seen in merely vague or doubtful features. The laws under whose dominion the system of sounds and forms in the separate derived languages have been developed from the mother tongue, are being ascertained ever more fully and formulated ever more sharply.</p>
+<p>From the very beginning the essential instrument, yes, the very foundation of this investigation, was the Sanskrit language. In the beginning, faith in the primitiveness of Sanskrit in comparison with the related languages was too strong. During the last few years, however, this erroneous conception has been fully rectified; and this in itself is a decided step in advance. We know now that the apparently simpler and clearer state of Sanskrit in sounds and forms is in many respects less primitive than the complicated relations of other languages, ¢. g., the Greek; and that we must often set out from these languages rather than from the Sanskrit, in order to make possible the explanation of Sanskrit forms. Thus Sanskrit now receives back the light which it has furnished for the historical understanding of the European languages.*<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">5</a></sup></p>
+<p>I must not attempt to follow in detail the course which the science of comparative grammar, apart from its connection with Hindu research, has taken. While the two branches of the study were rapidly advanced by Germans particularly, and likewise in France by the sagacious Burnouf, new material kept pouring in from India no less rapidly. In two countries on the outskirts of Indian civilization, in the Himalayan valleys of Nepal, and in Ceylon, the sacred literature of the Buddhists, which had disappeared in India proper, was brought to light in two collections, one in Sanskrit and one in the popular dialect Pali. The ingenuity of Prinseps succeeded in deciphering the oldest Indian written characters on inscriptions and coins. In Calcutta was undertaken and completed in the Thirties the publication of the Mahabharata, a gigantic heroic poem of almost a hundred thousand couplets, in whose vast cantos with their labyrinth of episodes and sub-episodes many generations of poets have brought together legends of the heroes and days of the olden time, of their struggles and flagellations.</p>
+<p>The sum and substance of all this newly-acquired knowledge has been incorporated in the great work of a Norwegian, who became, in Germany, a German—in the Indische Alterthumskunde (Hindu Antiquities) of Christian Lassen.</p>
+<p>Lassen did not belong to the great pioneers of science, like Bopp. It must also be said that often that sagacity of philological thought is wanting in him, which sheds light on questions even where it affords no definite solution of them. And, indeed, was it not a herculean undertaking, a work like that of the Danaides, to explore the older periods of the Hindu past when, as the chief sources of information, one was solely limited to the great epic, and the law book of Manu? Even a surer critical power than Lassen possessed could not have discovered much of history in the nebulous confusion of legends, in the invented series of kings in Mahabharata, and in that colorless uniformity which the style of the Hindu Virgils spreads unchangeably over the enormous periods of time of which they assume to inform us. In spite of this, Lassen’s Antiguities—the work of tireless diligence and rare learning—stands as a landmark in the history of Hindu investigations, uniting all the results of past time, and pointing out anew, by the very things in which it is lacking, still untried undertakings.</p>
+<p>Just at this time, however, when the first volume of Lassen’s work, treating of the earliest periods, appeared, came the beginning of a movement which has severed the development of Hindu studies into two parts. New personalities appeared upon the scene and pushed to the front a new series of problems, for the solution of which an apparently inexhaustible, and to this day, in a certain sense, a still inexhaustible supply of freshly acquired material was offered. This was the most important acquisition that has ever been added to our knowledge of the world’s literature through any one branch of oriental inquiry—the acquisition of the Veda for science.</p>
+<p>ConsIDERING the circumstances, this acquisition of the Veda for science can hardly be accounted a discovery. The existence and position in Hindu literature of this great work, had long been known. At every step the writings that had previously been brought to light, pointed to the Veda as the source from which all proceeded—even more strikingly than in the literature of Greece, we are led back, at every turn, to the poems of Homer. Manuscripts of the Vedic texts, moreover, were to be found, not only in India; they had long been possessed in great numbers by the libraries of Europe. But an attempt had scarcely, if at all, been made to lay hold of these and see if in the unmeasurable chaos of this mass of writings a firm ground for science could not be acquired.</p>
+<p>The Sanskrit of the great epic poems, or of Kalidasa, was understood well enough; but of the dialect in which the most important parts of the Veda were written, no more was known than one familiar with the French of to-day would know of the language of the Troubadours. Without going deeply into the study it was easy to discern its inherent difficulties from the ‘unwonted singularity of the text and its strange contents, which, in part at least, were extremely complicated, and often involved in a maze of minor details. Would an earnest explorer of this territory, even in case he succeeded, be rewarded for his pains?</p>
+<p>It was a band of young German scholars who bent their energies to this work. Most of them are, or were till very lately, among us—Max Miller, Roth, and Weber. Two others, whose names should not be omitted here, Adalbert Kuhn and Benfey, died some years ago. There was no need of undertaking great expeditions, such as were those that set out for the investigation of Egyptian and Babylonian antiquity. Those monuments in whose colossal and strange forms fragments of a primeval age meet the eye, were wanting in India. The knowledge which was to be acquired was not contained in inscriptions, but in manuscripts.* Our scholars repaired to London for a greater or less length of time, and the work was begun among the store of manuscripts possessed by the East India House.</p>
+<p>There was no lack of confidence. ‘It would be a disgrace,” wrote Roth, ‘‘to the criticism and the ingenuity of our century which has deciphered the stone inscriptions of the Persian kings and the books of Zoroaster, if it did not succeed in reading in this enormous literature the intellectual history of the Hindu nation.”</p>
+<p>Much that Roth expected has been accomplished or is on the way towards accomplishment. Of much that was hoped for at that time, we can now say that it was unattainable, and understand why. What has<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">6</a></sup> been attained, however, has given to the picture, which science formed of Hindu antiquity, an entirely different aspect. Unbounded in extent, this picture formerly seemed to lose itself in the nebulous depths of an immeasurable past. Now, determinate limits have been found, and the remotest initial point has been discovered for verifiable history. Authentic sources were disclosed, leading to the earliest age of Hindu civilization, from which, and regarding which, historical testimony in the usual sense of the word became accessible ; and instead of the twilight, peopled with uncertain, shadowy giants, in which the epic poems made those times appear, the Veda opened to us a reality which we may hope to understand. Or, if in many instances, instead of the hoped for forms, it has afforded the eye but an empty space, even this was a step in advance. For then it was at least shown that the knowledge which was sought was not to be had; and that which had been given as such, had disclosed itself as an imaginative picture born of the caprice of a later legend-maker.</p>
+<p>The literature of epic poetry, apparently, could no longer lay claim to an incalculable antiquity ; it sank back into a sort of Middle Ages, behind which the newly discovered, real antiquity loomed forth, studding the horizon of historical knowledge with significant forms. We shall now see how the task of understanding the Veda was accomplished, and shall describe at the same time what it was that had thus been acquired. We have here a newly disclosed literature of venerable antiquity, rich in marks of earnest effort, logicaliy developed in sharply, nay rigidly, characterized forms ; we have a newly discovered piece of history, forming the historical—or shall we say unhistorical?—beginnings of a people related to us by race, who at an early day set out in paths distinctly removed from the ways of all other peoples, and created their own strange forms of existence, bearing in them the germs of the misfortunes they have suffered.</p>
+<p>By what means did we succeed in understanding the Veda?</p>
+<p>Almost all the more important parts of the Vedic literature—for the Veda, like the Bible, is not a separate text, but a literature with wide ramificationsare preserved in numerous, and, for the most part, relatively modern manuscripts. Only rarely are they older than a few centuries; since in the destructive climate of India it could not be otherwise. The texts, however, of these later manuscripts descend from remote antiquity.</p>
+<p>Before they came to be written in ¢he present manuscripts, or written in manuscript -form at all, they encountered, in the course of great periods of time, many and manifold misfortunes. It is the task of the philological inquirer to ascertain the character of these events—to determine the genetic history of the texts. It may be said that these texts in the shape they have been transmitted to us, resemble paintings by old masters, which bear unmistakable traces of alternate injuries and attempted restorations by competent and incompetent hands. What we want to know, so far ag it lies in our power, is the form and general character in which they originally existed.</p>
+<p>The period to which the origin of the old Vedic poems belongs, we cannot assign in years, nor yet in centuries. But. we know that these poems existed, when there was not a city in India, but only hamlets and castles; when the names of the powerful tribes which at a later time assumed the first rank among the nations of India were not even mentioned, no more so than in the Germany which Tacitus described were mentioned the names of Franks and Bavarians. It was the period of migrations, of endless, turbulent feuds among small unsettled tribes with their nobles and priests; people fought for pastures, and cows, and arable land. It was the period of conflict between the fair-skinned immigrants, who called themselves Arya, and the natives, the “dark people,” the “unbelievers that propitate not the Gods.”</p>
+<p>As yet the thought and belief of the Hindus did not seek the divine in those formless depths in which later ages conceived the idea of the eternal and hidden Brahma. Wherever in nature the brightest pictures met the eye and the mightiest tones struck the ear, there were their Gods—the luminous arch of heaven, the red hues of dawn, the thundering storm-god and his followers, the winds. The Vedic Aryans had not yet reached their later abode on the two powerful sister streams, the Ganges and the Yumna; the Sindhu (Indus) was still for them the “Mother Stream,” of which one of the oldest poets of the Rig Veda says : *</p>
+<p>‘* From earth along the reach of Heaven riseth the sound;</p>
+<p>Ceaseless the roar of her waters, the bright one.</p>
+<p>As floods of thundering rain, poured from the darkened cloud-bosom,</p>
+<p>So rushes the Sindu, like the steer, the bellowing one.” The poetry of the Rig Veda dates from the time of those wanderings and struggles that took place on the Indus and its tributary streams. Certain families exercised the functions of priestly offices, and<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">7</a></sup> possessed the acquisitions of an artificially connected speech together with a simple form of chant using but few tones. These families created Vedic poetry, and transmitted the art to their posterity. The songs of the Rig Veda, which are almost all sacrificial songs, were not really what we call popular poetry. We do not hear in them the language that pours forth from thesoul of a nation, as it communes in poetical rhythm with itself. It was a poetry that wanted mainly the proper hearers—the masses of the people who spoke through the mouth of the poet. Their hearers were God Agni, God Indra, or Goddess Dawn ; and the poet was not he whom the passionate impulses of his own soul or his own love of song and legend impelled to sing, but he was mainly one who belonged to a poet-familyone of the families of men who in the course of time became united as a caste and erected ever more insuperable barriers between their sacred existence and the profane reality of daily life. For the gods such a poet only “could frame a worthy poem, as an experienced, skillful wheelwright makes a wagon,”—a poem which would be rewarded by the rich princely lords of the sacrifice, with steeds and kine, with golden ornaments and female slaves from the spoils of war. “Thy blessing,” says a Vedic poet to a God,*<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">8</a></sup> shapes, was established at an early day beside the real world. This was the place of sacrifice with its three sacred fires and the schools in which the virtuosos of the sacrificial art were educated—a sphere of strangest activity and the playground of a subtle, empty mummery, whose enervating power over the Spirit of an entire nation we can scarcely comprehend in its full extent. The poetry of the Rig Veda shows us this process of disease at an early stage; but it is there, and much of that which constitutes the essence of the Rig Veda, is rooted in it.</p>
+<p>In the foreground stands the sacrifice, and throughout, only the sacrifice. ‘By sacrifice the Gods made sacrifice ; these regulations were the first,’’ it is said in a verse which is thrice repeated in the Rig Veda. The praise of the God for whom the sacrificial offerings were intended, his power, his victories, and the prayers for possessions which were hoped for in return for human offerings—the prosperity of flocks and posterity, long life, destruction of enemies, the hated and the godless—such is the subject-matter of the multitudinous repetitions that recur throughout the hymns of the Rig Veda. Still, among these verse-making sacrificers there was not an utter absence of real poets. And thus among the stereotyped implorations and songs of praise we find here and there a great and beautiful picture—the wonder of the poet’s soul at the bright marvels of nature or the deep expression of an earnest inner life. A poet from the priestly family of the Bharadvajas sings of the goddess Ushas, the dawn: * *The Indian word Ushas is related to the Greek Eos, the Latin Aurora.</p>
+<p>“We see thee, thou lovely one; far, far, thou shinest.</p>
+<p>To heaven's heights thy brilliant light-beams dart.</p>
+<p>In beauteous splendor shimmering, unveilest thou thy bosom,</p>
+<p>Radiant with h "s sheen, celestial queen of dawn!</p>
+<p>“ The red bulls draw their chariot,</p>
+<p>Where in thy splendor thou o’erspread’st the heavens;</p>
+<p>Thou drivest away night; as a hero, a bow-man,</p>
+<p>As a swift charioteer frighteneth his enemies.</p>
+<p>“ A beautiful path has been made for thee in the mountain.</p>
+<p>Thou unconquerable one, thou risest from out the waters.</p>
+<p>So bring thou us treasures to revive us on</p>
+<p>Our further course, queenly daughter of heaven.”"* Another poet sings of Parjanya, the rain God: f</p>
+<p>“* Like the driver who forward whips his steeds,</p>
+<p>So he urges onward his gers, the cloud</p>
+<p>From afar the thunder-tone of the lion arises</p>
+<p>When the God makes rain pour from the clouds.</p>
+<p>“ Parjanya’s lightnings dart ; the winds blow;</p>
+<p>The floods pour from heaven ; up spring grass and plants,</p>
+<p>To all that lives and moves a quickening is imparted,</p>
+<p>When the God scatters his seeds on the earth.</p>
+<p>*¢ At his command the earth bows deeply down;</p>
+<p>At his command hoofed creatures come to life;</p>
+<p>At his command bloom forth the bright flowers</p>
+<p>May Parjanya grant us strong defence !</p>
+<p>* A flood of rain hast thou sent ; now cease;</p>
+<p>Thou didst make penetrable the desert wastes.</p>
+<p>For us thou hast caused plants to grow for food,</p>
+<p>And the prayer of men thou hast fulfilled.”</p>
+<p>But we must turn from the description of Vedic poetry to examine the fortune that this production encountered on its way from distant antiquity to the present time, from the sacrificial places on the Indus to the workshops of the English and German philologists. Here a conspicious fact is to be dwelt upon,<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">9</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">10</a></sup> which belongs to the strangest phenomena of Indian history, so rich in strange events. The hymns of the Rig Veda, as well as the hymns of the other Vedas, have been composed, collected, and transmitted to succeeding ages. ‘There has been incorporated in them a very large sacerdotal prose literature, developed throughout the older and later divisions, and treating of the art and symbolism of sacrifice. There have also arisen heretical sects, like the Buddhists, who denied the authority of the Veda, and instead of its teachings reverenced as a sacred text the code of ordinances proclaimed by Buddha. And all this has taken place without the art of writing.</p>
+<p>In the Vedic ages writing was not known. At the time when Buddhism arose it was indeed known—the Indians probably learned to write from Semites—but it was used only for inditing short communications in practical life, not for writing books. We have very sure and characteristic information as to the ré6le which the art of writing played, or rather did not play, in the church life of the Buddhists at a comparatively late age, say about 400 B.C. The sacred text of this sect affords a picture, executed even in its minutest features, of life in the houses and parks which the brethren inhabited. We can see the Buddhist monks pursue their daily life from morning to night ; we can see them in their wanderings and during their rest, in solitude and in intercourse with other monks, or laymen ; we know the equipment of the places occupied by them, their furniture, and the contents of their store-rooms. But nowhere do we hear that they read their sacred texts or copied them ; nowhere, that in the dwellings of the monks such things as writing utensils or manuscripts were found.</p>
+<p>The memory of the spiritual brethren, “rich in hearing,”—what we to-day call a well-read man was then called one rich in hearing,—took the place of a cloister library; and if the knowledge of some indispensable text,—as, ¢. g., the formula of confession which had to be recited at the full and new moon in the assembly of the brethren,—was in danger of being lost among a body of priests, they acted on the dictum laid down in an old Buddhistic ordinance: “ By these monks a monk shall immediately be sent to a neighboring parish. He must be thus instructed : ‘Go, Brother, and when thou hast learned by heart the formula of confession, the complete one or the abreviated one, come back to us.’”</p>
+<p>It must be admitted that under such circumstances all the conditions for the existence of books, and the relations between books and reader—if it be allowed me for the sake of brevity to use these expressions—must have been of a very different nature than in an age of writing or one of printing. A book could then exist only on condition that a body of men existed among whom it was taught and learned and transmitted from generation to generation. A book could be known only at the price of learning it by heart, or of having some one at hand who had thus learned it. Texts of a content which only claimed a passing notice, could not as a rule exist. This was fatal for historical writing and generally speaking for all profane literature. Above all, the existing texts were subjected to the disfigurements that errors of memory, carelessness, or attempts at improvement on the part of the transmitters must have imported into them.</p>
+<p>Under conditions such as have been described above, the poetry of the Rig Veda has been handed down from generation to generation through many centuries. Separate poems were brought into the collection in the course of oral compilation and transmission. The collection was re-corrected on repeated occasions and was brought to greater completeness; again only by oral compilation and transmission. It is conceivable enough that thus the original structure yes, even the existence itself of special hymns was often injured, effaced, or destroyed. Remodeling destroyed their form. The lines of division between hymns standing side by side would often be forgotten and numbers of them would be merged into an apparent unity. Modern, and easily intelligible terms drove out the obsolete phrases and the ancient wordforms—often the most valuable remains for the investigator, whom they help to explain the history of the language, just as the scientist deduces from fossil remains the history of organic life.</p>
+<p>Especially fatal was it for the old and true form of the Vedic hymns that they have been stretched upon the Procrustean bed of grammatical analysis. Earlier and more strongly than in any other nation of antiquity, was interest and pleasure taken in India in scientifically dissecting language. Closely examining the separate sounds of speech and their underlying modifications, they employed exceptional ingenuity and discrimination in constructing a system from which, when it became known in Europe, the science of our century found ample reason to learn much that was marvellous. The ingenuity and penetration of the students of Vedic literature has been burdened like a curse with that genuinely Hindu trait, subtlety; the joy—which at times seems to border on maliciousness—of stretching and forcing things into an artistic garment, of building up labyrinths of fine points, in whose involved courses the skilled and cunning student ostentatiously thought himself able to find his way. Thus, in this grammatical science, understanding and misunderstanding of the real truth are mingled in inexplicable confusion. That under the hands of such linguistic theorists the precious wealth of the old Vedic hymns has not remained inviolate, is easily comprehended. In some cases, isolated details of the traditions of prior epochs were caught and clung to with felicitous acumen ; in others, no hesitation was had in wiping out of existence entire domains of old and genuine phenomena to suit half-correct theories, so that the most patient ingenuity of modern science will only be able to restore in part what has been lost.</p>
+<p>Finally, however, the caprice under which the hymns of the old singers must have suffered, had its end. The more people accustomed themselves to see in these poems not merely beautiful and efficacious prayers but a sacred revelation of the divine, the higher did their transmitted form—even when this is, or seems to be, of necessity, so irregular—rise in the respect of theologians, and the more careful must they have been to describe and preserve this form with all its dissimilarities.</p>
+<p>We possess a remarkable work—it is composed in verse like many Hindu treatises and hand-books—in which a grammarian, Caunaka, who must probably be placed about the time 400 B. C., has given a deep and unusually well-planned survey of the vocal peculiarities of the Rig Veda text. The study of Caunaka’s work affords us the proof that from that time on the Vedic hymns, protected by the united care of grammatical and religious respect for letters, have suffered no further appreciable corruptions. The most important manuscripts of the Rig Veda which we know, may be two thousand years later than this hand-book of Caunaka’s, but they bear all tests in a remarkable way if we compare them with it.</p>
+<p>The Rig Veda, indeed, which that Hindu scholar found, was not unlike a ruin. And it was hardly possible by the help of Hindu scholarship to transmit it to posterity in a better condition than it was received But still the conscientious diligence of the Hindu linguists and divines accomplished something: for the last two thousand years it has preserved these venerable fragments from the dangers of further decay. They lie there, untouched, just as they were in the days of Caunaka. And the investigation of our day, which has already succeeded in bringing forth from many a field of ruins the living features of a by-gone existence, is at work among them, now with the bold grasp of confident divination, now in the quiet uniformity of slowly advancing deliberation, to deduce whatever it may of the real forms of those old priestly poems.</p>
+<p>III.</p>
+<p>WE may say, that the greatest undertakings planned and the most important results achieved in the field of Sanskrit research, are linked with the names of German investigators. If we add that this could not easily be otherwise, it is not from national vanity; we should but express the actual facts of the case, based upon the development of the science. It was natural that the first movements toward the founding of Hindu research, the first attempts to grasp the vastly accumulated material and find provisional forms for it, should have been the work of Englishmen, men who spent a good part of their lives in India, and were there brought in constant contact with native Sanskrit scholars. But not less natural was it that the honor of instituting further progress and gaining a deeper insight should be accorded to Germans. The two fields of knowledge by which, especially, life and power were imparted to Hindu investigations were and are essentially German. These are comparative grammar, which we may say was founded by Bopp, and that profound and potent science, or perhaps more correctly expressed art, of philology, which was practiced by Gottfried Hermann, and likewise by Karl Lachmann, a man imbued with the proud spirit of Lessing, full of acute and purposeful ability, exact and truthful in small matters as in great. Representatives of this philology, moved to antipathy by many characteristic features of the Hindu spirit, and not the least influenced by the assertion that Latin and Greek grammar has this or that to learn from the Sanskrit, might meet the new science of India with reserve or more than reserve. Still this could in no wise alter the truth that the study of Hindu texts, the investigation of Hindu literary remains, could be learned from no better teachers than from those masters who had succeeded in improving and interpreting the classical texts with unerring certainty and excellence of method.</p>
+<p>It was a Leipsic disciple of Hermann and Haupt who, at the instigation of Burnouf, in 1845, in Paris, conceived the plan of publishing the Rig Veda with the commentary of its Hindu expounder, the abbot Sayana, who flourished in the 14th century after Christ. This was the great work of Max Miller, the first of of those fundamental undertakings on which Vedic philology rests. It was necessary above all to know how the Brahmins themselves translated the hymns of their forefathers, which were preserved in the Rig Veda, from the Vedic language into current Sanskrit, and how they solved the problems which the grammar of the Veda presented, by the means their own grammatical system offers. Herein lay the indispensable foundation of all further investigation. It was necessary to weigh the Hindu ¢raditions concerning the explanation of the Veda, which erred in underestimation as well as overestimation, and to test the consequences of both errors, in order finally to learn the art of scientifically estimating them. This constitutes the great importance of Max Miller’s work extending through a quarter of a century (1849-1874). To complete was easy, but to begin was exceedingly difficult; for most of the grammatical and theological texts which formed the basis for Sayana’s deductions, were, when Max Miller began the work, books sealed with seven seals.</p>
+<p>A few years after the first volume of Max Miiller’s Rig Veda appeared, two other scholars united in a work of still greater magnitude. It has long since become to all Sanskritists the most indispensable tool for their labors. I refer to the Sanskrit dictionary, compiled under the commission of the Academy of St. Petersburg, Russia, by Roth and Boéhtlingk. It was intended to make a dictionary for a language the greatest and most important part of whose texts were still not in print. The work was similar to that which the Grimm Brothers began at the same time for the German language. Roth undertook the Vedic literature, the foundation of the whole; Béhtlingk the later periods. Friendly investigators, and especially Weber, helped them by bringing into use the known and accessible texts or manuscripts that were serviceable to them. The most important thing was, that the Veda had now for the first time—setting aside a few previous studies—to be gone through with a view to lexicography. The explanations which the Hindus themselves were wont to give of the words of the Vedic language were regarded as a valuable aid for understanding it. But the matter did not rest here. “We do not hold it,” said the two compilers in their preface, “to be our task to acquire that understanding of the Veda which was current in India some centuries ago; but we seek the sense which the poets themselves gave to their hymns and maxims.” They undertook “to get at the sense from the texts themselves, by collating all the passages related in word or meaning.” In this way they hoped to re-establish the meaning of each word, notas a colorless conception, but in its individuality and therefore in its strength and beauty. The Veda was thus to re-acquire its living sense, the full wealth of its expression. The thought of the earliest antiquity was to appear to us in new forms full of life and reality.</p>
+<p>The execution of this work, carried on with tenacious industry and brilliant success for four and twenty years (1852-1875), did not fall short of the magnitude of the plan originally conceived. In minor points we find it easy to point out numerous deficiencies and errors. The two compilers well knew that without that spirit of boldness which does not stand in fear of unavoidable errors, it were better never to undertake their task. In face, however, of the great value of that which they have accomplished, all faults sink into insignificance.</p>
+<p>What a chasm separates their work from that of their predecessor, Wilson! * In Wilson’s work there is little more than a fair enumeration of the meanings which Hindu traditions assigned to the words ; for his dictionary the Veda scarcely exists, if it does so at all. Here in the work of Roth and Bohtlingk on the other hand, is brought to light the immense wealth, replete with oriental splendor, of the richest of all languages; the history of each word, and likewise the fortunes that have befallen it in the different periods of the literature and have determined its meaning, are brought before our eyes. The difference between the two great periods in which the development of Hindu research falls, could not be incorporated more clearly than in these two dictionaries. In the one instance are found the beginnings, which English science, resting immediately on the shoulders of the Indian pandits, has made; in the other is the continuation of English work conducted by strict philological methods to a breadth and depth incomparably beyond those beginnings, and at the head of this undertaking stand German scholars.</p>
+<p>To Miller’s great edition of the Rig Veda and to the St. Petersburg Dictionary further investigations have been added in great abundance, and these have more and more extended the limits of our knowledge of the Veda. Already a new generation of laborers have taken their places beside the original pioneers in these once so impassable regions. As a whole, or in its separate parts, the Rig Veda has been repeatedly *Wilson’s dictionary appeared in 1819; a second edition in 1832. translated. Its stock of words and inflections has been studied and overhauled from ever new points of view and with ever new questions in mind. To many a picturesque word of the strong, harsh Vedic language its full weight has thus been given back.</p>
+<p>The principles and practices according to which the old collectors and revisers of the Veda text proceeded, are now being examined by us with a view to being able to determine what came into their hands as tradition and what they themselves imported into the traditions. The readings of the passages quoted from the Rig Veda in the other Vedas are being collected, in order to trace in them the remains of the genuine and oldest textual form. The religion and mythology of the Veda have been described ; the national life of the Vedic tribes has been portrayed in all its phases. The texts afford the data for sucha portraiture of these features that it has justly been said that the description given surpasses in clearness and accuracy Tacitus’s account of the national life of the Germans.* Finally an attempt has been madeor rather an attempt will have to be made, for even at this time the work is in its beginnings—to discover amid the masses of Vedic prayers and sacrificial hymns something which must be an especially welcome find to scientific curiosity—the beginning of the Indian Epic.t</p>
+<p>There could be no doubt that in so poetical a period the pleasure of romancing produced abundant fruit. Short narratives, short hymns must then have<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">11</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">12</a></sup> existed, enclosed, as it were, in narrow frames. Thus, in general, are the beginnings of epic poetry shaped, before poetic ability rises and ventures to narrate in wider scope and with more complicated structure the fate of men and heroes. It seemed, however, as though those beginnings of the Indian epic were lost. But they were preserved, though to be sure in a peculiarly fragmentary form. In the Rig Veda there is many a medley of apparently disconnected verses in which we have thought to discover the accumulated sweepings of poetic workshops. In fact we have here the fragmentary remains of epic narratives. These verses were once inserted in a prose framework ; the narrative part of the Epic being in prose, and the speeches and counter-speeches in verse, just as, often, in Grimm’s fairy-tales when the poor daughter of the king or the powerful dwarf has to speak an especially weighty or touching word, a rhyme or two appears.</p>
+<p>Now, only the verses were memorized in their fixed original form by the Vedic tale-tellers. The prose, each new narrator would render with fresh words ; until finally its original subject-matter fell into almost total oblivion, and the verses alone survived, appearing sometimes as a series of dialogues sufficiently long and full of meaning to enable us to gain an understanding of the whole, and then again as unrecognizable fragments no more admitting an inference as to their proper place and connection in the story of which they form a part than—to keep the same comparison—a couple of rhymes in one of Grimm’s fairy-tales would enable us to restore the whole tale.</p>
+<p>It may be permitted for the sake of making clear what has been said, tocite here a passage from one of those old narratives whose connection, at Ieast as a whole, may be conjecturally determined.* The scene is between gods and demons, its subject is the great battle which was fought in heaven, the thunder fight, which for the strife-loving spirit of that age was the pattern of their own victories. Vritra, the envious fiend, kept the waters of the clouds in captivity, that they might not pour down upon the earth; but God. Indra smote the demon with his thunderbolt and let the liberated waters flow. Indra—this must have been said in the lost prose introduction to the narrative—felt, as he entered the battle, too weak for his terrible opponent. The gods, faint-hearted, withdrew from his side. Only one offered himself as an ally, Vayu (the wind),{ the swiftest of the gods, but he demanded as a reward for his fidelity, part of the sacrificial draught of Soma, which men offer to Indra. Vayu speaks:</p>
+<p>“Tis I. Icome to thee the foremost, as is meet;</p>
+<p>Behind me march in full array, the Gods.</p>
+<p>Givest thou me, O Indra, but a share of sacrifice,</p>
+<p>And thou shalt do, with my alliance, valiant deeds of might.” Indra accepted the alliance</p>
+<p>“ Of the honied draught I give thee the first portion;</p>
+<p>Thine shall it be; for thee shall be pressed the Soma.</p>
+<p>Thou shalt stand as friend at my right hand;</p>
+<p>Then shall we slay the serried hosts of our foe."</p>
+<p>Then a new person appears, a human singer. We know not whether a definite one among the great saints of that early time, the prophets of the later generation of singers, was thought of or not. He wished to praise Indra ; but can Indra now be praised? The hostile demon is not yet conquered ; doubts as to<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">13</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">14</a></sup> Indra and his might come to the singer. He says to his people</p>
+<p>‘* A song of praise bring ye who long for a blessing,</p>
+<p>If truth be truth, sing ye the praise of Indra.”</p>
+<p>“ There is no Indra," then said many a one,</p>
+<p>“Who saw him? Who is he whom we shall praise ?””</p>
+<p>Then Indra himself gives answer to the weakhearted</p>
+<p>“ Here stand I before thee, look hither, O Singer</p>
+<p>In lofty strength I tower above all beings.</p>
+<p>The laws of sacred order make me strong;</p>
+<p>I, the smiter, smite the worlds.”</p>
+<p>The confidence of the pious in their God is restored, his hymn of praise is sounded. And now Indra enters the conflict. The falcon has brought him the Soma, and in the intoxication of the ambrosial. drink, the victorious one hurls his thunderbolt at the demon. Like a tree smitten by lightning, falls the enemy. Now the waters may flow forth from their prisons</p>
+<p>“* Now hasten forth! Scatter thyself freely!</p>
+<p>He who detained thee is no more.</p>
+<p>Deep into the side of Vitra has been hurled</p>
+<p>The dreaded thunderbolt of Indra.</p>
+<p>“ Swift as thought sped the Falcon along;</p>
+<p>Pierced into the citadel, the brazen.</p>
+<p>And up to heaven, to the thunderer,</p>
+<p>The soaring falcon bore the Soma.</p>
+<p>“In the sea the thunderbolt rests,</p>
+<p>Deep engulfed in the watery billows.</p>
+<p>The flowing and ever- waters</p>
+<p>To him bring generous gifts.”</p>
+<p>I pass over the difficult conclusion of the poemthe creation of language by Indra after the battle with Vitra. One fourth of the languages that exist on earth, Indra formed into clear and intelligible speech; these are the languages of men. The other three fourths, however, have remained indistinct and incomprehensible ; these are the languages that quadrupeds and birds and all insects speak.</p>
+<p>This is one of the early narratives of the Hindus concerning the deeds of their gods and heroes. We must not endeavor here, to restore the lost portions written in prose which served to connect the strophes. To make the modern reader clear as to the connection ' of the verses, another method of expression must be chosen than that peculiar to the narrators of the Vedic epoch. As it appears, they were content with recounting the necessary facts, or rather with recalling them to their hearers, in short and scanty sentences.</p>
+<p>The verses set in the narrative are not wanting, however, in flights of poetic eloquence—as the poem of Indra’s battle will have shown. Without the finer shades of human soul-life, it is true, yet in earnest simple greatness, like mountains or old gigantic trees, the heroic figures of these ancient sagas stand forth. What takes place among them is similar, nay more than similar, to that which takes place in nature. For as yet the primitive zatura/ significance of those gods has hardly been veiled by the human vesture which they wear, and in the narratives of their deeds the great pictures of nature’s life with its wonders and terrors are everywhere present. The duty of bringing together and interpreting such fragments of this most ancient Epic activity, Vedic investigators must reckon among their most fruitful though perhaps not their easiest tasks.</p>
+<p>Art this stage of our inquiry, the question arises, What do we know of the history of India in the age which produced the Vedas? Where does the possibility here begin of fixing events chronologically ? In that part of the province of history in which this precision is lacking, can any determinate lines of another sort be drawn ?</p>
+<p>Of a history of ancient India in the sense in which we speak of the history of Rome, or in the manner in which the history of the Israelitic nation is recounted in the Old Testament, the Vedas afford us no testimony. A succession of events clearly united with one another, the presence of energetic personalities, whose aspirations and achievements we can understand, momentous struggles for the institution and security of civil government—these are things of which nothing is told to us. We may add that these are things which seem to have existed in Ancient India less than in any other civilized nation. The more we know of the history of this people the more it appears like an incoherent mass of chance occurrences. These occurrences are wanting in that firm bearing and significant sense which the power of a willing and conscious national purpose imparts to its doings. Only in the history of thought, and especially of religious thought, do we tread, in India, upon solid ground. Of a history in any other sense we can here scarcely speak. And a people who has no history, has of course no written historical works.</p>
+<p>In those eras in which, among soundly organized nations, interest in the past and its connection with the struggles and sufferings of the present awakes, when the Herodotuses and Fabiuses, the narrators of that which has happened, are wont to arise, the literary activity of India was absorbed in theological and philosophical speculation. In all occurrences was seen but one aspect, namely, that they were transitory; and everything transitory was recognized, we may not say as a simile, yet as something absolutely worthless, an unfortunate nothing, from which the sage was bound to divert his thoughts.</p>
+<p>We can thus easily see how fully we must renounce our hopes of an exact result, when the question is raised as to the time to which the little we know of the outer vicissitudes of the ancient Hindu tribes must be assigned, and, especially, as to the time in which the great literary remains of the Veda and the changes which it wrought in the Hindu world of thought belong. The basis that might serve toward definitely answering these questions of chronology—lists of kings with statements of the duration of each reignis wholly wanting for the Vedic period. Of early times at least no such lists have been handed down to us; there are no traces indeed that such ever existed. The later catalogues, however, which have been fabricated in the shops of the Indian compilers, can to-day no more be taken into consideration as the basis of earnest research, than the statements of the Roman chroniclers as to how many years King Romulus and King Numa reigned. How unusual it was in the Vedic times for the Hindus to ask the “when” of events, is shown very clearly by the fact, that no expression was in current use by which any year but the present was distinguishable from any other year.</p>
+<p>The result of this for us, and likewise, of course, for the science of Ancient India, is that those long centuries were and are practically synonymous with immeasurable time. The standard by which we are accustomed to compute the distance of historical antecedence in our thoughts or imaginations, fail us in this richly developed civilization as completely as in the prehistoric domains of the stone age, — in the first feeble glimmerings,of human existence. In fact, as prehistoric research tries to compute the duration of the past ages which have given to the earth’s surface its form, so as to determine approximately the age of the human remains embedded in the strata of the earth; so, in a similar way, the investigation of the Hindu Vedas, in its attempts to compute the age of the Veda, has sought refuge in the gradual changes that have imperceptibly taken place in the course of centuries, in that great time-measurer, the starry heavens.</p>
+<p>There was found in a work, classed as one of the Vedas, an astronomical statement which has served as a basis for such computations. The result attained was that this particular work dated from the year 1181 B. C. (according to another reckoning 1391 B. C.). Unfortunately, the belief that in this way certain data are to be acquired had to vanish quickly enough. It was soon found out that the Vedic statement is not sufficient to afford any tenable basis for astronomical computations. Thus it remains that for the times of the Vedas there is no fixed chronological date. And to any one who knows of what things the Hindu authors were wont to speak, and of what not, it will be tolerably certain, that even the richest and most unexpected discoveries of new texts, though they may vastly extend our knowledge in other respects, will in this respect make no changes whatever.</p>
+<p>There are two great events in the history of India with which this darkness begins to be dispelled—the one approximately, and the other accurately, referable to an ascertainable point of time. These are the advent of Buddha and the contact of the Hindus with the Greeks under Alexander the Great and his successors.</p>
+<p>That it was the old Buddhistic communities in India that first began the work of gathering up the connected traditions within historical memory, seems certain. At least this corresponds with the apparent and accepted course of events. To Vedic and Brahmanical philosophy all earthly fortunes were absolutely worthless—a vanity of vanities; and over against them stood the significant stillness of the Eternal, undisturbed by any change. But for the followers of Buddha, there was a point at which this Eternal entered the world of temporal things, and thus there was for them a piece of history which maintained its place beside or rather directly within their religious teachings. This was the history of the advent of Buddha and the life of the communities founded by him.</p>
+<p>There isa firm recollection of the assemblies in which the most honored and learned leaders of the communities, and great bands of monks coming together from far and wide, determined weighty points of doctrine and ritual. The kings under whom these councils were held are named, and the predecessors of these kings are mentioned even as far back as the pious King Bimbisara, the contemporary and zealous protector of Buddha. Of the series of kings which in this way have been fixed by the chronicles of the Buddhistic order, two figures are especially prominent— T7schandragupta (4. e., the one protected by the Moon) and his grandson Asoka (the Painless). Zschandragupia is a personality well known to Greek and Roman historians. They call him Sandrokyptos, and relate that after the death of Alexander the Great (in the year 323 B. C.), he successfully opposed the power of the Greeks on their invasion into India, and lifted himself from a humble position to that of ruler of a wide kingdom. Asoka, on the other hand, is not mentioned by the Greeks; but in one of his inscriptions—by him were made the oldest inscriptions discovered in India, and these have been found on walls and pillars in the most distant parts of the peninsula—he himself speaks of Antijoka, king of the Iona (Ionians, #. ¢., Greeks), Antikina, Alikasandara, and other Greek monarchs.*</p>
+<p>Here at last a place is reached where the historical investigator of India reaches firm ground. Events whose years and centuries—as though they occurred on another planet—are not commensurable with those of the earth, meet at this point with spheres of events which we know and are able to measure. If we reckon back from the fixed dates of Tschandragupta and Asoka to Buddha—and we have no grounds for regarding the statements of time which we find respecting Buddhistic chronology as not at least approximately correct—we find the year of the great teacher’s death to be about 480 B. C. His work therefore falls in the time at which the Greeks fought their battles for freedom from Persian rule, and the fundamental lines of a republican constitution were drawn in Rome.</p>
+<p>Buddha's life, however, marks the extreme limit at which we may find even approximate dates. Beyond this, through the long centuries which must have<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">15</a></sup> elapsed from the beginning of the Rig Veda epoch to that of Buddha, the question still remains: What was the succession of events—the few events of which we may speak? What the order in which the great strata of literary remains were formed? We observe the relation which one text bears to the others which appear to have previously existed; we follow the gradual changes which the language has suffered, the blotting out of old words and forms and the appearance of new ones; we count the long and short syllables of the verses so as to learn the imperceptible but strictly regular course by which their rhythms have been freed from old laws of construction and subjected to new forms; moving in a parallel] direction with these linguistic and metrical changes we note the changes of religious ideas, and of the contents as well as the external forms of intellectual and spiritual life. Thus we learn in the chaos of this literature ever more surely to distinguish the old from the new, and understand the course of development which has run through both.</p>
+<p>Many a path, it is true, in which research hoped to press forward, has been shown to be delusive and worthless ; problems have had to be given up, changed, and presented in different forms. But in its last results the work has not been in vain. For, in respect to the Veda in particular, and the antiquities of India in general, we have learned to recognize the principal directions in which the tendencies of historical growth are to be traced. From the second century of Hindu research we can scarcely expect discoveries similar to those which the first has brought: such a sudden uprising of unusual, broad, fruitful fields of historical knowledge. But we may still hope that the future of our science wil] bring results of another sort no less rich—the explanation of hitherto inexplicable phenomena, the transformation of that which is half known into that which is fully known.</p>
+<p>UT of all the rack and ruin of Indian antiquity, the most momentous objects, which the investigator can hope to render comprehensible to the modern reader, are the great religions of ancient India. At their head stands the religion embodied in the literature of the Veda—a belief closely related to the ancient religions of the principal European peoples, but retaining</p>
+<p><em>Scan pages 12–53 of the <a href="https://archive.org/details/ancientindiaits01weyegoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p14-1">
+<p>*Edited by his biographer, Lord Teignmouth, and often given with more completeness than appears advisable considering the panegyrical character of the biography.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>Published in 1776, under the title, ‘‘ A Code of Gentoo Law.”&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>This is the case at the present time. Compare, upon this point, Max Miller's ‘India what can it teach us” p. 78 et seq.</p>
+<p>[Skt.] original complaint of Paulinus a S. Bartholomaeo, a missionary in India about the time of Jones, is well known.—" The devil, with a phenomenal display of ingenuity and craft, had incited the Brahmanical sages to invent a language so rich and so complex, that its mysteries might be concealed not only from the people at large, but even from the very scholars who were conversant with it.’&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>The identity of Hindu words with those of Latin, Greek, and other languages had been noticed by several before Jones, and likewise the correct ex: pl ion of this phenomenon, ly the kinship of the Hindu nation with the Latins and Greeks, had been declared by Father Pons as early as 1740. For fuller account, see Benfey, ‘History of the Science of Language,” (Gehichte der Sprachwi: haft) pp. 222, 333-341.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>*It may be permissible here to iJlustrate this reversion of methods in a single point that has become of especially great importance to grammar. The Greek has five short vowels, c, [Skt.] 0, #,*. The Sanskrit has # and # oorresponding to # and »; but to the three sounds, a, [Skt.] o corresponds in Sanskrit only asingle vowel a. Thus, for example, the Greek zo (English, from) reade in Sanskrit afa; the a of the first syllable, and the o of the second syllable of the Greek word is thus represented in Sanskrit by a. Or, to use another example, the Greek menos (English, covrage) is in Sanskrit manas; Greek epheron (1 carried)—abharam. What now is the original, #. [Skt.] what existed in the Indo- Germanic mother tongue for the three sounds of the Greek a, e, o, or the single sound of the Sanskrit 2? When scholars began to study comparative philology upon the basis of the Sanskrit they thought the a—and this was a conclusion apparently supported by the simplicity of the language—to be alone the original sound; and were led to believe that this vowel was later divided on European soil into three sounds, [Skt.] Investigations of the most recent timeand for these we are to thank Amelung, Burgman, John Schmidt, and othershave shown that the development of the vowel system took the opposite course. The vowels a, [Skt.] o were already in the Indo-Germanic mother tongue; and in Sanskrit, or more accurately, before the time of Sanskrit, in the ge which the ancestors of the Indians and Persians spoke when both formed one people, these vowels were merged into a single vowel Thus thee of est/ and theo of ago are more original than the a of asti, apa. Now, we find in Sanskrit that where the Greek [Skt.] corresponds to the Sanskrit 2, certain consonants preceding this vowel, as, [Skt.] #, are affected in a different way by the latter, than in instances where for the a of Sanskrit the Greek a or ois used. From the linguistic form of Sanskrit alone, which in the one case asin the other hasa, it would not be intelligible why the 4 should each time meet a different fate. The Greek, in that it has preserved the original differences of the vowels, gives the key to an understanding of the peculiar transformations which have taken place in the 4-sound in large and important groups of Sanskrit words.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>The royal library at Berlin also acquired and owns arich collection of Sanskrit manuscripts, for which a foundation was laid by the purchase, at the command of Frederick William IV., of the Chambers manuscripts.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>*Hundreds of Vedic melodies have been handed down to us in a form the interpretation of which can be subject to no real doubt. As it appears, they are the oldest but unfortunately the poorest memorials of musical antiquity.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Rests with the givers, With the victors, the many valiant heroes, Who make gifts to us of clothing, kine, and horses; May they rejoice in the splendor and plenty of divine bounty. Let all things waste that they have won Who, without rewarding, would profit by our hymns to heaven. The godless ones, that boast their fortune, The transgressors—cast them from the light of day.” It has been fatal for all thought and poetry in India, that a second world, filled with strangely fantastic *Rig Veda V. 42, 8-9.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Rig Veda VI. 64. The hymn following is V. 83.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>This God also reappears among the kindred peoples of Europe, as Fidrgynn in the northern mythology, and among the Lithuanians and Prussians as the God Perkunas, of whom an old chronicle says: ‘‘ Perkunas was the third idol; and him the people besought for storms, so that during his time they had rain and fair weather and suffered not from the thunder and the lightning.”&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>*H. Zimmer : Altindisches Leben : die Cultur der vedischen Arier, (Ancient Indian Life : the Civilization of the Vedic Aryans.) Berlin, 1879, p. vii.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>The remarks here made on the beginnings of the Indian Epic rest on conceptions which I have before briefly sought to establish. Zestschrif? der Deutschen Morgenland, Gesellsch., 1885, p. 52, et eq.&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Rig Veda 8,100. I omit a few verses of obscure meaning, and say nothing of difficulties, for which this is not the place to give a solution.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>He is also called Vata. This name has been identified—though the correctness of this is highly questionable—with the German name Woden.&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>Antijoka is Antiochas Theos; Antikina, Antigonos Gonatos; Alikasandara, of course, not Alexander the Great, but Alexander of Epirus, son of Pyrrhus, the enemy of the Romans. All these princes reigned about the middle of the third century B.C. Of Alexander the Great in India no traces have been found, with the exception of acoin which bears his picture and his name.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="publishers-note.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PUBLISHERS’ NOTE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PUBLISHERS’ NOTE
+</div>
+</div>
+</a>
+<a href="the-religion-of-the-veda.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. THE RELIGION OF THE VEDA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. THE RELIGION OF THE VEDA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
